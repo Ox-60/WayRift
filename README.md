@@ -69,6 +69,7 @@ Chaque CDC est préfixé par sa **version cible** (V1, V3, V5) — la version à
 | Module | Description |
 |---|---|
 | [CDC — Housing & Parcelles](Documentation/CDC/V3.CDC_Housing.md) | Plots, achat/location, catégories VIP, inactivité |
+| [CDC — QuarryModule](Documentation/CDC/V3.CDC_QuarryModule.md) | Système complet de quarries — production, durabilité, réparation, modules |
 | [CDC — Bas-Fonds & Marché Noir](Documentation/CDC/V3.CDC_BasFonds.md) | Marché noir, Receleur, Casino — accès Infâmes uniquement |
 
 ### V5 — Corruption & Faille

@@ -9,7 +9,7 @@
 | **V3** | Suprématie | Nouvelle Capitale, réputation faction, métiers incomplets, EcoItems, CustomFishing |
 | **V4** | Conquête | Zones d'affluence corrompues, portails miniers surchargés, commerce B2B actif |
 | **V5** | Corruption & Faille | Monde minier stable, portails temporaires craftables, DungeonMMO donjons |
-| **V6** | Spécialité & Exploitation | Quarries, plantations, branches métier complètes, parcelles immobilières |
+| **V6** | Spécialité & Exploitation | Plantations, branches métier complètes, parcelles immobilières |
 | **V7** | Génération & Génétique | Races possibles, génétique machines/plantations, finalisation métiers |
 | **VLT** | Vision | Catastrophes GM, tribunal RP, héritage, saisons politiques avancées |
 
@@ -39,7 +39,7 @@
 - **V3** : Nouvelle Capitale autoritaire. Réputation faction. Métiers incomplets.
 - **V4** : Zones d'affluence corrompues. Commerce B2B actif.
 - **V5** : Monde minier stable. Portails temporaires → donjons DungeonMMO.
-- **V6** : Quarries. Plantations. Branches métier complètes.
+- **V6** : Plantations. Branches métier complètes. (Quarries déplacées en V3 — voir V3.CDC_QuarryModule.md)
 - **V7** : Races (peut-être). Génétique. Finalisation métiers.
 
 ---

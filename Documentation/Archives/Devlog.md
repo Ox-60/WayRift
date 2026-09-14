@@ -882,3 +882,26 @@ Ajout d'une colonne "Nœud" (`wayrift.<module>.<action>`) à **toutes** les tabl
 - Reste des décisions (équipe de dev, framework GUI, dimensionnement serveur) — à préciser avec le temps
 
 Nouveau document `V1.CDC_Architecture_Technique.md` créé pour centraliser ces décisions, avec la proposition de bus d'événements interne (rendue plus pertinente maintenant que l'architecture single-plugin est confirmée).
+
+---
+
+## Session 29 — 2 septembre 2026
+
+### TROUVAILLE MAJEURE — Système de Quarries complet retrouvé
+
+Recherche approfondie dans les transcripts de sessions antérieures (juin à août 2026) : le système de Quarries avait été **entièrement conçu et détaillé** dans des sessions précédentes, avec configuration complète, mais **n'avait jamais été reporté dans les fichiers du repo GitHub**. Reconstitué intégralement dans un nouveau document `V3.CDC_QuarryModule.md`.
+
+**Contenu retrouvé** :
+- 3 types de quarries (joueur, staff, extracteur de biogaz)
+- Cycle de production complet (ressources brutes + combustible → transformation → stockage)
+- Système de durabilité et dégradation (100%→26% normal, 25%- dégradé, 0% cassé, auto-casse après 48h sans arrêt)
+- Réparation via métier Mécanicien (Clé de Réparation + Rouages Fer/Cuivre/Obsidienne)
+- 6 modules d'amélioration (Vitesse, Rendement, Solidité, Stockage, Réservoir, Économie), 3 slots par quarry
+- Extracteur de Biogaz (chaîne autonome Herboriste/Fermier → Biocarburant)
+- Zones d'affluence (flag WorldGuard `quarry-allowed`), règles de pose liées aux claims
+- Lien avec Entreprises (max 5 quarries/entreprise, spécialisation par type de production)
+- Configuration complète (17 variables)
+
+**Correction majeure de version** : le Roadmap indiquait "Quarries" en V6 — **erreur confirmée**. Les Quarries sont prévues pour la **V3**, AxMines servant de système temporaire en V1-V2 en attendant leur développement custom (confirmé explicitement dans les transcripts : "AxMines... sert de système temporaire en attendant les Quarries custom de la V3"). Toutes les références V6 corrigées en V3 à travers Roadmap_Complete, EcoModule, NationModule, MetiersModule.
+
+**Leçon** : ce type de perte d'information peut se produire quand une conception détaillée reste dans l'historique de conversation sans être explicitement reportée dans les fichiers de documentation permanents. Vérifier les transcripts historiques quand un sujet semble "trop vague" par rapport à l'ampleur du projet est une bonne pratique.
