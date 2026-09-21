@@ -1,118 +1,56 @@
 # ⚑ WayRift — Documentation
 
-> Serveur Minecraft RP Multivers | Paper 1.21 | Java | Any-Way Studio
+> Serveur Minecraft **RP Multivers** · Paper 1.21 · Java · Any-Way Studio
 
-**Format unique : Markdown (.md)** — tous les documents sont lisibles directement dans GitHub, un seul fichier par sujet, toujours à jour.
+**Projet distinct de Waystone**, le hub Minecraft d'événements. GitHub est la source de vérité documentaire ; les décisions du porteur de projet prévalent sur les anciennes propositions non approuvées. Documents en Markdown ; unique exception historique : le classeur Excel `V3.Metiers_Reputation_VIP.xlsx`, géré par Ox et non modifié lors de cet audit.
 
----
+## Commencer ici
 
-## 📋 Document de référence principal
-
-| Document | Description |
+| Document | Utilité |
 |---|---|
-| [📖 Récapitulatif Complet](Documentation/Recap_Projet.md) | **Point d'entrée** — Tout le projet en un seul document |
-| [📊 Métiers, Réputation & VIP (Excel)](Documentation/V3.Metiers_Reputation_VIP.xlsx) | Tableau de référence — maintenu par Ox, synchronisé avec les CDC |
+| [Récapitulatif du projet](Documentation/Recap_Projet.md) | Vue d'ensemble, à lire avec les dernières corrections ci-dessous |
+| [Présentation](Documentation/Presentation.md) · [Présentation joueur](Documentation/Presentation_Joueur.md) | Concept et communication |
+| [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Roadmap V1](Documentation/Roadmaps/Roadmap_V1.md) | Versions et livraison |
+| [Journal des décisions — Devlog](Documentation/Archives/Devlog.md) | Historique daté, conservé sans réécriture des sessions passées |
+| [Registre des points ouverts](Documentation/Drafts/Points_Ouverts.md) | Hypothèses et arbitrages non décidés |
+| [Audit de synchronisation 2026-09-21](Documentation/Archives/Audit_Synchronisation_2026-09-21.md) | Traçabilité des fichiers présents et des limites de reprise |
 
----
+## CDC par version
 
-## 🎮 Présentation
+La réorganisation cible **un CDC par version**, avec une section par module. **Migration conservatoire :** les fichiers de modules historiques restent accessibles tant que leur intégralité n'a pas été reproduite et vérifiée dans le document consolidé. Ne pas effacer les anciens modules au seul motif que `V1.md` ou `V3.md` existe. Ne pas interpréter une page d'index comme une fusion intégrale.
 
-| Document | Description |
+| Version | CDC et état |
 |---|---|
-| [Présentation du Serveur](Documentation/Presentation.md) | Concept, mécaniques clés, arc narratif, style Arcane |
-| [Message Joueur](Documentation/Presentation_Joueur.md) | Textes de communication — version longue, courte, accroche |
+| **V1 — Construction** | [V1.md](Documentation/CDC/V1.md) : entrée de version, liens vers les **13 modules historiques intégraux**, précisions validées et ordre de lecture. La reproduction du CDC local complet reste à vérifier. |
+| **V2 — Rébellion** | [V2.md](Documentation/CDC/V2.md) : métiers, avec propositions identifiées comme telles ; [source historique](Documentation/CDC/V2.CDC_MetiersModule.md) préservée. |
+| **V3 — Suprématie** | [V3.md](Documentation/CDC/V3.md) : Housing, Quarries avec scan/pureté **et** durabilité, Bas-Fonds ; sources historiques préservées. |
+| **V4 — Conquête** | [V4.md](Documentation/CDC/V4.md) : périmètre provisoire, à détailler. |
+| **V5 — Corruption & Faille** | [V5.md](Documentation/CDC/V5.md) : recherche/boutique/artefacts de Nation ; [source historique](Documentation/CDC/V5.CDC_Recherche_Faction.md) conservée. |
+| **V6 — Spécialité & Exploitation** | [V6.md](Documentation/CDC/V6.md) : périmètre provisoire. |
+| **V7 — Génération & Génétique** | [V7.md](Documentation/CDC/V7.md) : périmètre provisoire. |
 
----
+### Sources de vérité thématiques
 
-## 🗺️ Roadmaps
-
-| Document | Description |
+| Référence | Contenu |
 |---|---|
-| [Roadmap Complète V1→V7](Documentation/Roadmaps/Roadmap_Complete.md) | Vue d'ensemble de toutes les versions |
-| [Roadmap V1](Documentation/Roadmaps/Roadmap_V1.md) | Détail complet des fonctionnalités à livrer pour l'ouverture |
+| [Réputation](Documentation/Specifications/ReputationModule.md) | Échelle 0–1200, neutre 500, HDV 200, sanctions et tests ; distincte de la Puissance de faction et de la Puissance Nation. |
+| [Économie](Documentation/Specifications/Economie/Modele_Economique.md) | Farm, hypothèses, tarifs, achat et location des parcelles. |
+| [Paramètres partagés](Documentation/Specifications/Parametres.md) | Index canonique des valeurs croisées. |
+| [Compléments V1 validés](Documentation/Specifications/V1_Complements_Validés.md) | Mariage, prisonnier, racket/vol, héritage, relique, propagande, toxicité, succès. |
+| [Idées et événements GM](Documentation/Idees_Events_GM.md) | Monde instable, événements et Tribunal RP. |
+| [Gameplay Layers](Documentation/CDC/V1.Gameplay_Layers.md) | Séparation Groupe/Organisation et Nation (document conceptuel, pas CDC). |
+| [Règle générale d'annulation](Documentation/CDC/V1.Regle_Annulation_Generale.md) | Action interrompue = annulée dans le cas général. |
 
----
+**Règle de lecture :** lorsque des documents historiques présentent une autre valeur, suivre la décision validée la plus récente et la spécification thématique correspondante, puis consigner l'écart dans l'audit. Une hypothèse économique, une proposition de l'IA ou une fonctionnalité future ne doit pas devenir automatiquement une règle active.
 
-## 📐 Cahiers des Charges — Modules à développer
+## Autres ressources
 
-Chaque CDC est préfixé par sa **version cible** (V1, V3, V5) — la version à partir de laquelle le module doit être fonctionnel.
+- [Lore et arc narratif](Documentation/Lore/Lore.md) ; [Groupes, Organisations et Nations](Documentation/Groupes_Organisations_Nations.md) ; [Parcours joueur](Documentation/Perspectives_Joueur.md).
+- [Équipe](Documentation/Equipe/Equipe.md) ; [Archives techniques](Documentation/Archives/Archives_Techniques.md).
+- [Tableau métiers, réputation et VIP](Documentation/V3.Metiers_Reputation_VIP.xlsx) — conservé inchangé.
 
-### V1 — Fondations (ouverture du serveur)
+## Conventions et confidentialité
 
-| Module | Description |
-|---|---|
-| [CDC — Architecture Technique](Documentation/CDC/V1.CDC_Architecture_Technique.md) | Décisions structurantes : plugin unique modulaire, MySQL, GitHub |
-| [CDC — WorldModule](Documentation/CDC/V1.CDC_WorldModule.md) | Gestion des mondes, import, horaires, régénération |
-| [CDC — PortalModule](Documentation/CDC/V1.CDC_PortalModule.md) | Portails (Instable/Stable/Temporel/Faille), états joueur |
-| [CDC — PlayerModule](Documentation/CDC/V1.CDC_PlayerModule.md) | Identité RP, mort, coma, revive, wipe, profil |
-| [CDC — FactionModule](Documentation/CDC/V1.CDC_FactionModule.md) | Groupe & Organisation — claims, Puissance & Alignement, hiérarchie |
-| [CDC — NationModule](Documentation/CDC/V1.CDC_NationModule.md) | Nation — système séparé : Puissance Nation, mondes, guerres KOTH, capacité |
-| [CDC — EcoModule](Documentation/CDC/V1.CDC_EcoModule.md) | Monnaie, HDV, taxes, commerce inter-entités |
-| [CDC — ReputationModule](Documentation/CDC/V1.CDC_ReputationModule.md) | Réputation joueur (0-1200), seuils, LuckPerms |
-| [CDC — DisplayModule](Documentation/CDC/V1.CDC_DisplayModule.md) | Nametags, affichages RP, couronne/tête de mort |
-| [CDC — Entreprises](Documentation/CDC/V1.CDC_Entreprises.md) | Types d'entreprises, contrats, production, vente B2B |
-| [CDC — Permissions & Grades](Documentation/CDC/V1.CDC_Permissions.md) | Grades staff, permissions sous-groupes, prestige, sanctions |
-| [CDC — Events GM](Documentation/CDC/V1.CDC_Events_GM.md) | Events Game Master — La Traque et autres events narratifs |
-| [Idées & Events GM](Documentation/Idees_Events_GM.md) | Document central — toutes les idées GM/events (Mondes instables, Destruction Capitale, Sommets, Chroniques, Trophées) |
-| [CDC — Tebex & Rangs VIP](Documentation/CDC/V1.CDC_Tebex.md) | Rangs joueur/VIP/VIP+/VIP Premium — avantages, tokens |
-| [Gameplay Layers](Documentation/CDC/V1.Gameplay_Layers.md) | Pilier de design (pas de dev) : Groupe/Organisation (RP intime) vs Nation (stratégie/puissance) |
+**CDC** désigne exclusivement une exigence nécessitant du développement. L'architecture technique et les éléments conceptuels ont des statuts explicites ; le Devlog conserve l'historique au lieu d'être réécrit. La documentation publique du dépôt ne doit pas recevoir les exports bruts de conversations, adresses personnelles, historiques de connexion, mots de passe ni jetons d'accès.
 
-### V2 — Rébellion
-
-| Module | Description |
-|---|---|
-| [CDC — MetiersModule](Documentation/CDC/V2.CDC_MetiersModule.md) | Arbre des métiers, 5 branches, progression par la pratique |
-
-
-### V3 — Suprématie
-
-| Module | Description |
-|---|---|
-| [CDC — Housing & Parcelles](Documentation/CDC/V3.CDC_Housing.md) | Plots, achat/location, catégories VIP, inactivité |
-| [CDC — QuarryModule](Documentation/CDC/V3.CDC_QuarryModule.md) | Système complet de quarries — production, durabilité, réparation, modules |
-| [CDC — Bas-Fonds & Marché Noir](Documentation/CDC/V3.CDC_BasFonds.md) | Marché noir, Receleur, Casino — accès Infâmes uniquement |
-
-### V5 — Corruption & Faille
-
-| Module | Description |
-|---|---|
-| [CDC — Recherche de Faction](Documentation/CDC/V5.CDC_Recherche_Faction.md) | Recherche, boutique, artefacts — réservé Nations |
-
----
-
-## 🌍 Lore & Univers
-
-| Document | Description |
-|---|---|
-| [Lore & Arc Narratif](Documentation/Lore/Lore.md) | Histoire du multivers, arc V1→V7, types de portails |
-| [Groupes, Organisations & Nations](Documentation/Groupes_Organisations_Nations.md) | Hiérarchie des entités, commerce inter-entités, caisses |
-| [Perspectives du Joueur](Documentation/Perspectives_Joueur.md) | Progression solo → groupe → organisation → nation |
-
----
-
-## 👥 Équipe
-
-| Document | Description |
-|---|---|
-| [Structure de l'Équipe](Documentation/Equipe/Equipe.md) | Rôles, responsabilités, devs, builders, staff |
-
----
-
-## 🗄️ Archives & Historique
-
-| Document | Description |
-|---|---|
-| [Archives Techniques](Documentation/Archives/Archives_Techniques.md) | Mécaniques abandonnées et raisons |
-| [Devlog](Documentation/Archives/Devlog.md) | Journal chronologique des décisions de conception |
-
----
-
-## 📁 Convention
-
-Tous les documents sont en **Markdown (.md)** — convention de nommage `V3.Sujet` ou `Sujet.md` selon le dossier. Un seul fichier par sujet = une seule source de vérité, toujours à jour.
-
-L'unique exception est `V3.Metiers_Reputation_VIP.xlsx`, maintenu activement par Ox en parallèle des CDC.
-
----
-
-*WayRift — filiale de Any-Way Studio — Public*
+*WayRift — Any-Way Studio · navigation vérifiée et migration conservatoire au 21 septembre 2026.*
