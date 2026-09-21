@@ -1,70 +1,58 @@
 # WayRift — Présentation
 
-> Un serveur Minecraft RP Multivers, développé par Any-Way Studio.
-
----
+> Serveur Minecraft RP Multivers, développé sous Any-Way Studio. **WayRift est distinct de Waystone**, le hub d'animations du studio. [Présentation précédente conservée](Archives/Snapshots/Presentation_avant_audit.md).
 
 ## Le concept
 
-Vous avez franchi un portail instable. Il s'est refermé derrière vous. Vous êtes bloqué dans un monde inconnu, sans ressources, sans repères, sans retour possible.
+Vous avez franchi un portail instable. Il s'est refermé derrière vous. Vous voilà dans un monde inconnu, sans ressources minières sur place, sans repères et sans retour immédiat. D'autres explorateurs sont arrivés à travers le multivers. Les joueurs s'organisent librement : groupes et organisations créent des histoires de proximité ; les Nations dirigent leurs propres mondes et vivent politique, diplomatie et conflits.
 
-D'autres explorateurs comme vous sont arrivés par d'autres passages. Certains se sont organisés. Des groupes se sont formés, des factions ont émergé, des nations ont vu le jour.
-
-WayRift est un jeu axé sur le RP — mafias, entreprises, nations. Un style Civilisation complexe et complémentaire, où chaque joueur construit son histoire.
-
----
+WayRift place le **roleplay** au centre : mafias, entreprises, Nations et rencontres orchestrées par les Game Masters. L'histoire naît principalement des actions des joueurs ; les événements GM introduisent des circonstances et des opportunités, sans scénario unique imposé.
 
 ## L'univers
 
-**Inspiré d'Arcane** — sombre, immersif, médiéval-fantastique avec une touche de science-fiction (portails, multivers, failles temporelles). Des bas-fonds très présents. Une architecture organique et industrielle mêlées. Pas cartoonesque. Pas corporate. Quelque chose entre un jeu de stratégie et un RPG épique.
+Direction artistique inspirée d'Arcane : fantasy sombre, architectures médiévales et industrielles, science-fiction discrète par les portails, failles temporelles et le multivers. La Capitale accueille le monde officiel et les services, puis évolue avec l'arc narratif. Les Bas-Fonds offrent un cadre propre aux joueurs Infâmes, sous des conditions d'accès spécifiques.
 
----
+## Deux progressions collectives distinctes
 
-## Votre progression
-
-| Palier | Ce que ça change |
+| Parcours | Expérience |
 |---|---|
-| **Solo** | Explorez, minez, construisez votre réputation. |
-| **Groupe** | Protégez un territoire, accédez aux zones d'affluence. |
-| **Organisation** | Statut officiel. Item unique exclusif. Commerce inter-entités. Événements GM. |
-| **Nation** | Votre propre monde. Guerres. Skins exclusifs. |
+| Solo | Explorer, miner, gagner sa vie, construire son identité et sa réputation individuelle. |
+| Groupe | RP de proximité, territoire, hiérarchie libre et communauté. |
+| Organisation | Item propre, commerce B2B et événements conçus avec les GM ; pas de KOTH formel. |
+| Nation | Monde dédié, diplomatie, politique, Puissance Nation distincte, guerres KOTH. |
 
----
+La transition en Nation est **facultative** et change la nature du gameplay. Les seuils et prix exacts, notamment les 35 000¢ d'un Groupe à partir de la saison 2, sont conservés dans les [règles d'entités](Groupes_Organisations_Nations.md), sans surcharger cette présentation.
 
-## Ce qui rend WayRift unique
+## Ce qui caractérise WayRift
 
-**Un lore cohérent** — Le monde sans ressource, le portail temporel, le monolithe à réparer. Chaque mécanique a une justification narrative.
+**Lore cohérent :** les Nations vivent dans un monde sans minerai naturel ; le monde minier accessible chaque soir de **20 h à 23 h** correspond narrativement à son passé. Le monolithe à réparer amorce le premier arc.
 
-**4 types de portails** — Instable, Stable, Temporel, Faille.
+**Portails physiques :** types Instable, Stable, Temporel et Faille ; l'interconnexion lie les mondes tout en conservant le déplacement physique. Le fonctionnement précis de chaque portail est documenté séparément.
 
-**La mort a du poids** — À moins de 2 cœurs, votre vision se trouble. À 0 HP, vous tombez. Votre inventaire est accessible à tous.
+**Mort et conséquences :** blessures, état Down/coma, aide, hôpital et wipe selon PlayerModule. Les anciens visuels « deux/trois cœurs » et séquences de coma varient selon les versions documentaires ; cette présentation ne leur substitue pas une valeur non vérifiée.
 
-**La réputation se mérite** — De Légendaire (couronne) à Infâme (tête de mort). Deux chemins, deux styles de jeu.
+**Réputation personnelle :** de **0 à 1 200**, neutre à 500, jusqu'à Légendaire ou Infâme ; Infâme signifie un parcours de jeu alternatif, avec accès au Bas-Fonds seulement si les deux conditions joueur et faction sont remplies. Accès HDV à partir de 200.
 
-**L'économie est réelle** — Mafias, entreprises de production, commerce B2B entre nations.
+**Économie et création :** minage, marché, entreprises, commerce entre entités et immobilier V3 achat ou location. Les résultats des simulations de revenus ne sont pas des promesses de gains réels.
 
-**Les GM écrivent l'histoire avec vous** — Pas de scénario imposé. Des événements, des crises, des opportunités.
-
----
-
-## Le studio
-
-WayRift est une filiale d'**Any-Way Studio**, qui gère aussi **Waystone MC Event** — un hub d'animations pour la communauté Minecraft francophone.
-
----
+**Événements GM :** sommets et chroniques de Nations, trophées, événements d'Organisation, Tribunal RP inter-nations validé ; modalités commerciales ou judiciaires non définies non automatisées arbitrairement.
 
 ## L'arc narratif
 
-| Version | Mot-clé | Résumé |
+| Version | Nom | Orientation |
 |---|---|---|
-| V1 | Construction | Arrivée, nations, réparation du monolithe |
-| V2 | Rébellion | Multivers, métiers, destruction de la Capitale |
-| V3 | Suprématie | Nouvelle Capitale autoritaire, Bas-Fonds |
-| V4 | Conquête | Zones corrompues, commerce B2B actif |
-| V5 | Corruption & Faille | Monde minier stable, premiers donjons |
-| V6 | Spécialité & Exploitation | Quarries, plantations, métiers complets |
-| V7 | Génération & Génétique | Races, génétique, finalisation |
+| V1 | Construction | Arrivée, premières entités, découverte, réparation du monolithe |
+| V2 | Rébellion | Métiers de base, explorations instables, destruction de la Capitale |
+| V3 | Suprématie | Nouvelle Capitale, Housing, Bas-Fonds, **Quarries et biogaz** |
+| V4 | Conquête | Zones corrompues, failles temporelles et ressources ; détails à concevoir |
+| V5 | Corruption & Faille | Monde minier stable et accès aux donjons ; recherche des Nations cadrée pour V5+ sans activation acquise |
+| V6 | Spécialité & Exploitation | Plantations et compléments de métiers, sans déplacer les Quarries à V6 |
+| V7 | Génération & Génétique | Génétique, éventuelles races et approfondissements, sujets encore exploratoires |
 
----
+La roadmap est une **progression prévue**, pas une annonce que toutes les versions ou mécaniques sont déjà développées. [Roadmap détaillée](Roadmaps/Roadmap_Complete.md) et [CDC V1–V7](CDC/V1.md).
 
-*WayRift — filiale de Any-Way Studio — Confidentiel*
+## Le studio
+
+WayRift appartient au périmètre d'**Any-Way Studio** aux côtés de **Waystone**, le hub Minecraft d'animations et d'événements. Les deux projets ont des équipes distinctes.
+
+*WayRift — présentation de référence actualisée le 21 septembre 2026.*
