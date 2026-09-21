@@ -1,77 +1,55 @@
-# Structure de l'Équipe WayRift
+# Structure de l'équipe WayRift — dernier organigramme documenté
 
-## Direction & Coordination
+> **Photographie historique, pas une liste de présence vérifiée au 21 septembre 2026.** Les sources fournies mentionnent ces fonctions et contacts, mais ne confirment pas que chaque membre, recrutement ou promesse d'infrastructure demeure actif aujourd'hui. Ne pas présenter les négociations VPS ni les intégrations potentielles comme réalisées. Ox devra actualiser les effectifs et statuts au besoin.
 
-| Pseudo | Rôle | Responsabilités |
+## Direction et coordination — rôles historiquement documentés
+
+| Pseudo | Rôle | Responsabilités décrites |
 |---|---|---|
-| **Ox (Ox60)** | Chef de projet | Gestion des demandes des équipes, structuration, décisions stratégiques |
-| **Hikari** | Lore & Cohérence | Supervision lore, cohérence narrative, contact équipes |
-| **FrozenSquid** | Responsable IT + Dev | Site WayRift, IT projet Event, aide dev WayRift |
+| **Ox (Ox60)** | Chef de projet | Coordonne les demandes des équipes, structure le projet et les décisions stratégiques |
+| **Hikari** | Lore et cohérence | Supervision lore, cohérence narrative, coordination |
+| **FrozenSquid** | IT et développement | Site WayRift, appui IT et développement ; intervient également sur l'écosystème du studio |
 
----
+## Développement — personnes citées dans l'organigramme
 
-## Développement — 7 devs
-
-| Pseudo | Statut | Notes |
+| Pseudo | Rôle documenté | Statut actuel |
 |---|---|---|
-| **ExiLie** | Référent dev principal | Vision large du projet. Accompagné de Tom_ptrs. |
-| Ostore | Développeur | — |
-| FrozenSquid | Développeur (aussi IT) | Également responsable IT et site |
-| Flobanai | Développeur | — |
-| Lethariar | Développeur | — |
-| DayStay | Développeur | — |
-| MiroTenshi | Développeur | — |
+| **ExiLie** | Référent développement, avec Tom_ptrs | À reconfirmer |
+| **Tom_ptrs** | Co-référent dev mentionné dans le texte source | À reconfirmer |
+| Ostore | Développeur | À reconfirmer |
+| FrozenSquid | Développeur et IT | À reconfirmer |
+| Flobanai | Développeur | À reconfirmer |
+| Lethariar | Développeur | À reconfirmer |
+| DayStay | Développeur | À reconfirmer |
+| MiroTenshi | Développeur | À reconfirmer |
 
-> En négociation avec un fournisseur/développeur souhaitant investir dans le projet : 4 VPS + aide au développement.
+Le tableau initial était intitulé « 7 devs » mais citait aussi Tom_ptrs en accompagnement du référent ; aucun effectif actuel n'est déduit de ces mentions. Une négociation portant sur quatre VPS et un soutien au développement figure dans les notes historiques : **son issue n'est pas établie**.
 
----
+## Build — personnes historiquement citées
 
-## Build — 5 builders
-
-| Pseudo | Statut | Notes |
+| Pseudo | Fonction documentée | Statut actuel |
 |---|---|---|
-| **Adarish** | Référent build | Responsable build. Schémas, thèmes et jalons déjà avancés. |
-| MoonGlacemm | Builder | — |
-| MisterML | Builder + Référent Trame RP | Trames RP après ouverture (projet personnel) |
-| Kylow | Builder | — |
-| Wapanda | Builder + Trame RP | Trames RP après ouverture |
+| **Adarish** | Référent build : schémas, thèmes et jalons | À reconfirmer |
+| MoonGlacemm | Builder | À reconfirmer |
+| MisterML | Builder, référent trames RP après ouverture | À reconfirmer |
+| Kylow | Builder | À reconfirmer |
+| Wapanda | Builder, trames RP | À reconfirmer |
 
-> 4 VPS arrivent prochainement. L'équipe build peut commencer rapidement après leur mise en place.
+L'ancienne note « quatre VPS arrivent prochainement » reste historique ; elle ne constitue pas une preuve de livraison des machines ni de disponibilité de l'équipe build.
 
----
+## Staff et prestataires historiquement documentés
 
-## Staff & Externes
-
-| Pseudo | Rôle | Notes |
+| Pseudo | Fonction | Statut actuel |
 |---|---|---|
-| LoupGris | Responsable staff | Recrutement et bonne entente de l'équipe |
-| BouhBouw | Site web (externe) | Réalisation du site web WayRift |
+| LoupGris | Responsable staff, recrutement et cohésion | À reconfirmer |
+| BouhBouw | Site web WayRift, prestataire externe | À reconfirmer |
 
----
+## Contacts potentiels, non intégrés par défaut
 
-## Staffs potentiels à intégrer
+Racine, Furial Primus, Wagz et Anvil0 étaient cités comme profils « en contact ». **Aucun n'est compté comme recruté ni comme membre actif sur cette seule base.**
 
-Préparer le terrain à leur bonne intégration :
+## Gestion de l'effectif
 
-| Pseudo | Statut |
-|---|---|
-| Racine | En contact |
-| Furial Primus | En contact |
-| Wagz | En contact |
-| Anvil0 | En contact |
+Le compte des personnes par pôle dans l'ancien organigramme était une photographie historique (« 7 devs, 5 builders, 2 direction, 1 staff, 1 site »), pas une mesure actuelle. Les responsabilités et accès ne doivent pas être attribués automatiquement à partir de cette page : ils doivent être confirmés par Ox et les responsables concernés avant de publier un organigramme opérationnel actualisé.
 
----
-
-## Comptage actuel
-
-| Pôle | Nombre | Membres |
-|---|---|---|
-| Développeurs | 7 | ExiLie, Ostore, FrozenSquid, Flobanai, Lethariar, DayStay, MiroTenshi |
-| Builders | 5 (+staffs volontaires) | MoonGlacemm, Adarish, MisterML, Kylow, Wapanda |
-| Direction/Coord | 2 | Ox, Hikari |
-| Staff | 1 | LoupGris |
-| Site web | 1 (externe) | BouhBouw |
-
----
-
-*WayRift — V3 — Confidentiel*
+*WayRift — organigramme d'archive qualifié le 21 septembre 2026.*
