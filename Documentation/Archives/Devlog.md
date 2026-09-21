@@ -905,3 +905,78 @@ Recherche approfondie dans les transcripts de sessions antérieures (juin à ao�
 **Correction majeure de version** : le Roadmap indiquait "Quarries" en V6 — **erreur confirmée**. Les Quarries sont prévues pour la **V3**, AxMines servant de système temporaire en V1-V2 en attendant leur développement custom (confirmé explicitement dans les transcripts : "AxMines... sert de système temporaire en attendant les Quarries custom de la V3"). Toutes les références V6 corrigées en V3 à travers Roadmap_Complete, EcoModule, NationModule, MetiersModule.
 
 **Leçon** : ce type de perte d'information peut se produire quand une conception détaillée reste dans l'historique de conversation sans être explicitement reportée dans les fichiers de documentation permanents. Vérifier les transcripts historiques quand un sujet semble "trop vague" par rapport à l'ampleur du projet est une bonne pratique.
+
+---
+
+## Session 30 — 16 septembre 2026
+
+### Rattrapage — Intégration du contenu produit après un blocage d'accès GitHub
+
+Une session précédente avait perdu l'accès à GitHub en cours de route ; plusieurs décisions validées par Ox avaient été rédigées en brouillons locaux mais jamais poussées sur le repo. Cette session vérifie l'état réel du repo puis intègre ce qui manquait.
+
+**Vérification préalable** : les 3 zones d'incertitude signalées ont été contrôlées contre le repo réel — le système de claims final (12 gratuits + 3 paliers de 12) est bien en place sans trace de l'ancien système lié à la Puissance, le QuarryModule V3 est complet et cohérent, et le seuil vol/racket à 300 est bien présent (PlayerModule + ReputationModule). Un écart a été trouvé et corrigé : `V1.Regle_Annulation_Generale.md` existait dans le repo mais n'était pas linké depuis le README.
+
+### Tribunal RP (`Idees_Events_GM.md`)
+
+Système judiciaire inter-nations ajouté au hub GM : une nation porte plainte contre une autre, un GM anime le procès et rend un verdict (amende, restriction de commerce, ou verdict purement RP). Points ouverts : format de la plainte, représentation au procès, automatisation des effets.
+
+### Propagande & Influence (`V1.CDC_NationModule.md`)
+
+Nouvelle section : une nation peut payer pour des affiches et PNJ diffusant ses slogans en Capitale — purement visuel/RP, aucun effet mécanique direct. Points ouverts : coût, durée, limite de campagnes simultanées, modération du contenu.
+
+### Fusion Quarry — Scan & Pureté (`V3.CDC_QuarryModule.md`)
+
+Le système de scan/pureté retrouvé dans les transcripts historiques a été intégré en coexistence avec le système de durabilité/dégradation existant (Ox a tranché : les deux coexistent, ce ne sont pas deux versions concurrentes). Nouvelle section 3.5 : le Mécanicien scanne une zone avant la pose pour révéler jusqu'à 5 ressources par filon (probabilités conditionnelles) et leur pureté (Pauvre/Standard/Riche/Pur, réduisant le coût en blocs bruts). Commande `/quarry scan` et 15 variables de config ajoutées. Point ouvert signalé : cohérence chiffrée à vérifier entre le coût réduit par la pureté (entrée) et la production définie par le combustible (sortie).
+
+### Points validés de l'audit des concepts perdus
+
+Sept points explicitement validés par Ox dans des sessions antérieures, jamais reportés dans le repo, ont été intégrés dans les CDC appropriés :
+
+- **Mariage** (`V1.CDC_PlayerModule.md`) — téléportation conjoint 1×/jour, buff de proximité, don de vie, titre affiché, héritage automatique au wipe
+- **Prisonnier** (`V1.CDC_PlayerModule.md`) — bottes de ralentissement, sac occultant la vision, cagoule anonymisante
+- **Succession et héritage de faction** (`V1.CDC_FactionModule.md`) — un chef peut désigner un héritier officiel, transfert de trésorerie/titres si le chef wipe
+- **Relique de Fondation** (`V1.CDC_NationModule.md`) — chaque nation reçoit une relique à sa création (l'extension "objets uniques avec historique" n'est PAS validée, exclue)
+- **Herboriste — items additionnels** (`V2.CDC_MetiersModule.md`) — fabrique aussi des items pour d'autres métiers (ex : lame empoisonnée pour l'Assassin)
+- **Toxicité** (`V1.CDC_ReputationModule.md`) — score caché séparé de la réputation visible, nature des malus encore à préciser (point ouvert)
+- **Succès / Achievements** (`V1.CDC_Permissions.md`) — 3 types (Communs, Légendaires, Secrets), interface `/success`
+
+Non repris (statut resté "simplement discuté", jamais validé par Ox avant cette session) : rien d'autre de l'audit n'a été intégré — Tribunal RP et Propagande étaient dans cette catégorie mais ont depuis été validés par Ox (voir ci-dessus) ; "Son comme mécanique" reste explicitement rejeté ("on oublie") et n'a pas été repris.
+
+---
+
+## Session 31 — 16 septembre 2026
+
+### Restructuration — Un CDC par version du serveur
+
+Les 18 CDC techniques, jusqu'ici un fichier par module (FactionModule, NationModule, QuarryModule...), ont été fusionnés en **un seul fichier par version cible** : `V1.md`, `V2.md`, `V3.md`, `V5.md` (fusion du contenu existant), plus `V4.md`, `V6.md` et `V7.md` créés comme placeholders (résumé du Roadmap, pas encore de CDC détaillé — à étoffer session par session comme les autres versions). Chaque fichier de version a un sommaire interne vers ses modules. Les fichiers sources individuels ont été supprimés (une seule source de vérité par version). Les documents transversaux qui ne collent à aucune version unique (`V1.Gameplay_Layers.md`, `V1.Regle_Annulation_Generale.md`, `Idees_Events_GM.md`) restent séparés, hors de ce regroupement — décision explicite d'Ox. Le README a été réécrit en conséquence.
+
+Toutes les références croisées internes entre CDC (ex : "voir CDC_NationModule.md") ont été réécrites vers le nouveau format (ex : "voir V1.md, section NationModule").
+
+### Corrections de cohérence
+
+- **Échelle de réputation** : `V1.CDC_PlayerModule.md` (désormais section PlayerModule de `V1.md`) et `Roadmap_Complete.md` affichaient encore l'ancienne échelle 0-100, alors que le reste du repo (ReputationModule, FactionModule, NationModule) utilise 0-1200 depuis plusieurs sessions (voir Session 5 pour l'adoption de la nouvelle échelle). Corrigé — la section PlayerModule pointe désormais vers ReputationModule comme source unique du détail, au lieu de dupliquer une échelle obsolète.
+- **Son comme mécanique** (ambiances sonores par monde, explicitement rejeté par Ox — "on oublie") documenté dans `Archives_Techniques.md` comme mécanique abandonnée, pour cohérence avec le reste du document.
+
+### Point de cohérence détecté, non corrigé — en attente de validation d'Ox
+
+- **Coût de création du Groupe en Saison 2** : le texte de la section FactionModule (et les notes de dépendances associées, calcul détaillé à l'appui) indique **35 000¢**, mais la variable de configuration `faction.creation-cost-group-s2` et la commande `/creategroupe` documentée dans Permissions & Grades indiquent **10 000¢**. Aucune trace dans le Devlog d'une décision explicite entre les deux valeurs — à trancher avec Ox avant correction (candidat le plus probable : 35 000¢, qui a un calcul détaillé à l'appui, contre 10 000¢ qui ressemble à une valeur de brouillon jamais mise à jour).
+- Variables de configuration orphelines repérées dans FactionModule : `claims.solo-free` (4) et `claims.solo-max` (12) font référence à un système de "claims solo" qui n'existe plus dans le système de claims actuel (achat lié à la taille du groupe/faction, pas au joueur individuel) — probablement des résidus d'une ancienne conception, à confirmer avec Ox avant suppression.
+
+**Attente en cours** : Ox doit fournir l'export de la conversation WayRift évoquée (au-delà des 4 fichiers déjà intégrés en Session 30) pour vérifier qu'aucun contenu supplémentaire validé n'a été oublié.
+
+**Leçon** : documenter au fil de l'eau reste essentiel, mais quand un blocage d'accès survient, produire les brouillons en amont (avec statut de validation explicite par point) permet une réintégration fiable sans perte une fois l'accès rétabli.
+
+
+---
+
+## 21 septembre 2026 — Reprise, arbitrages Ox et documentation structurée
+
+- Organisation approuvée : **un CDC par version V1–V7**, spécifications par module, paramètres partagés centralisés, exigences identifiées et critères d'acceptation. Aucune refonte destructive des CDC existants.
+- Réputation individuelle confirmée 0–1200 (500 neutre) ; migration des dernières références actives de l'ancienne échelle 0–100, notamment seuil HDV 20→200 et Infâme 10→100. Les valeurs historiques restent dans ce Devlog.
+- Ban temporaire : 200 points fixes **vers 500**, sans franchissement (1000→800). Ancien exemple 1000→500 invalidé.
+- Vol/racket : malus selon **réputation de la victime uniquement**, strictement >300 ; pas de condition sur la réputation de l'auteur.
+- Défaite de guerre : faction perdante −10 collectif ; joueurs concernés −10 si >500, +10 si <500, arrêt à 500. Victoire conservée telle que décrite dans V1.
+- Distinction explicite entre réputation individuelle, Puissance Groupe/Organisation, alignement moyen et Puissance Nation.
+- Modèle économique retrouvé : farm manuel, hypothèses de spawn, trois profils, temps de farm hebdomadaire, participation et épargne collectives ; 35 000¢ groupe S2+, prix des mondes et Housing confirmés inchangés ; achat **et** location Housing. Ancienne simulation 1,8¢/bloc étiquetée historique.
+- Création de `Specifications/ReputationModule.md`, `Specifications/Economie/Modele_Economique.md`, `Specifications/Parametres.md` et `Drafts/Points_Ouverts.md` ; README et documents courants mis en cohérence.
+- Les brouillons Tribunal RP/Propagande présentent des statuts divergents avec l'audit historique : pas de nouvelle validation implicite.
