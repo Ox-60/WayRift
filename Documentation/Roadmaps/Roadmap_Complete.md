@@ -23,7 +23,7 @@
 - **Claims** : OxyTowns. 1 seul type de claim.
 - **Mort** : ReviveMe — effet visuel < 3 cœurs, Down, revive collègue, hôpital, wipe
 - **HDV** : AuctionHouse liste blanche. Taxes 15%+10%
-- **Réputation** : ReputationPlugin + LuckPerms. 0-100. Infâme <10, Suspect 10-19
+- **Réputation** : ReputationPlugin + LuckPerms. 0-1200 (neutre 500). Infâme <100, Suspect <200 — voir CDC V1.md (section ReputationModule) pour le détail
 
 ## V2 — Rébellion
 
