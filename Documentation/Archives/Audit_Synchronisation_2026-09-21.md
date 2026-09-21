@@ -1,40 +1,60 @@
-# Audit de synchronisation — 21 septembre 2026
+# Audit de synchronisation WayRift — 21 septembre 2026
 
-**Objet :** comparaison du dépôt GitHub public avec la copie Git locale WayRift, les documents de passation, l'audit des concepts perdus et l'export des conversations Claude transmis par Ox. Ce document est une photographie datée, **pas une déclaration que la migration est achevée**. Ne jamais publier les exports personnels (historique de connexion, identifiants, adresses, clés et transcripts bruts) dans ce dépôt public.
+**Périmètre :** comparaison des documents WayRift/AnyWay fournis, de l'historique de conversation Claude, du bundle Git local préparé et de la branche publique GitHub `Ox-60/WayRift/main`. **Résultat : documentation principale enrichie et harmonisée, sources originales conservées ; copie littérale et historique Git du bundle non entièrement transférés.** Ce constat distingue une récupération documentaire du contenu d'un miroir exact du dépôt local.
 
-## Sources et méthode
+## 1. Méthode et source des décisions
 
-- GitHub `Ox-60/WayRift`, branche `main`, lu via son API ; référence de départ auditée : commit `45f291447966dfcced3a9d32e3ed8bc60f56d860`. La branche a ensuite reçu les ajouts listés ci-dessous.
-- Copie Git locale : commit `2f07ea6b85476ec0d1460d2b9ce142c9f406ddde`, 31 fichiers suivis, incluant `Documentation/CDC/V1.md` (2 854 lignes, 133 075 octets), `V3.md` (460 lignes, 22 276 octets), Devlog (982 lignes, 64 920 octets). La copie locale et la branche distante ont divergé après un commit de test sur GitHub ; **ne pas forcer le push**.
-- Sources historiques fournies : `HANDOFF_Passation_IA.md`, `RAPPORT_COMPLET_GITHUB_VS_CONVERSATION.md`, `AUDIT_Concepts_Perdus.md`, les trois brouillons Tribunal/Propagande/Quarry, `RECAP_COMPLET_PROJET_Wayrift.md`, document de passation de session 30 et export Claude. Les anciens documents Word V1.5 décrivent des états dépassés et ne sont pas réintroduits comme spécifications actives.
+- Référentiel local de travail : `2f07ea6b85476ec0d1460d2b9ce142c9f406ddde`, avec 31 fichiers suivis. Les contenus volumineux de la copie : `Documentation/CDC/V1.md` = 133 075 octets / 2 854 lignes ; `CDC/V3.md` = 22 276 octets / 460 lignes ; `Archives/Devlog.md` = 64 920 octets / 982 lignes.
+- Historique distant de départ : `main` au commit `45f291447966dfcced3a9d32e3ed8bc60f56d860`, qui contient un commit de test non présent dans la copie locale. Tous les transferts de cette session ont été réalisés par API GitHub, en nouveaux commits, **sans push forcé et sans réécriture d'historique**.
+- Sources de sens : conversations réelles, cahiers de charges historiques, passations et audits fournis, données du dépôt. Les anciennes fiches Word V1.5 ne remplacent pas les décisions plus récentes. Une proposition de Claude ou un texte récapitulatif généré par une IA ne constitue pas, sans approbation directe, une décision d'Ox.
+- Confidentialité : les JSON d'identité, de connexion et les exports de conversation, susceptibles de contenir des secrets, **ne sont pas publiés** dans le dépôt public. Aucun token, e-mail personnel ou historique de connexion n'est documenté ici.
 
-## Décisions revalidées par une déclaration directe d'Ox
+## 2. État des contenus publiés et vérifiés
 
-- 15 septembre 2026 : **oui** au Tribunal RP et à la Propagande ; scan/pureté des Quarries et durabilité/dégradation doivent **coexister**. L'audit antérieur disant qu'il n'y avait « pas de décision » est périmé sur ces deux thèmes. Les montants, interfaces et procédures non spécifiés restent ouverts.
-- 11 septembre 2026 : un **seul plugin modulaire**, base MySQL et code sur GitHub. Bus d'événements, framework GUI et dimensionnement restent des propositions/questions techniques.
-- Règle de travail répétée : aucune proposition de l'IA ne devient une décision sans validation ; conserver tous les détails et documenter ce qui est abandonné.
-- Correction récente : réputation joueur 0–1200, neutre 500, Infâme <100, HDV ≥200 ; ban 200 points vers 500 sans franchissement ; vol/racket seulement si la **victime** a >300 ; défaite de guerre −10 pour la faction perdante et rapprochement des joueurs concernés vers 500 ; création Groupe S2+ 35 000¢ ; housing V3 achat **et** location à 15 % hebdomadaire.
+| Périmètre | État distant après reprise | Conservation et contrôle |
+|---|---|---|
+| README et navigation | Mis à jour : entrée claire CDC V1–V7, références économiques, réputation, arbitrages, journal et audit | Liens structurés vers les fichiers GitHub existants ; sources par module intentionnellement gardées |
+| CDC V1 | **Index conservatoire** présentant les 13 modules historiques complets et corrections transversales | 13 fichiers `V1.CDC_*.md` présents dans le dépôt, non supprimés ; pas encore copie littérale du V1 local de 133 Ko |
+| CDC V2/V4/V6/V7 | Pages de version présentes ; V2 métiers détaillé, V4/V6/V7 explicitement provisoires | Les fonctionnalités futures non spécifiées ne sont pas inventées |
+| CDC V3 | Housing, Bas-Fonds et Quarry avec *scan/pureté ET durabilité*, commandes, configuration et points ouverts | Trois anciens modules V3 toujours présents ; consolidation distante non identique octet par octet au fichier local |
+| CDC V5 | Statut Recherche/Boutique/Artefacts : **Nations uniquement, conception V5 ou ultérieur, non prête au développement** | Texte exploratoire initial conservé exactement dans `Archives/Snapshots/V5_avant_requalification.md` et ancien module `V5.CDC_Recherche_Faction.md` intact |
+| Réputation et Économie | Spécifications canoniques publiées ; index partagé des paramètres étendu | 0–1 200, neutre 500, HDV ≥200, ban 200 vers 500 ; 35 000¢ Groupe S2+, logements 15 %/semaine, prix Nation calibrés explicitement |
+| Pages générales | `Recap_Projet`, `Perspectives_Joueur`, `Groupes_Organisations_Nations`, `Presentation`, `Presentation_Joueur`, `Lore` et `Archives_Techniques` harmonisés | Les versions originales des réécritures majeures sont sauvegardées ; les anciens tarifs/capacités/versions ne sont plus présentés comme actuels dans les synthèses |
+| Équipe | Page qualifiée de **photographie historique** ; effectifs et promesses d'infrastructure non annoncés comme actuels | Pas d'affirmation de recrutement ou d'acquisition VPS non vérifiée |
+| GM et concepts | Tribunal et Propagande approuvés intégrés, compléments V1 publiés | Les paramètres encore inconnus restent ouverts ; toxicité et catégories de succès rétrogradées en concepts à confirmer |
+| Historique rédactionnel | Devlog d'origine préservé, entrée datée dans `Archives/Devlog_2026-09-21.md` | Journal local de 64 920 octets **pas transféré à l'identique** ; continuité de l'audit publiée séparément |
+| Code et classeur | **Quatre fichiers `Scripts/*.js` et classeur `V3.Metiers_Reputation_VIP.xlsx` présents avec les mêmes SHA Git que la copie locale** | Aucun script ni le fichier Excel modifié ; contrôle des objets Git et de leurs tailles ; pas de test d'exécution JavaScript affirmé |
 
-## Fichiers ajoutés ou rectifiés via le connecteur GitHub
+### Sauvegardes de contenu exactes
 
-- `Documentation/Specifications/ReputationModule.md`, `Documentation/Specifications/Economie/Modele_Economique.md`, `Documentation/Specifications/Parametres.md`, `Documentation/Drafts/Points_Ouverts.md`.
-- CDC `V2.md`, `V4.md`, `V5.md`, `V6.md`, `V7.md` et roadmaps V1/complète.
-- Cette reprise : `V1.md` comme navigation conservatoire des 13 sources historiques, `V3.md` avec les exigences détaillées et les sources historiques maintenues, `Specifications/V1_Complements_Validés.md`, `Idees_Events_GM.md`, `README.md`, et ce rapport.
+`Archives/Snapshots/` contient les originaux de `Recap_Projet.md`, `Devlog.md`, `Archives_Techniques.md`, `Groupes_Organisations_Nations.md`, `Presentation.md` et du premier `V5.md`. Les six fichiers de sauvegarde ont été créés en réutilisant **leurs SHA de blob GitHub d'origine**, sans reconstruction ou réécriture du contenu. Les 13 modules V1, trois modules V3, module V2 et module V5 historiques subsistent à leur chemin antérieur. Aucun de ces documents n'a été supprimé.
 
-**Avertissement essentiel :** `V1.md` créé via le connecteur est un document de navigation et de correction, **pas une copie intégrale octet pour octet du V1.md local de 133 Ko** ; `V3.md` publié reformule le CDC local de 22 Ko, dont les détails d'origine restent accessibles dans les trois modules historiques. Tous les anciens CDC doivent rester en place jusqu'à rapprochement exhaustif et vérification des tailles/SHA/textes. Le transfert de contenu dans des fichiers distincts ne reproduit pas non plus l'historique original des commits Git locaux.
+### Comparaison structurée du CDC V1 local avec les treize modules
 
-## Différences à traiter avant de déclarer « dépôt complet à l'identique »
+Une comparaison section par section de la copie locale avec les documents modules historiques indique **identité des corps de section** pour Architecture Technique, WorldModule, PortalModule, DisplayModule, Entreprises et Events GM. Des différences sont constatées pour PlayerModule (compléments mariage/prisonnier), FactionModule (succession, claims), NationModule (relique, propagande, dates Quarry), EcoModule (sources centrales et tarifs), ReputationModule (règles corrigées), Permissions (succès/refs) et Tebex (liens). Les ajouts substantiels font l'objet des spécifications transversales et des compléments documentés, avec correction du statut de preuve de certains concepts. **Ce rapprochement thématique ne prouve pas l'équivalence de chaque ligne ni l'identité du fichier final.** Conserver les deux formes jusqu'à vérification littérale exhaustive.
 
-1. **CDC V1 :** publier ou reconstituer intégralement et comparer les 2 854 lignes de la copie locale aux 13 modules sources + corrections. Les garder accessibles tant qu'une équivalence de contenu n'est pas démontrée.
-2. **CDC V3 :** contrôle ligne par ligne de la consolidation et de la nouvelle version distante, notamment tous les paramètres scan/pureté ; ne pas supprimer Housing, QuarryModule, BasFonds historiques avant validation.
-3. **Devlog :** reporter l'entrée du 21 septembre et l'actualisation de cette reprise **en fin de journal historique**, sans réécrire les sessions précédentes. L'actuel Devlog distant est plus court que la copie locale.
-4. **Recap_Projet.md, Perspectives_Joueur.md et Archives_Techniques.md :** effectuer les corrections de cohérence documentées dans le commit local ou ajouter des avertissements de priorité avant de présenter ces documents comme à jour.
-5. **Claims :** contradiction encore présente dans certains textes : « plafond = un claim pour deux membres » versus « 12 gratuits + trois paliers de 12, total 24/36/48 » ; autre contradiction entre « zone d'affluence impossible à claimer » et « quarry uniquement sur claim en zone d'affluence ». Ne pas arbitrer au nom d'Ox. La Puissance ne retire pas les claims achetés.
-6. **ReputationModule :** vérifier la correspondance exacte entre malus collectif de guerre, score propre à une Nation et éventuelle Puissance de Groupe/Organisation ; ne pas confondre réputation visible, alignement collectif et Puissance Nation.
-7. **Liens :** corriger les références inter-CDC vers les anciennes pages uniquement après la migration intégrale ; pendant cette phase les liens vers les anciens fichiers sont intentionnels et fonctionnels.
-8. **Sources privées :** ne pas copier dans un dépôt public les données personnelles et les jetons rencontrés dans l'export des conversations. L'historique de connexion et le fichier d'utilisateurs n'ont aucun rôle documentaire WayRift publiable.
-9. **Classeur Excel :** conserver `Documentation/V3.Metiers_Reputation_VIP.xlsx` tel quel ; pas de modification sans validation spécifique.
+## 3. Corrections de décisions et preuves
 
-## Conclusion d'audit
+- Tribunal RP et Propagande Nation : déclaration directe positive d'Ox du **15 septembre 2026**, donc concepts approuvés. Tribunal principalement joué par un GM ; Propagande payée en oboles, visuelle/RP uniquement ; montants, durées, interfaces et automatisation restent à préciser.
+- Quarry : Ox confirme le **15 septembre** que scan/pureté **et** durabilité/dégradation coexistent ; la machine custom est en **V3**, pas V6. Les probabilités et configurations documentées ne résolvent pas les conflits de claims ou la calibration de production.
+- Architecture : plugin Java unique modulaire, MySQL, GitHub ; proposition de bus d'événements/framework GUI non assimilée à une décision.
+- Réputation : joueur 0–1 200 ; neutre 500 ; Infâme <100 ; HDV ≥200 ; ban 200 vers 500 sans dépasser ; malus de vol/racket si **victime >300 seulement** ; défaite de guerre −10 pour l'entité perdante, joueurs déplacés de 10 vers 500. Ne pas confondre réputation joueur, Puissance/Alignement des Groupes et Puissance Nation.
+- Économie : Groupe gratuit S1 puis **35 000¢ S2+** ; Housing V3 achat 30k/45k/55k/60k¢ et location 15 % par semaine ; prix de mondes Nation 1,59/1,99/2,65/3,71 M¢, tous calculés à partir d'hypothèses de farm explicites et non garantis comme résultats observés.
+- **Preuve insuffisante pour une validation complète** du score caché de toxicité et des catégories exactes des succès ainsi que `/success` : le journal direct d'Ox ne contient pas d'approbation explicite retrouvée pour ces détails ; les achievements ne sont évoqués directement que comme une piste de progression du compte. Conservés **à confirmer**, pas supprimés ni codables d'office.
+- Recherche V5 : plusieurs bonus historiques sont incompatibles avec claims achetés, séparation Nation/Alignement, portails physiques ou règle d'entrée Bas-Fonds. Le brouillon complet reste accessible sans conversion tacite de ses exemples en exigences.
 
-La documentation disponible sur GitHub a été enrichie sans suppression des originaux ; **le critère « identique au bundle local et entièrement synchronisé » reste non atteint** tant que les écarts précédents subsistent. Les critères de clôture sont : diff contrôlé, aucun lien cassé, décisions validées distinguées des hypothèses et dernier commit `main` vérifié par l'API. Aucun `push --force` ni suppression massive ne doit servir à masquer une différence d'historique.
+## 4. Écarts réels empêchant la mention « miroir intégral terminé »
+
+1. `Documentation/CDC/V1.md` du bundle : 133 075 octets contre un **index** GitHub de 5 290 octets, plus 13 sources historiques et spécifications complémentaires. Reproduction exacte, validation de toutes les commandes/permissions/sections et suppression des doubles sources **non effectuées**.
+2. `Documentation/CDC/V3.md` du bundle : 22 276 octets contre une consolidation GitHub de 16 946 octets, plus ses trois sources intégrales. Validation littérale des 460 lignes **non achevée**.
+3. `Documentation/Archives/Devlog.md` du bundle : 64 920 octets, contre 55 819 octets pour le journal GitHub historique, plus continuation datée. Pas d'identité du fichier ni de son historique de commits.
+4. Historique Git local (commits jusqu'à `2f07ea6`) et GitHub (commits via API) non fusionnés ; les fichiers ont été transférés par nouveaux commits. Aucun `push --force` effectué.
+5. Deux **contradictions de règles demandant une décision humaine** : plafond « 1 claim pour 2 membres » versus paliers 12/24/36/48 ; interdiction de claim dans certaines zones d'affluence versus exigence Quarry sur claim. L'audit ne décide pas arbitrairement à la place d'Ox.
+6. Autres détails ouverts : correspondance exacte du malus collectif de guerre aux données Nation, paramètres de score de toxicité/succès si conservés, coûts/limites de Propagande/Tribunal, équilibre économique/quarry, métriques de farm, pierre de voyage, capacité technique et version finale V5+.
+7. L'équipe présente et les ressources d'hébergement n'ont pas été vérifiées à une date courante ; la page équipe est qualifiée d'historique. Aucun test d'exécution du projet ni CI n'est réputé passé sur la seule base d'un contrôle documentaire.
+
+## 5. Critères de validation ultérieure
+
+Un miroir strict exige comparaison des listes de chemins + SHA Git de chaque fichier contre un référentiel final déterminé, puis rapprochement V1/V3/Devlog et intégration de l'historique sans écrasement. Une documentation exploitable sans perte immédiate repose actuellement sur les anciens textes complets conservés, les nouvelles synthèses et le registre explicite des arbitrages. **Ces deux critères sont distincts et le premier reste non atteint.**
+
+*Audit factuel du dépôt public et des éléments fournis, clôture documentaire de cette session du 21 septembre 2026 ; le contenu non décidé par Ox reste ouvert.*
