@@ -1,5 +1,7 @@
 # Roadmap V1 — Juillet 2025
 
+> Feuille de route historique de la V1, maintenue cohérente avec les décisions encore actives. Le [CDC V1 consolidé](../CDC/V1.md) reste la source fonctionnelle détaillée.
+
 ## Plugins confirmés
 
 | Plugin | Rôle | Priorité |
@@ -40,8 +42,8 @@
 |---|---|---|
 | ReviveMe | Down state, revive collègue, hôpital, effet visuel | ⏳ À confirmer |
 | SaberFactions ou ImprovedFactions | Base groupes/factions, hiérarchie, diplomatie | ⏳ À confirmer |
-| ReputationPlugin | Réputation 0–1200, seuils et PlaceholderAPI ; voir `Documentation/Specifications/ReputationModule.md` | ⏳ À confirmer |
-| AuctionHouse | HDV avec liste blanche items | ⏳ À confirmer |
+| ReputationPlugin | Réputation 0–1200, seuils et PlaceholderAPI ; voir [spécification Réputation](../Specifications/ReputationModule.md) | ⏳ À confirmer |
+| AuctionHouse | HDV avec liste blanche items ; choix final versus Steam-like custom toujours ouvert | ⏳ À confirmer |
 | ChestProtect | Protection coffres individuelle (max 2/joueur) | ⏳ À confirmer |
 
 ---
@@ -54,8 +56,15 @@
 | Wipe joueur | Suppression sélective connexions plugins sauf compte et achats | Légère |
 | Regen monde joueur hors claim | FAWE + API OxyTowns pour chunks libres vs claimés | Légère |
 | Hooks FactionModule | Validation GM, dissolution calendrier, KOTH score | Légère |
-| Vote réputation via impôts | Hook FactionModule -> ReputationPlugin | Légère |
+| Vote réputation via impôts | Hook FactionModule → système de réputation | Légère |
+
+## Décisions V1 réconciliées
+
+- Groupe : gratuit en S1, **35 000¢ à partir de S2**.
+- Claims : **24 / 36 / 48** maximum pour Groupe / Organisation simple / Organisation avancée ; ancien ratio « 1 claim pour 2 membres » obsolète.
+- Réputation : **0–1 200**, neutre 500 ; tête de mort uniquement Infâme.
+- KOTH : **Nations uniquement** dès qu'elles sont éligibles.
 
 ---
 
-*WayRift — V3 — Confidentiel*
+*WayRift — V1 — document historique réconcilié le 21 septembre 2026.*
