@@ -634,3 +634,216 @@ Voir V1.md (section Entreprises) pour le détail complet du flux de paiement (cr
 
 ---
 
+
+
+## Second tri — concepts sans version confirmée et dépendances futures
+
+### ### Puissance Nation — Score compétitif illimité
+
+### Puissance Nation — Score compétitif illimité
+
+**Évolution du système Puissance existant (Groupe/Organisation), mais sur une échelle NON LIMITÉE.** Alors que la Puissance de faction plafonne implicitement (paliers jusqu'à 900+), la Puissance Nation n'a **aucun plafond** — elle continue de grimper indéfiniment, exactement comme un score de compétition entre Nations.
+
+#### Calcul
+
+```
+Puissance Nation = bilan cumulé de plusieurs facteurs :
+  - Nombre de membres actifs
+  - Réputation cumulée de tous les membres (somme, pas moyenne)
+  - Argent en trésorerie de la Nation
+  - Argent cumulé possédé par l'ensemble des membres
+  - Guerres KOTH gagnées/perdues
+  - Artefacts possédés et leur niveau d'amélioration
+
+Pas de maximum — les Nations sont en compétition directe entre elles,
+il y a toujours plus haut à atteindre.
+```
+
+#### Formule de pondération — Version normalisée (équilibrée)
+
+```
+Puissance = (argent_total / 10 000)
+          + (victoires_guerre × 10)
+          + (égalités_guerre × 5)
+          + (défaites_guerre × 3)
+          + (membres_totaux × 5)
+          + (distance_réputation_normalisée × 2)
+          + (nombre_artefacts × 10)
+
+Où distance_réputation_normalisée (0 à 100), pour corriger l'asymétrie
+de l'échelle 0-1200 (neutre à 500, donc distances max différentes
+de chaque côté) :
+  Si réputation < 500 : ((500 - réputation) / 500) × 100
+  Si réputation > 500 : ((réputation - 500) / 700) × 100
+  Si réputation = 500 : 0
+
+BONUS EXTRÊME : si réputation = 0 (Infâme total) OU réputation = 1200
+(Légendaire total) exactement, la distance normalisée est multipliée
+par ×2 (donc 200 au lieu de 100) — récompense un engagement identitaire
+total plutôt qu'un alignement partiel.
+
+Note : les décimales sont acceptées. Pour un affichage plus lisible
+sans virgule, le résultat final peut être multiplié par 100.
+```
+
+#### Vérification d'équilibrage — Nation type (50 membres, 3 mois)
+
+| Facteur | Contribution | % du total |
+|---|---|---|
+| Membres | 250 pts | 37% |
+| Argent | 200 pts | 30% |
+| Guerres | 107 pts | 16% |
+| Réputation (normalisée) | 43 pts | 6% |
+| Artefacts | 30 pts | 5% |
+| **TOTAL** | **670 pts** | 100% |
+
+#### Test de sensibilité — un seul facteur poussé à l'extrême
+
+| Stratégie mono-facteur | Score obtenu |
+|---|---|
+| Full Argent (10M¢) | 1005 pts |
+| Full Guerres (30 victoires) | 305 pts |
+| Full Réputation (extrême) | 205 pts |
+| Full Artefacts (15 artefacts) | 155 pts |
+
+> ✅ **Équilibrage validé** : plus aucun facteur n'écrase disproportionnellement les autres (l'ancien facteur réputation atteignait 1350-1950 pts, contre 205 pts maintenant). L'argent reste le levier le plus puissant en mono-stratégie, ce qui est cohérent puisque c'est la ressource la plus abondante — mais sans excès.
+
+#### Reset saisonnier — Saison Nation (tous les 3 mois)
+
+**Reset complet confirmé.** À chaque reset de Saison Nation, tout redevient à zéro — y compris les **bonus mécaniques déjà débloqués** (pas seulement le score de classement).
+
+```
+RESET COMPLET (tous les 3 mois) :
+  -> Argent en trésorerie de la Nation : remis à zéro
+     -> Les BONUS liés (ex: +5% vitesse minage) disparaissent aussi
+  -> Artefacts possédés : remis à zéro (y compris leurs effets actifs)
+  -> Points de guerre (victoires/égalités/défaites) : remis à zéro
+
+NE SONT PAS RESET (car liés aux joueurs individuels, pas à la Nation) :
+  -> Nombre de membres (composition de la Nation)
+  -> Réputation des membres (appartient au joueur, pas à la Nation)
+```
+
+> Chaque Saison Nation (3 mois) est donc un vrai nouveau départ compétitif — comme une saison classée dans un jeu compétitif. Aucune Nation ne conserve d'avantage mécanique acquis d'une saison à l'autre, seule sa composition (membres) et la réputation individuelle de ses membres persistent. Ça garantit que chaque saison reste ouverte à toutes les Nations, sans effet boule de neige permanent.
+
+#### Pourquoi une échelle illimitée plutôt que des paliers fixes
+
+Un système à paliers (Tier 1 à 5) finit par plafonner — une fois au sommet, plus rien à viser. Une échelle illimitée façon **classement** garde toujours un objectif : dépasser la Nation devant soi. C'est cohérent avec l'esprit compétitif qu'on veut donner aux Nations (guerre, politique, tournois).
+
+#### Classement
+
+Les Nations sont classées entre elles par Puissance Nation — un vrai leaderboard, mis à jour en continu. Le classement V1 ne débloque aucune recherche ni boutique future.
+
+### ### Item unique — Organisations
+
+### Item unique — Organisations
+
+- Demandé via ticket. Créé par l'équipe WayRift et intégré en jeu.
+- **Vendable uniquement à d'autres organisations ou nations** (jamais aux joueurs individuels) si constructeur.
+- Les acheteurs non-constructeurs peuvent revendre aux joueurs à 125-150% minimum.
+
+
+---
+
+### ### Succession — Héritier désigné
+
+### Succession — Héritier désigné
+
+> ✅ Validé par Ox — "Oui on fait ça pour sûr." (validation forte, sans ambiguïté)
+
+Un chef peut désigner un héritier officiel (joueur ou faction). Si le chef wipe, l'héritage se déclenche : trésorerie et titres sont transmis à l'héritier désigné.
+
+---
+
+### ### Mariage
+
+### Mariage
+
+> ✅ Validé par Ox (reprise et confirmation directe après une suggestion initiale).
+
+```
+- Téléportation gratuite vers son conjoint : 1×/jour, sans restriction horaire
+- Buff de proximité léger quand les deux sont dans le même monde
+- Possibilité de donner un peu de vie à son conjoint
+- Titre affiché : "Marié à [Nom RP]"
+- Héritage automatique si l'un des deux wipe
+```
+
+---
+
+### Prisonnier
+
+> ✅ Validé par Ox (idée propre, formulée directement).
+
+```
+- Bottes de ralentissement, amovibles uniquement via une clé
+- Sac : supprime la vision du porteur au-delà de 3 blocs
+- Cagoule (inverse) : cache l'identité du porteur (pas d'inspection), lui voit normalement
+```
+
+---
+
+### #### Stockage
+
+#### Stockage
+
+| Permission | Niveau minimum | Attribuable | Notes |
+|---|---|---|---|
+| Accéder au coffre de faction | Groupe | Oui | Ouvrir l'interface (clic droit) |
+| Déposer des items custom (crafteur) | Groupe | Oui | Clic gauche uniquement — pas besoin d'ouvrir le coffre |
+| Retirer des items custom (vendeur) | Groupe | Oui | Pour répondre aux contrats uniquement |
+| Retirer tout bloc (magasinier) | Groupe | Oui | Dépôt et retrait de n'importe quel bloc |
+| Accéder aux logs du coffre | Groupe | Oui | Lecture uniquement |
+
+### Ligne : contrat
+
+| Passer un contrat de vente | Groupe | Oui | Rôle Vendeur |
+
+### Ligne : contrat
+
+| Signer un contrat d'achat | Groupe | Oui | Rôle Acheteur — débite le compte du groupe |
+
+### Ligne : contrat
+
+#### Diplomatie & Contrats
+
+### Ligne : contrat
+
+| Rompre un contrat | Organisation | Non — chef uniquement | — |
+
+### Ligne : contrat
+
+-> Le titre raconte "qui il est maintenant", pas un contrat figé sur les stats
+
+### Ligne : contrat
+
+-> Le titre est une étiquette narrative, pas un contrat figé sur les stats
+
+### Ligne : B2B
+
+- **V1.md (section Entreprises)** — Item unique et flux B2B partagés avec le FactionModule
+
+### Ligne : Réduction prix groupes
+
+| Réduction prix groupes | 100% | 90% | 85% | 75% |
+
+### Ligne : Prix création/évolution de groupes
+
+- Prix création/évolution de groupes : **100%** (prix normal)
+
+### Ligne : Prix création/évolution de groupes
+
+- Prix création/évolution de groupes : **90%**
+
+### Ligne : Prix création/évolution de groupes
+
+- Prix création/évolution de groupes : **85%**
+
+### Ligne : Prix création/évolution de groupes
+
+- Prix création/évolution de groupes : **75%**
+
+### Ligne : 35 000¢ dès S2
+
+| **Groupe** | 15 (+ adhérents illimités) | Création en jeu (gratuit S1, 35 000¢ dès S2 — collectif) | Claims, minage, hiérarchie libre de sous-groupes/titres |
+
