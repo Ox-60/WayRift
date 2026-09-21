@@ -1,70 +1,68 @@
-# WayRift — Message de Présentation Joueur
+# WayRift — Message de présentation joueur
+
+> Texte de communication ; les règles chiffrées et modalités évolutives sont dans les [CDC](CDC/V1.md) et la [roadmap](Roadmaps/Roadmap_Complete.md). Ne pas présenter une fonctionnalité future comme déjà disponible.
 
 ---
 
 ## Version longue
 
-**⚑ WAYRIFT ⚑**
-*Un serveur Minecraft RP Multimonde, développé par Any-Way Studio.*
+**⚑ WAYRIFT ⚑**  
+*Un serveur Minecraft RP Multivers, développé par Any-Way Studio.*
 
 ### L'histoire commence ici
 
-Vous avez franchi un portail instable. Il s'est refermé derrière vous. Vous êtes bloqué dans un monde inconnu, sans ressources, sans repères, sans retour possible.
+Vous avez franchi un portail instable. Il s'est refermé derrière vous. Vous êtes bloqué dans un monde inconnu, sans minerai naturel dans ses profondeurs, sans repères et sans retour immédiat.
 
-Ce monde est vierge de ressources. Le sous-sol a été épuisé bien avant votre arrivée — par d'autres explorateurs, dans un autre temps. Votre seule option : un portail temporel qui mène vers le passé de ce monde, ouvert chaque soir.
+D'autres explorateurs sont arrivés avant vous. Un portail temporel mène chaque soir, **entre 20 h et 23 h**, vers le passé de votre monde, où les ressources minières sont encore présentes. Vous devez préparer vos expéditions, ramener de quoi vivre et construire votre avenir.
 
-Sur la map, une structure ancienne attend. Sa réparation sera le premier grand acte collectif du serveur.
+Sur la carte, une structure ancienne attend : le monolithe. Sa réparation constituera le premier grand acte collectif du serveur.
 
 ### Votre progression — à votre rythme
 
-- **En solo** — Vous minez, vous craftez, vous explorez. Le monde est à vous. Mais certaines zones sont gardées par des groupes organisés.
-- **En groupe** — Vous protégez un territoire, partagez les ressources, montez ensemble vers quelque chose de plus grand.
-- **En organisation** — Votre groupe obtient un statut officiel. Vous fabriquez un item que personne d'autre ne peut créer. Vous vendez. Vous négociez.
-- **En nation** — Vous possédez votre propre monde. Vous menez des guerres. Vous êtes un acteur majeur de l'histoire de WayRift.
+- **En solo :** minez, fabriquez, explorez et développez votre réputation personnelle.
+- **En Groupe :** bâtissez un territoire, partagez des ressources et écrivez vos propres histoires de proximité.
+- **En Organisation :** créez une identité officielle, développez un item propre, commercez et participez à des événements élaborés avec les GM. **Pas de guerres KOTH formelles à ce niveau.**
+- **En Nation :** accédez à votre monde, menez la politique et la diplomatie, et prenez part aux guerres KOTH avec les autres Nations. La transition en Nation est un choix, pas un passage obligatoire.
 
 ### Un monde façonné par ses joueurs
 
-Les Game Masters ne vous donnent pas un scénario à suivre. Ils créent des opportunités, des événements, des crises — et vous décidez comment y répondre.
+Les Game Masters ne vous imposent pas un scénario linéaire. Ils créent des occasions, des événements et des crises ; vous décidez comment y répondre.
 
-Les alliances se forment et se brisent. Les guerres éclatent entre nations. Les économies s'effondrent ou prospèrent. Tout ce qui arrive sur WayRift est le résultat de vos choix.
+Alliances, rivalités, accords commerciaux, créations d'entreprises, conflits entre Nations et chroniques se construisent au fil des choix des joueurs.
 
-### Ce que vous ne trouverez pas ailleurs
+### Des mécaniques liées à l'histoire
 
-- **La mort a du poids** — À moins de 2 cœurs, votre vision se trouble. À 0 HP vous tombez. Vos affaires sont accessibles à tous. Quelqu'un peut vous relever — ou vous laisser.
-- **Voyager, c'est physique** — Pour aller d'un monde à l'autre, vous entrez dans un portail. Pas de commande. Pas de menu.
-- **La réputation se mérite** — Légendaire ou Infâme. Deux chemins, deux styles de jeu, deux types d'accès.
-- **L'économie est réelle** — Chaque item rare vient d'une organisation qui a travaillé pour le produire.
+- **La mort a du poids :** blessures, état Down, aide d'un autre joueur, hôpital et wipe ont des conséquences. Détails exacts dans les règles de PlayerModule.
+- **Voyager, c'est physique :** on traverse des portails liés entre les mondes ; pas de simple menu de téléportation universelle.
+- **La réputation se mérite :** score personnel de 0 à 1 200, état neutre 500. Accès HDV dès 200 sous réserve des autres règles ; le parcours Infâme offre un gameplay alternatif et ses propres conditions.
+- **L'économie réunit les joueurs :** matières premières, artisans, entreprises, commerce inter-entités et marché donnent une place à différents rôles.
+
+Les Quarries custom, le Housing, les plantations, les donjons et la génétique ont chacun une version cible : l'ensemble n'est **pas promis comme disponible dès l'ouverture**.
 
 ---
 
-## Version courte — Discord / Réseaux
+## Version courte — Discord et réseaux
 
-**⚑ WAYRIFT ⚑**
-Serveur Minecraft RP Multimonde • Java 1.21 • Any-Way Studio
+**⚑ WAYRIFT ⚑**  
+Serveur Minecraft RP Multivers · Java 1.21 · Any-Way Studio
 
-Vous arrivez seul dans un monde sans ressources. Un portail temporel s'ouvre chaque soir vers le passé de votre monde — c'est là que vous minez.
+Vous arrivez dans un monde sans minerai naturel. Chaque soir, de 20 h à 23 h, un portail temporel s'ouvre sur son passé : c'est là que vous partez miner.
 
-La suite dépend de vous.
+La suite dépend de vous : explorez en solo, bâtissez un Groupe, faites vivre une Organisation avec ses commerces et événements RP ou engagez votre Nation dans la politique et les guerres KOTH.
 
-- **Solo** — Explorez, craftez, bâtissez votre réputation.
-- **Groupe** — Protégez un territoire, partagez les ressources.
-- **Organisation** — Créez un empire économique avec votre item unique.
-- **Nation** — Possédez un monde. Faites la guerre. Écrivez l'histoire.
+**Les Game Masters créent les événements. Les joueurs écrivent l'histoire.**
 
-Les Game Masters créent les événements. Les joueurs écrivent l'histoire.
-
-**Rejoignez WayRift. ⚑**
+Rejoignez WayRift. ⚑
 
 ---
 
 ## Accroche ultra-courte
 
-Un monde sans ressources. Des portails vers d'autres réalités. Des groupes qui s'organisent, des guerres entre nations, des économies qui se font et se défont.
+Un monde sans minerai naturel. Des portails vers d'autres réalités. Des Groupes qui s'organisent, des Organisations qui commercent, des Nations qui font la guerre et des histoires qui naissent de vos décisions.
 
-**Sur WayRift, tout ce qui arrive est le résultat de vos choix.**
-
-⚑ WAYRIFT — Multimonde RP Minecraft Java 1.21 ⚑
+**WayRift — votre histoire façonne le multivers.**  
+Minecraft Java RP Multivers · Any-Way Studio
 
 ---
 
-*WayRift — filiale de Any-Way Studio*
+*WayRift — présentation joueur actualisée le 21 septembre 2026.*
