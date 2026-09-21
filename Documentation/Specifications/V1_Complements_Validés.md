@@ -1,6 +1,6 @@
 # Compléments V1 — décisions confirmées et concepts historiques à confirmer
 
-**Audit documentaire du 21 septembre 2026.** Le nom historique de ce fichier est conservé pour préserver les liens, mais **tout ce qu'il contient n'a pas le même niveau de validation**. Un élément confirmé directement par Ox est marqué *confirmé* ; un élément présent seulement dans un récapitulatif de l'IA ou déduit de l'absence de correction est marqué *à confirmer*. Les sources détaillées existantes restent dans `Documentation/CDC/V1.CDC_*.md`, le [CDC V1](../CDC/V1.md) et les conversations transmises, non publiées brutes pour raisons de confidentialité.
+**Audit documentaire du 21 septembre 2026.** Le nom historique de ce fichier est conservé pour préserver les liens, mais **tout ce qu'il contient n'a pas le même niveau de validation**. Un élément confirmé directement par Ox est marqué *confirmé* ; un élément présent seulement dans un récapitulatif de l'IA ou déduit de l'absence de correction est marqué *à confirmer*. Les anciens documents par module ont désormais été intégrés dans le [CDC V1 consolidé](../CDC/V1.md) ; leurs révisions antérieures restent récupérables via l'historique Git et les archives du dépôt. Les conversations brutes transmises ne sont pas publiées pour raisons de confidentialité.
 
 ## PlayerModule — Mariage — confirmé dans la reprise historique
 
@@ -40,7 +40,7 @@ Ox évoque explicitement les **achievements** le 12 juin 2026 comme l'une des so
 
 ## Liens vers les systèmes propriétaires
 
-- [PlayerModule](../CDC/V1.CDC_PlayerModule.md), [FactionModule](../CDC/V1.CDC_FactionModule.md), [NationModule](../CDC/V1.CDC_NationModule.md) et [Permissions](../CDC/V1.CDC_Permissions.md) : détails de commande, dépendances et interfaces historiques. En cas de conflit de valeur, documenter la décision la plus récente et son statut.
+- [CDC V1 consolidé](../CDC/V1.md) : source canonique des comportements PlayerModule, FactionModule, NationModule, Permissions, Tebex et autres modules V1. Les anciens fichiers séparés ont été intégrés puis retirés du dossier canonique le 21 septembre 2026.
 - [Réputation canonique](ReputationModule.md) : échelle, conditions et sanctions ; un score caché non confirmé ne modifie jamais ces règles.
 - [Métiers V2](../CDC/V2.md) : Herboriste et item additionnel de lame empoisonnée mentionnés ; craft non confirmé.
 - [Idées GM](../Idees_Events_GM.md) : Tribunal RP directement validé, principalement dirigé par le GM ; automatisation seulement si une spécification de développement le prévoit.
