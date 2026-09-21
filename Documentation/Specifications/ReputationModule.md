@@ -1,6 +1,6 @@
 # Spécification canonique REP — Réputation individuelle et effets de guerre
 
-> **Statut : décisions d'Ox vérifiées et paramètres historiques qualifiés, audit du 21 septembre 2026.** Les corrections explicites les plus récentes prévalent sur les anciennes variantes de documents et de messages développeur ; les champs restant réellement inconnus sont indiqués séparément. Les anciens modules complets restent conservés dans [CDC V1](../CDC/V1.md). À ne pas confondre avec le score de toxicité, concept non confirmé explicitement.
+> **Statut : décisions d'Ox vérifiées et paramètres historiques qualifiés, audit du 21 septembre 2026.** Les corrections explicites les plus récentes prévalent sur les anciennes variantes de documents et de messages développeur ; les champs restant réellement inconnus sont indiqués séparément. Les modules historiques ont été consolidés dans [CDC V1](../CDC/V1.md). À ne pas confondre avec le score de toxicité, concept non confirmé explicitement.
 
 ## REP-001 — Identité, échelle, seuils
 
@@ -52,7 +52,7 @@ Tests : 900→890 ; 505→500 ; 500→500 ; 495→500 ; 200→210. Ne pas appliq
 
 ## REP-005 — Plafonds de variation et traçabilité
 
-Le système documente un plafond général de **±150 points par semaine**, hors sanctions de modération ; Downs hors guerre **−50/semaine** pour cette source ; micro-actions positives **+10/jour combinées** ; bonus top-serveur **+10/semaine au-delà du plafond général** selon l'ancien ReputationModule. Les limites sont à implémenter avec journalisation de chaque variation (joueur, cause, avant/après, valeur et date), prévention des doubles déclenchements et clamp 0–1 200. Les instants de reset quotidien/hebdomadaire, la priorité entre plafonds et certains cumuls des votes demeurent **ouverts** et ne doivent pas être improvisés.
+Le système documente un plafond général de **±150 points par semaine**, hors sanctions de modération ; Downs hors guerre **−50/semaine** pour cette source ; micro-actions positives **+10/jour combinées** ; bonus top-serveur **+10/semaine au-delà du plafond général** selon la conception historique. Les limites sont à implémenter avec journalisation de chaque variation (joueur, cause, avant/après, valeur et date), prévention des doubles déclenchements et clamp 0–1 200. Les instants de reset quotidien/hebdomadaire, la priorité entre plafonds et certains cumuls des votes demeurent **ouverts** et ne doivent pas être improvisés.
 
 ## REP-006 — Notions collectives distinctes
 
@@ -70,4 +70,4 @@ Les termes « réputation de faction », « puissance » ou « influence » util
 - Guerre perdante : collectif −10 seulement perdant, cas joueurs au-dessous, égaux et au-dessus de 500 ; pas de confusion avec Puissance Nation.
 - Limites journalières, hebdomadaires et cumuls appliqués selon une convention explicitée avant codage, sans supposer les règles manquantes.
 
-**Sources croisées :** [module historique Reputation](../CDC/V1.CDC_ReputationModule.md), [Player](../CDC/V1.CDC_PlayerModule.md), [Nation](../CDC/V1.CDC_NationModule.md), [paramètres centraux](Parametres.md), [journal](../Archives/Devlog_2026-09-21.md), [points réellement ouverts](../Drafts/Points_Ouverts.md). Cette fiche corrige les variantes anciennes au lieu de les supprimer de l'histoire du projet.
+**Sources croisées :** [CDC V1 consolidé](../CDC/V1.md), [compléments V1](V1_Complements_Validés.md), [paramètres centraux](Parametres.md), [journal du 21 septembre](../Archives/Devlog_2026-09-21.md) et [points réellement ouverts](../Drafts/Points_Ouverts.md). Les variantes anciennes restent traçables dans l'historique Git et les archives sans être maintenues comme sources canoniques concurrentes.
