@@ -1,14 +1,14 @@
 # Idées & Events GM — Document de référence
 
-> Rassemble toutes les idées, events et concepts liés aux Game Masters discutés au fil des sessions. Document descriptif, non un CDC pour les actions exclusivement jouées par un GM. Les fonctionnalités nécessitant une implémentation disposent d'un CDC de développement. Statuts de validation précisés par sujet.
+> Rassemble toutes les idées, events et concepts liés aux Game Masters discutés au fil des sessions. Document descriptif, non un CDC pour les actions exclusivement jouées par un GM. Les fonctionnalités nécessitant une implémentation sont décrites dans les CDC consolidés par version. Statuts de validation précisés par sujet.
 
 ---
 
-## Events avec mécaniques codées (CDC dédié)
+## Events avec mécaniques codées
 
-### La Traque — voir [CDC V1, Events GM](CDC/V1.CDC_Events_GM.md) pour le détail complet
+### La Traque — voir [CDC V1](CDC/V1.md) pour le détail complet
 
-Le GM déclare une traque contre les joueurs Infâmes (réputation < 100). Chasseurs = joueurs Légendaires (≥1000). Traqués peuvent remonter au-dessus de 100 pts ou se défendre. Mort en traque = mort RP (chefs de faction infâme) ou coma prolongé (autres). Commandes existantes : `/gm traque start/end/setprime/status`, `/gm coma`.
+Le GM déclare une traque contre les joueurs Infâmes (réputation < 100). Chasseurs = joueurs Légendaires (≥1000). Traqués peuvent remonter au-dessus de 100 pts ou se défendre. Mort en traque = mort RP (chefs de faction infâme) ou coma prolongé (autres). Commandes documentées : `/gm traque start/end/setprime/status`, `/gm coma`.
 
 ---
 
@@ -44,7 +44,7 @@ Après une guerre KOTH, la Nation victorieuse reçoit un item unique avec une de
 
 ## Chroniques de Nation — Confirmé
 
-Une Nation peut demander à un Journaliste, rôle déjà prévu dans [Entreprises](CDC/V1.CDC_Entreprises.md), de consigner guerres, traités et événements marquants. Chronique consultable en jeu et réutilisant la mécanique existante. Aucun nouveau module imposé par cette idée seule.
+Une Nation peut demander à un Journaliste, rôle déjà prévu dans la section Entreprises du [CDC V1 consolidé](CDC/V1.md), de consigner guerres, traités et événements marquants. Chronique consultable en jeu et réutilisant la mécanique existante. Aucun nouveau module imposé par cette idée seule.
 
 ---
 
