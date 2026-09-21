@@ -20,7 +20,7 @@
 - **Mondes :** Capitale ouverte 24 h/24, mondes de Nations sans minerai naturel, monde minier temporel 20 h–23 h, éventuels mondes propres aux entités selon acquisition validée.
 - **Portails :** physiques et interconnectés ; Instable, Stable, Temporel, Faille, avec activation différée selon version. Monolithe inactif au départ puis réparé lors de l'événement de clôture.
 - **Entités :** Groupe jusqu'à 15 membres (gratuit saison 1, 35 000¢ à partir de saison 2) ; Organisation simple 30, avancée 50 ; Nation 75 gratuits, extensions payantes jusqu'à 100. Les Nations ont une couche de gameplay distincte.
-- **Claims :** un type OxyTowns, achats et paliers ; **les deux plafonds contradictoires doivent encore être arbitrés**. Ils ne sont pas liés à un retrait automatique par Puissance.
+- **Claims :** 12 claims initiaux gratuits pour le Groupe, extensions par paliers de 12 ; plafonds validés **24 / 36 / 48** pour Groupe / Organisation simple / Organisation avancée. L'ancien ratio « 1 claim pour 2 membres » est obsolète. Les claims achetés ne sont pas retirés automatiquement par baisse de Puissance.
 - **PlayerModule :** blessure, Down/coma, secours, hôpital, wipe et procédures staff suivant le CDC. Les variantes historiques de seuil d'alerte à deux/trois cœurs nécessitent vérification, pas une nouvelle règle ici.
 - **HDV :** statut de la personnalisation Steam-like versus AuctionHouse **en discussion / non tranché** ; seuil de réputation 200, taxes et catalogue suivant EcoModule.
 - **Réputation :** joueur 0–1 200, neutre 500, Infâme <100, Suspect 100–199, Légendaire ≥1 000 ; [spécification canonique](../Specifications/ReputationModule.md).
