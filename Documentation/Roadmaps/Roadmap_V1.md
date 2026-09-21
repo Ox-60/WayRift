@@ -40,7 +40,7 @@
 |---|---|---|
 | ReviveMe | Down state, revive collègue, hôpital, effet visuel | ⏳ À confirmer |
 | SaberFactions ou ImprovedFactions | Base groupes/factions, hiérarchie, diplomatie | ⏳ À confirmer |
-| ReputationPlugin | Réputation 0-100, seuils, PlaceholderAPI | ⏳ À confirmer |
+| ReputationPlugin | Réputation 0–1200, seuils et PlaceholderAPI ; voir `Documentation/Specifications/ReputationModule.md` | ⏳ À confirmer |
 | AuctionHouse | HDV avec liste blanche items | ⏳ À confirmer |
 | ChestProtect | Protection coffres individuelle (max 2/joueur) | ⏳ À confirmer |
 
