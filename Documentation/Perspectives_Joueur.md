@@ -1,71 +1,64 @@
-# Perspectives du Joueur
+# Perspectives du joueur
 
-## Vue d'ensemble — Deux gameplays parallèles
+## Vue d'ensemble — deux couches de gameplay
 
-WayRift propose deux axes de progression indépendants mais interconnectés :
-1. **Progression individuelle** du joueur
-2. **Progression collective** du groupe
-
----
+WayRift combine la progression individuelle d'un personnage et la progression collective de son entité. Deux couches collectives sont **distinctes** : Groupe/Organisation (RP de proximité, événements GM) et Nation (monde dédié, stratégie, politique, guerres KOTH). L'accès au statut Nation n'étend pas automatiquement le système de Puissance/Alignement propre aux Groupes et Organisations.
 
 ## Progression individuelle
 
-| Étape | Ce que le joueur fait | Ce qu'il débloque |
+| Étape | Activité | Déblocage ou contenu |
 |---|---|---|
-| 1 — Arrivée | Découverte du monde. Minage dans le monde minier (20h-23h). | Items de base. Connaissance du terrain. |
-| 2 — Groupe | Rejoint ou crée un groupe. Claims partagés. | Zones de farm protégées. Claims Farm. |
-| 3 — Zones d'affluence | Accès aux zones gardées par les organisations. | Ressources rares. Matériaux avancés. |
-| 4 — Métier (V2+) | Choisit une branche de métier. Se spécialise. | Capacités exclusives (revive, poison, forge...). |
-| 5 — Organisation | Fabrique l'item unique. Commerce B2B. | Skins organisation. Contenu GM exclusif. |
-| 6 — Nation | Participe aux guerres inter-nations. | Monde dédié. Skins nation. Guerres KOTH. |
+| Arrivée | Découvrir le monde, miner dans le monde minier (20 h–23 h) | Ressources et monde ouvert |
+| Groupe | Rejoindre ou créer un groupe, bâtir un territoire | Claims collectifs selon les règles d'achat et de capacité en vigueur |
+| Zones d'affluence | Explorer les zones de ressources | Ressources rares et exploitation selon la version ; Quarries **V3**, pas V6 |
+| Métier V2+ | Choisir une branche et évoluer | Compétences et spécialisations au rythme de leurs versions propres |
+| Organisation | Participer à l'économie B2B et aux événements GM | Commerce, item unique, événements adaptés à l'Organisation |
+| Nation | Rejoindre une Nation dans un monde dédié | Politique, diplomatie et KOTH entre Nations |
 
----
+## Progression collective
 
-## Progression collective du groupe
+| Entité | Capacité maximale de base | Principe |
+|---|---:|---|
+| Groupe | 15 membres | Création en jeu et hiérarchie libre dès ce niveau |
+| Organisation simple | 30 membres | Ticket staff, activité requise et acquisition préalable des claims du palier précédent |
+| Organisation avancée | 50 membres | Capacité étendue, même famille de gameplay que l'Organisation simple |
+| Nation | 75 membres gratuits, extension achetable jusqu'à 100 | Monde dédié, économie et système de Puissance Nation distincts ; ticket et conditions propres |
 
-| Étape | Ce que le groupe fait | Ce qu'il débloque |
-|---|---|---|
-| 1 — Groupe | Création en jeu. Claims. Organisation interne. | Protection du territoire. |
-| 2 — Organisation simple | Ticket staff. 10 membres actifs. 7j d'activité. | 25 membres. Item unique. Commerce B2B. |
-| 3 — Organisation avancée | 15 membres actifs. Hiérarchie complète. | 50 membres. Guerres. Caisses organisation. |
-| 4 — Nation | Ressources + argent + ticket staff. | Monde dédié. 100 membres. Guerres inter-nations. |
+Les détails des seuils d'activité, coûts et claims ne sont **pas recopiés** ici : voir [FactionModule et NationModule](CDC/V1.md), [Compléments validés](Specifications/V1_Complements_Validés.md) et [modèle économique](Specifications/Economie/Modele_Economique.md). L'ancien tableau « 25 membres pour Organisation simple », « guerres d'Organisation avancée » et « Nation 100 membres de base » est obsolète.
 
----
+## Activités accessibles sans groupe
 
-## Gameplay solo — Ce qui reste accessible sans groupe
+- Minage au monde minier ouvert entre 20 h et 23 h, sans claim minier dédié.
+- Achat et vente à l'HDV officiel **si la réputation individuelle est au moins 200**, sous réserve des autres conditions d'accès.
+- Progression en réputation personnelle sur l'échelle **0–1 200** ; état neutre à 500.
+- Skins et caisses solo selon les règles cosmétiques de Tebex.
+- Jeux et Rubies selon le système de casino et les conditions du casino concerné.
 
-- Minage dans le monde minier (20h-23h) sans claim requis
-- Construction dans sa nation (4 claims gratuits, max 12)
-- Vendre et acheter sur l'HDV (si réputation ≥ 20)
-- Construire sa réputation (0-100)
-- Acheter des skins et ouvrir des caisses solo
-- Casino — utiliser des Rubies
+L'ancienne mention « quatre claims personnels gratuits, douze maximum dans sa Nation » correspond à un système historique dont la compatibilité avec la refonte des claims n'est pas établie. Elle n'est donc pas présentée comme une règle solo active ; se référer aux règles actuelles d'entité et au registre d'arbitrage.
 
----
+## Réputation individuelle et parcours
 
-## Deux chemins de réputation
+| Statut | Score | Effet principal |
+|---|---:|---|
+| Légendaire | 1 000–1 200 | Droits et affichage selon ReputationModule |
+| Honorable | 750–999 | Réputation positive |
+| Neutre | 500–749 | Accès HDV si les autres critères sont remplis |
+| Neutre bas | 200–499 | Accès HDV si les autres critères sont remplis |
+| Suspect | 100–199 | Interdiction de l'HDV officiel |
+| **Infâme** | 0–99 | Interdiction HDV ; tête de mort ; Bas-Fonds uniquement si **la faction** possède aussi l'alignement Infâme |
 
-| Chemin | Réputation | Avantages | Restrictions |
-|---|---|---|---|
-| Bienveillant | 60-100 (Légendaire) | Zones VIP Capitale, bonus diplomatiques | — |
-| Neutre | 20-59 | Accès standard | — |
-| Suspect | 10-19 | — | Interdit HDV officiel |
-| **Infâme (électif)** | 0-9 | **Bas-Fonds, marché noir, items exclusifs** | Interdit HDV. Tête de mort visible. |
-
-> La réputation Infâme est un **choix de gameplay conscient** — certains joueurs visent délibérément ce statut pour ses avantages.
-
----
+La réputation Infâme est une orientation de gameplay, pas un simple mécanisme punitif. **Ne pas confondre** cette échelle avec l'Alignement et la Puissance collective de Groupe/Organisation ni avec la Puissance Nation. Source de vérité : [Spécification Réputation](Specifications/ReputationModule.md).
 
 ## Sources de revenus
 
-| Source | Accessible dès | Détail |
+| Source | Conditions | Détail |
 |---|---|---|
-| Vente sur l'HDV | Arrivée (réputation ≥ 20) | Items farmés ou craftés |
-| Commerce B2B | Organisation | Item unique vendu à 75-125% prix constructeur |
-| Revente B2C | Groupe/Orga/Nation | Items achetés revendus à 125-150% minimum |
-| Étalages loués | Arrivée | Stand Capitale, taxe réduite 15% |
-| Casino / Rubies | Arrivée | Jeux avec les Rubies |
+| Vente HDV | Réputation ≥200 et autres règles HDV | Ressources farmées ou items craftés |
+| B2B | Organisation et entités habilitées | Prix selon les règles du contrat et de l'item unique |
+| B2C | Groupe/Organisation/Nation selon habilitation | Revente selon les règles du système économique |
+| Étalages | Selon la disponibilité du système en Capitale | Taxe propre aux stands, détaillée dans EcoModule |
+| Casino / Rubies | Selon casino et monnaie concernée | Casinos Bas-Fonds et Ville Haute **distincts** |
 
----
+Prix exacts et hypothèses de revenus : [Modèle économique](Specifications/Economie/Modele_Economique.md). Ce document est une présentation des parcours, pas un CDC technique ni une source indépendante de tarifs.
 
-*WayRift — V3 — Confidentiel*
+*WayRift — parcours joueur mis en cohérence le 21 septembre 2026.*
