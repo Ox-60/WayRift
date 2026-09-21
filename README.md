@@ -8,10 +8,10 @@
 
 | Document | Utilité |
 |---|---|
-| [Récapitulatif du projet](Documentation/Recap_Projet.md) | Vue d'ensemble, à lire avec les dernières corrections ci-dessous |
+| [Récapitulatif du projet](Documentation/Recap_Projet.md) | Vue d'ensemble corrigée, sans supprimer l'ancien récapitulatif |
 | [Présentation](Documentation/Presentation.md) · [Présentation joueur](Documentation/Presentation_Joueur.md) | Concept et communication |
 | [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Roadmap V1](Documentation/Roadmaps/Roadmap_V1.md) | Versions et livraison |
-| [Journal des décisions — Devlog](Documentation/Archives/Devlog.md) | Historique daté, conservé sans réécriture des sessions passées |
+| [Journal historique](Documentation/Archives/Devlog.md) · [Continuation du 21 septembre](Documentation/Archives/Devlog_2026-09-21.md) | Historique daté et entrée de reprise ; ancienne version intacte |
 | [Registre des points ouverts](Documentation/Drafts/Points_Ouverts.md) | Hypothèses et arbitrages non décidés |
 | [Audit de synchronisation 2026-09-21](Documentation/Archives/Audit_Synchronisation_2026-09-21.md) | Traçabilité des fichiers présents et des limites de reprise |
 
@@ -47,10 +47,11 @@ La réorganisation cible **un CDC par version**, avec une section par module. **
 
 - [Lore et arc narratif](Documentation/Lore/Lore.md) ; [Groupes, Organisations et Nations](Documentation/Groupes_Organisations_Nations.md) ; [Parcours joueur](Documentation/Perspectives_Joueur.md).
 - [Équipe](Documentation/Equipe/Equipe.md) ; [Archives techniques](Documentation/Archives/Archives_Techniques.md).
+- [Photographies intégrales avant l'audit](Documentation/Archives/Snapshots/) : ancien récapitulatif, ancien Devlog et anciennes archives techniques ; conservés sans changement de contenu.
 - [Tableau métiers, réputation et VIP](Documentation/V3.Metiers_Reputation_VIP.xlsx) — conservé inchangé.
 
 ## Conventions et confidentialité
 
-**CDC** désigne exclusivement une exigence nécessitant du développement. L'architecture technique et les éléments conceptuels ont des statuts explicites ; le Devlog conserve l'historique au lieu d'être réécrit. La documentation publique du dépôt ne doit pas recevoir les exports bruts de conversations, adresses personnelles, historiques de connexion, mots de passe ni jetons d'accès.
+**CDC** désigne exclusivement une exigence nécessitant du développement. L'architecture technique et les éléments conceptuels ont des statuts explicites ; le journal conserve l'historique au lieu d'être réécrit. La documentation publique du dépôt ne doit pas recevoir les exports bruts de conversations, adresses personnelles, historiques de connexion, mots de passe ni jetons d'accès.
 
-*WayRift — Any-Way Studio · navigation vérifiée et migration conservatoire au 21 septembre 2026.*
+*WayRift — Any-Way Studio · navigation et migration conservatoire du 21 septembre 2026.*
