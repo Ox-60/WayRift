@@ -1,492 +1,64 @@
-# Récapitulatif Complet du Projet WayRift
+# Récapitulatif du projet WayRift — état documentaire au 21 septembre 2026
 
-> Document de référence pour toute personne rejoignant le projet. Synthèse des 2 sessions de conception (63 échanges).
+> **WayRift est le serveur Minecraft RP Multivers d'Any-Way Studio, distinct du hub d'animations Waystone.** Cette synthèse décrit les décisions établies, indique les contenus des futures versions et renvoie aux CDC complets. Elle ne remplace pas leurs prescriptions techniques. L'[ancienne version intégrale du récapitulatif](Archives/Snapshots/Recap_Projet_avant_audit.md) a été conservée à l'identique dans les archives : les chiffres et fonctions obsolètes y demeurent comme historique, **pas comme règles en vigueur**.
 
----
+## 1 — Périmètre, vision et architecture
 
-## Table des matières
+WayRift est un serveur **RP**, et non « Semi-RP », multivers de fantasy sombre. Les joueurs créent leur histoire et les Game Masters accompagnent les intrigues plutôt que d'imposer un scénario unique. Gameplay en deux couches non interchangeables : **Groupe/Organisation** pour le RP de proximité et les événements GM ; **Nation** pour le monde dédié, la politique, la diplomatie, les guerres KOTH et sa Puissance Nation distincte. Documentation et code sur GitHub ; architecture confirmée : **un plugin `.jar` modulaire et une base MySQL**, serveur Paper 1.21. Le bus d'événements interne, l'outil GUI et le dimensionnement sont des questions de réalisation, pas des décisions validées. Voir [Architecture détaillée](CDC/V1.CDC_Architecture_Technique.md) et [Gameplay Layers](CDC/V1.Gameplay_Layers.md).
 
-1. [Genèse du projet](#1-genèse-du-projet)
-2. [Architecture des mondes](#2-architecture-des-mondes)
-3. [Déplacements & Portails](#3-déplacements--portails)
-4. [Groupes, Organisations & Nations](#4-groupes-organisations--nations)
-5. [Claims & Territoire](#5-claims--territoire)
-6. [Mort, Coma & Revive](#6-mort-coma--revive)
-7. [Joueur — Identité, Profil & Réputation](#7-joueur--identité-profil--réputation)
-8. [Économie & HDV](#8-économie--hdv)
-9. [Guerres & KOTH](#9-guerres--koth)
-10. [Arbre de Métiers](#10-arbre-de-métiers)
-11. [Quarries & Zones d'Affluence](#11-quarries--zones-dafluence)
-12. [Système Entreprises](#12-système-entreprises)
-13. [Communication & Nametags](#13-communication--nametags)
-14. [Lore & Arc Narratif](#14-lore--arc-narratif)
-15. [Plugins — État complet](#15-plugins--état-complet)
-16. [Ce qui a été abandonné](#16-ce-qui-a-été-abandonné)
-17. [Points ouverts](#17-points-ouverts)
-18. [Équipe WayRift](#18-équipe-wayrift)
+## 2 — Mondes et portails
 
----
+Capitale commune ouverte 24 h/24 (hub, services, portails, hôpital, HDV, logements et Bas-Fonds selon version). Mondes des Nations pour habiter et bâtir, sans minerai naturel ; monde minier, présenté dans le lore comme leur passé, accessible chaque soir de **20 h à 23 h**. Les mondes propres aux entités suivent des règles d'acquisition distinctes. Le monde farm cyclique jour/nuit a été **abandonné**. Quatre types narratifs : portails **instable**, **stable**, **temporel** et **faille** ; déplacements physiques, liaisons et accès détaillés par [PortalModule](CDC/V1.CDC_PortalModule.md). Les interactions exactes de la pierre de voyage avec les quatre types demeurent un point à préciser ; ne pas la déclarer définitivement abandonnée sur la seule foi du tableau historique.
 
-## 1. Genèse du projet
+## 3 — Entités et droits territoriaux
 
-**Session 1 — 26 mai 2026**
+| Entité | Capacité confirmée | Gameplay |
+|---|---:|---|
+| Groupe | 15 | RP de proximité, hiérarchie libre, territoire acheté |
+| Organisation simple | 30 | Commerce, item unique, événements avec GM |
+| Organisation avancée | 50 | Capacité élargie, même couche de gameplay |
+| Nation | 75 gratuits, extensions payantes jusqu'à 100 | Monde dédié, politique, diplomatie et KOTH Nation |
 
-Le projet démarre avec une demande simple : créer un serveur Minecraft Java en dernière version, uniquement avec des plugins (pas de mods), et rédiger un cahier des charges des plugins à développer.
+Création de Groupe gratuite en saison 1, **35 000¢ à compter de la saison 2**. Les Nations ont leurs propres coûts par type de monde, calculés selon le modèle économique collectif puis fixés. Claims : 12 gratuits pour le palier initial, puis trois paliers achetables de 12, avec totaux 24/36/48 suivant progression ; prix et prérequis détaillés par [FactionModule](CDC/V1.CDC_FactionModule.md) et [paramètres](Specifications/Parametres.md). La Puissance du Groupe ou de l'Organisation **ne retire pas automatiquement les claims achetés**. Un ancien plafond proportionnel aux membres et la règle « zone d'affluence non claimable » contredisent certains textes plus récents : statut **à arbitrer**, jamais à fusionner artificiellement. Les organisations ont des événements GM, **pas des guerres KOTH formelles**. [NationModule](CDC/V1.CDC_NationModule.md) contient les droits, la fiscalité et la Puissance Nation ; ne pas confondre ce classement avec la Puissance/Alignement des groupes.
 
-### Concept — RP style Civilisation
+## 4 — Joueur : identité, blessure, mort, relations et criminalité
 
-- Serveur Minecraft RP Multivers inspiré du genre Civilisation
-- Des groupes de joueurs en compétition dans un style Roleplay
-- Chaque groupe peut fonder sa propre nation, choisir son système politique, développer son architecture
-- Un monde vivant, façonné par ses joueurs
+Identité RP unique, procédures de coma/Down, soins ou hôpital, wipe et contrôles GM : voir [PlayerModule](CDC/V1.CDC_PlayerModule.md). L'ancien schéma séquentiel « Agonie → Coma → Hôpital/Wipe » n'est pas une représentation fiable des dernières décisions ; utiliser le CDC correspondant et signaler les situations nécessitant clarification. Les concepts retrouvés et confirmés, avec leurs limites exactes, figurent dans [Compléments V1](Specifications/V1_Complements_Validés.md) : mariage (téléportation quotidienne, buff, vie, héritage), prisonnier (bottes, sac, cagoule), vol de coffre, racket (Down/inspection), succession, relique de fondation, propagande visuelle, toxicité cachée et succès. Les taux de vol de coffre sont documentés comme **à calibrer** ; le malus de vol/racket dépend de la réputation **de la victime seule**, strictement >300. Ne jamais inventer les durées, crafts ou modalités d'héritage manquants.
 
-### Premières décisions structurantes
+## 5 — Réputation : une échelle unique et trois notions distinctes
 
-| Décision | Valeur retenue |
+**Réputation individuelle : 0–1 200, 500 neutre.** Infâme 0–99, Suspect 100–199, Neutre bas 200–499, Neutre 500–749, Honorable 750–999, Légendaire 1 000–1 200. **HDV officiel accessible à partir de 200**, sous réserve des autres règles. Tête de mort uniquement pour les Infâmes. Modération : warn de 50, mute de 100, ban temporaire de **200 points vers 500 sans franchissement** ; exemple 1 000→800. Vol/racket : malus −3 selon action et calibrage, seulement si réputation de la victime >300 ; ne dépend jamais de la réputation du voleur. Défaite de guerre : faction perdante −10 sur son indicateur collectif pertinent ; ses joueurs au-dessus de 500 se rapprochent de 500 de 10 vers le bas et ceux au-dessous se rapprochent de 10 vers le haut ; 500 reste 500. Les systèmes **réputation joueur**, **Puissance et Alignement Groupe/Organisation** et **Puissance Nation** restent séparés. Détails et tests dans [Spécification Réputation](Specifications/ReputationModule.md).
+
+## 6 — Économie, HDV, factions et immobilier
+
+Monnaie de jeu : oboles (¢) ; seuls les tarifs et conversions explicitement validés sont canoniques. Les **Rubies s'achètent uniquement en argent réel via Tebex**, pas en oboles. Les Tokens et le prestige ont leurs règles propres. Le système HDV Steam-like figure dans les CDC historiques ; son **statut final de remplacement par AuctionHouse demeure en discussion/non tranché**, ne pas l'annoncer abandonné. Les taux historiques, seuils de marché et revenus horaires doivent être lus avec les réserves méthodologiques du [modèle économique](Specifications/Economie/Modele_Economique.md) : farm modéré d'environ 1 513¢/h, actif 3 482¢/h, occasionnel 638¢/h, **estimations de simulation, pas mesures garanties**. Le coût Groupe 35 000¢ reste la décision. Housing en V3, achat ou location : quatre prix d'achat **30 000 / 45 000 / 55 000 / 60 000¢**, loyers hebdomadaires **15 %**, soit **4 500 / 6 750 / 8 250 / 9 000¢** ; accès selon catégories VIP, +5 réputation à l'achat. Se référer au [CDC V3](CDC/V3.md#housing--parcelles) pour modalités, inactivité et objets perdus. Les revenus des entreprises, marges B2B et prix de mondes reposent sur des contextes distincts : ne pas les amalgamer.
+
+## 7 — Guerre, représentation et événements GM
+
+Guerres **KOTH Nations uniquement**, pilotées par les GM et documentées par NationModule ; les Organisations vivent des événements GM propres. Sommets de dirigeants, trophées RP de guerre, chroniques de journalistes, destruction de la Capitale en événement V2, et Tribunal RP validé : [Idées et Events GM](Idees_Events_GM.md). Tribunal : plainte d'une Nation contre une autre, GM juge, argumentation RP, verdict et conséquences potentielles décidées au cas par cas. Ne pas codifier automatiquement les amendes ou restrictions commerciales sans cahier technique et validation des paramètres. **Propagande Nation validée le 15 septembre 2026 :** campagne payée en oboles, affiches et slogans PNJ temporaires en Capitale, effet seulement visuel/RP ; prix, durée, quota et validation préalable restent ouverts.
+
+## 8 — Métiers, quarries et Bas-Fonds
+
+Métiers basiques à partir de V2 avec AdvancedJobs et AdvancedSkills ; l'arbre et les spécialités sont introduits par étapes et ne doivent pas être présentés intégralement livrés dès V2. [CDC V2](CDC/V2.md). **QuarryModule V3, non V6** ; intérim AxMines saison 1–2, quarries et biogaz saison 3. Scan préalable des zones avec probabilités et puretés des ressources **en complément de** la durabilité, usure, réparation, carburant, modules et limitation par Entreprise ; toutes les valeurs et paramètres documentés dans [CDC V3](CDC/V3.md#quarrymodule). Réserve : contradiction entre claims requis pour poser une quarry et statut claimable de certaines zones d'affluence ; arbitrage nécessaire. **Bas-Fonds V3** : accès réservé si joueur Infâme **et** faction d'alignement Infâme. Casino Bas-Fonds et casino Ville Haute sont **deux lieux distincts** ; Ville Haute sans le filtre d'accès du Bas-Fonds. Items/prix du marché noir et taux définitif du receleur à définir.
+
+## 9 — Versions V1 à V7
+
+| Version | Périmètre documentaire |
 |---|---|
-| Hiérarchie initiale | Nation (monde) > Faction (groupe RP) > Joueur |
-| Validation admin | Toute création de faction validée par un admin |
-| Monnaie | Unique sur tout le serveur (¢) |
-| PvP | Libre partout sauf zones protégées |
-| Mode de jeu | Joueur sans monde attitré = Mode Aventure partout |
+| [V1 Construction](CDC/V1.md) | Fondations, mondes, portails, joueur, entités, économie, réputation, GUI, GM, Tebex ; index conservatoire renvoyant aux 13 CDC historiques intégraux. |
+| [V2 Rébellion](CDC/V2.md) | Métiers basiques, instabilité des mondes, événements et transition de Capitale. |
+| [V3 Suprématie](CDC/V3.md) | Housing, Quarries, Bas-Fonds, nouvelle Capitale. |
+| [V4 Conquête](CDC/V4.md) | Zones d'affluence corrompues et failles temporelles ; détails non finalisés. |
+| [V5 Corruption & Faille](CDC/V5.md) | Monde minier stable, portails temporaires, recherche/objets Nations isolés en développement différé. |
+| [V6 Spécialité & Exploitation](CDC/V6.md) | Plantations et branches métiers, sans réattribuer les quarries à V6. |
+| [V7 Génération & Génétique](CDC/V7.md) | Génétique et éventuelles races, propositions pas encore toutes décidées. |
 
----
+Architecture narrative : [Lore](Lore/Lore.md) ; parcours joueur [Perspectives](Perspectives_Joueur.md) ; équipe [Equipe](Equipe/Equipe.md) ; plugins effectivement confirmés dans les CDC, autres identifiés comme candidats. Le classeur [V3 Métiers/Réputation/VIP](V3.Metiers_Reputation_VIP.xlsx) est conservé tel quel, géré personnellement par Ox.
 
-## 2. Architecture des mondes
+## 10 — Registre, limites de synchronisation et historique
 
-| Monde | Accès | Minerais | Rôle |
-|---|---|---|---|
-| Capitale | Tous, 24h/24 | Non | Hub : HDV, portails, hôpital, marché, Bas-Fonds |
-| Mondes Nations | Habitants=Survie, Autres=Aventure | Non | Vie, construction, zones d'affluence (V6) |
-| Monde Minier | Tous, 20h-23h | Oui | Farm de ressources |
-| Mondes Factions | Faction propriétaire | Config GM | Monde privé acheté |
+Lire [Points ouverts](Drafts/Points_Ouverts.md) et [Audit du 21 septembre](Archives/Audit_Synchronisation_2026-09-21.md). À cette date, le CDC V1 en ligne est **un index donnant accès aux sources historiques complètes**, et non une transcription exacte des 133 075 octets du CDC local ; V3 est une consolidation rédigée avec les trois sources historiques conservées. Cette distinction interdit de supprimer les anciennes pages comme si une équivalence de texte avait déjà été prouvée. L'[ancien récapitulatif intégral](Archives/Snapshots/Recap_Projet_avant_audit.md), l'[ancien Devlog](Archives/Snapshots/Devlog_avant_audit.md) et les [anciennes archives techniques](Archives/Snapshots/Archives_Techniques_avant_audit.md) sont archivés sans altération.
 
-### Capitale — Zones définies
+**Règle rédactionnelle :** le porteur de projet valide les règles ; les hypothèses, simulations, propositions IA et choix non tranchés restent étiquetés. La conservation historique ne leur confère aucun statut de règle active.
 
-- **Quartier officiel** : Banque, HDV, Bureau immobilier, Salle du Trône
-- **Quartier de vie** : Auberge, Hôpital (no-PvP), Marché (~15 étalages louables)
-- **Échoppes de métier** : Forgeron, Herboriste, Mécanicien, Agriculteur, Guerrier, Archer
-- **Skins** : Espace dédié pour voir et acheter des skins
-- **Panthéon** : Classement des mondes et factions les plus riches
-- **Portails** : Zone dédiée — 1 portail par monde nation
-- **Bas-Fonds (V3+)** : Zone souterraine pour joueurs Infâmes
-
-### Types de mondes factions
-
-| Type | Coût cumulé | Limite |
-|---|---|---|
-| Monde plat | 250 000¢ | 4k×4k |
-| Monde généré (Seed) | 350 000¢ | 4k×4k |
-| Monde importé | 550 000¢ | 4k×4k |
-| Monde custom (WorldPainter) | 850 000¢ | 4k×4k |
-
-> **Décision clé lore** : Le monde minier est le passé du monde joueur. Le monde joueur est vide de minerai car son passé a été épuisé par les explorateurs du futur — les joueurs eux-mêmes.
-
----
-
-## 3. Déplacements & Portails
-
-### Les 4 types de portails
-
-| Type | Comportement | Usage |
-|---|---|---|
-| **Instable** | Se referme après le passage d'un joueur | Usage unique — portails brisés du multivers |
-| **Stable** | Reste ouvert tant qu'il est activé | Navigation standard entre mondes |
-| **Temporel** | Accès permanent vers le passé | Monde minier uniquement — justification lore |
-| **Faille** | Créé par un joueur, durée limitée | Accès à un donjon (V5+) |
-
-### Évolution du système
-
-| Version | Système | Statut |
-|---|---|---|
-| Initiale | Pierre de voyage consommable par destination | **Abandonné** |
-| Version 2 | Portails dans la Capitale + commande | Partiellement retenu |
-| **Finale** | **Portails physiques interconnectés Multiverse-Core** | **Retenu V1** |
-
-### Système final
-
-- **Technologie** : Multiverse-Core Nether Portals — paires liées bidirectionnelles. Zéro dev custom.
-- **Structure** : 1 portail physique par monde, placé par les Architectes via schematic importée par GM.
-- **Interconnectés** : Entrer dans le portail de Solen (Capitale) = arriver au portail de Solen (monde Solen).
-- **Coma/Down** : Arrivée à 3 blocs aléatoires du portail destination.
-- **Refus** : Monde banni, fermé ou archivé.
-- **Bordure** : Infranchissable. Pas de menu de sélection.
-
-### Portails en V1
-
-| Portail | Statut | Destination | Rôle narratif |
-|---|---|---|---|
-| Portail minier | Actif dès le début | Passé du monde joueur | Justifie l'absence de minerai |
-| Portail instable (x1-2) | Actif — instable | Map secrète (retour auto 5s) | Lore. Signe que quelque chose est cassé. |
-| Monolithe | Inactif → actif fin V1 | Capitale (event GM) | Sa réparation clôture V1 |
-
-### 4 états joueur par monde
-
-| État | Mode de jeu | Droits |
-|---|---|---|
-| Habitant | Survie complète | Construction et minage selon claims |
-| Visiteur | Aventure | Interaction uniquement |
-| Banni | — | Portail refusé |
-
----
-
-## 4. Groupes, Organisations & Nations
-
-### Hiérarchie finale (3 niveaux)
-
-| Niveau | Membres max | Coût | Déblocage | Droits spéciaux |
-|---|---|---|---|---|
-| **Groupe** | XX | Gratuit S1, 10 000¢ dès S2 | Création en jeu | Claims, guerres GM |
-| **Organisation simple** | 25 | + ticket staff | 10 membres actifs + 7j activité | Item unique B2B, contenu GM |
-| **Organisation avancée** | 50 | + ticket staff | 15 membres actifs + hiérarchie complète | Caisses organisation |
-| **Nation** | 100 | Selon monde | Ressources + argent + ticket staff | Monde dédié, guerres inter-nations |
-
-### Flux de création
-
-```
-1. Joueur crée la faction en jeu (paiement débité immédiatement)
-2. Statut : PENDING — notification staff/GM
-3. Staff valide (/faction admin validate) -> ACTIVE
-   ou refuse (/faction admin refuse) -> remboursement automatique
-4. Si délai 24h dépassé sans action -> chef dans Rewards Publics
-```
-
-### Dissolution
-
-```
-CONDITIONS :
-  Chef inactif +14j sans responsable actif
-  Inactivité générale -50% pendant 1 mois
-  Chef dissout volontairement (/f dissolve)
-
-CALENDRIER :
-  Jeudi 20h  -> MODE PILLAGE (4h) — claims accessibles à tous
-  Samedi 18h -> suppression définitive + régénération zone
-```
-
----
-
-## 5. Claims & Territoire
-
-### 2 types de claims (OxyTowns)
-
-| Type | Profondeur max | Limite | Reset | Usage |
-|---|---|---|---|---|
-| **Territoire** | Y=40 | Selon puissance faction | Non | Construction, bâtiments |
-| **Farm** | Bedrock | Faction:16 / Groupe:8 / Solo:4 | 1x/semaine | Minage, farm |
-
-### Profondeurs selon situation
-
-| Situation | Profondeur max |
-|---|---|
-| Claim Territoire | Y=40 |
-| Claim Farm | Bedrock (pas de limite) |
-| Hors claim | Y=50 (en dessous : interdit) |
-| Monde Minier | Tous les blocs minables |
-
-### Droits d'accès
-
-| Profil | Claim protégé | Claim ineffectif |
-|---|---|---|
-| Membre de la faction | Survie complète | Survie complète |
-| Non-membre (neutre) | Mode Aventure | Mode Aventure |
-| Ennemi (guerre GM) | Mode Aventure | Survie complète — casse et pose libre |
-
----
-
-## 6. Mort, Coma & Revive
-
-### Système final — ReviveMe
-
-| Phase | Déclencheur | Comportement | Plugin |
-|---|---|---|---|
-| Avertissement | Vie < 3 cœurs | Effet visuel troublé | ReviveMe config |
-| Down/Coma | Vie = 0 (PvP uniquement) | Peut bouger. Inventaire fouillable. | ReviveMe |
-| Revive collègue | Accroupi sur le Down | V1 : tous. V2+ : Médecin uniquement. | ReviveMe |
-| Revive GM | /revive @joueur here | Revive + TP sur place | ReviveMe |
-| Hôpital | Countdown écoulé | Respawn hôpital Capitale | ReviveMe + Multiverse |
-| Wipe | /wipe me | Supprime connexions sauf XP et achats | Custom léger |
-
-> En V2 : permission ReviveMe restreinte au rang LuckPerms `medecin`. Zéro dev supplémentaire.
-
----
-
-## 7. Joueur — Identité, Profil & Réputation
-
-### Identité RP
-
-- **Nom RP** : Prénom + Nom. La combinaison entière doit être unique (Levenshtein ≤ 2 bloquée)
-- **Serment** : Livre à signer obligatoirement à la première connexion
-- **Wipe** : Nouveau nom RP, nouveau personnage. Blocage 3-5 jours.
-
-### Réputation (0-100)
-
-| Score | Label | Nameplate | Accès | Restriction |
-|---|---|---|---|---|
-| 80-100 | Légendaire | Or | Zones VIP Capitale | — |
-| 60-79 | Honorable | Vert clair | — | — |
-| 40-59 | Neutre | Gris | — | — |
-| 20-39 | Neutre bas | Gris foncé | — | — |
-| 10-19 | Suspect | Orange | — | Interdit HDV officiel |
-| 0-9 | **Infâme** | Rouge + tête de mort | Bas-Fonds | Interdit HDV officiel |
-
-- **Tête de mort** : Sur joueurs Infâmes (< 10) via CustomNameplates + LuckPerms rank `infame`
-- **Limite** : +10 points max par semaine
-- **Vote réputation** : Payer ses impôts génère des votes attribuables à n'importe quel joueur
-
-> La réputation Infâme est un **choix de gameplay conscient** — pas uniquement une punition.
-
----
-
-## 8. Économie & HDV
-
-### Monnaies
-
-| Monnaie | Usage | Obtention |
-|---|---|---|
-| Oboles (¢) | Monnaie globale unique | En jeu |
-| Rubies | VIP/prestige, casino | Euros ou beaucoup d'Oboles (sens unique) |
-
-### HDV — AuctionHouse configuré
-
-- Offres de vente uniquement (pas d'ordres d'achat)
-- Liste blanche des items autorisés à la vente
-- Taxes : 15% Capitale + 10% faction = 25%. Étalages loués : 15%
-- Durée listing : 7 jours + 7 jours récupération Ender Chest
-- Accès interdit aux joueurs réputation < 200 (échelle 0-1200)
-
-### Commerce inter-entités
-
-```
-ENTREPRISE DE PRODUCTION :
-  -> Vend UNIQUEMENT à groupes, organisations, nations
-  -> Prix : 75% à 125% du prix constructeur
-  -> INTERDIT de vendre directement aux joueurs individuels
-
-GROUPE / ORGA / NATION ACHETEUR :
-  -> Peut revendre à joueurs individuels
-  -> Prix minimum : 125% du prix constructeur
-```
-
----
-
-## 9. Guerres & KOTH
-
-- **Guerres KOTH réservées aux Nations uniquement** — validées et suivies par un GM
-- Les Organisations ont des événements organisés par les chefs et les GM (pas de guerres formelles)
-- GM lance chaque manche avec une commande
-- **1 manche gagnée = 1 point. Premier à 3 points gagne.**
-- Si défaite écrasante : GM peut déclencher une attaque directe de la ville perdante
-- 1 position par monde : monde de l'attaquant, monde du défenseur, monde neutre
-
----
-
-## 10. Arbre de Métiers
-
-> ⚠️ Les métiers arrivent en V2 (basiques) et se complètent en V6. Rien en V1.
-
-| Branche | Base | Spé 1 | Spé 2 | Spé 3 |
-|---|---|---|---|---|
-| Mysticisme | — | Médecin / Clerc | Occultiste / Nécromancien | — |
-| Guerre | — | Assassin | Éclaireur | Guerrier |
-| Artisanat | Mineur | Mécanicien | Canalisateur | Forgeron |
-| Culture | — | Herboriste | Agriculteur | — |
-| Divers | Horloger | Vote nuit, Pantin NPC | — | — |
-
----
-
-## 11. Quarries & Zones d'Affluence
-
-> ⚠️ Les Quarries arrivent en V6.
-
-- **Zone d'affluence** : Région WorldGuard avec flag `quarry-allowed`
-- **Condition** : La quarry doit être sur un chunk claimé par sa faction dans la zone
-
-### Probabilités
-
-| Ressource | Chance | Condition | Pur possible |
-|---|---|---|---|
-| R1 | 80% | Si en zone d'affluence | Oui |
-| R2 | 35% | Si R1 présente | Oui |
-| R3 | 15% | Si R2 présente | Non — re-roll auto |
-| R4 | 6% | Si R3 présente | Non |
-| R5 | 2% | Si R4 présente | Non |
-
-### Modules quarry (3 slots)
-
-| Module | Effet |
-|---|---|
-| Vitesse | Production +1/3, consommation +1/6 |
-| Rendement | Quantité +1/3, stockage -1/6 |
-| Solidité | Moins de maintenance |
-| Stockage | Capacité +1/3, quantité -1/6 |
-| Réservoir | Capacité combustible +1/3 |
-| Économie | Consommation -1/3, réservoir -1/4 |
-
----
-
-## 12. Système Entreprises
-
-| Type | Icône | Clients cibles |
-|---|---|---|
-| Construction | ⚒️ | Joueurs et factions |
-| Ingénieurs | 💡 | Joueurs et factions (Mécanicien requis) |
-| Terraform | ⛏️ | Joueurs et factions |
-| Journalisme | 📰 | Staff et factions |
-| **Production** | 🏭 | **Groupes, organisations, nations UNIQUEMENT** |
-| Vente | 🛒 | Joueurs et factions |
-
-**Coffre de production** :
-- Producteurs : déposent uniquement
-- Vendeurs : retirent uniquement
-- Vendeur : limité à UNE seule organisation
-
----
-
-## 13. Communication & Nametags
-
-- **PlasmoVoice** : Proximity uniquement. Chuchotement 5 blocs.
-- **Chat** : Emotes RP (/me /do /say /chuchoter) permanentes. Chat libre en journée.
-- **Nametags** : Invisibles par défaut (ProAntiTab). Visibles si présentation mutuelle (CustomNameplates + LuckPerms).
-- **Tête de mort** : Sur joueurs Infâmes (réputation < 10) via CustomNameplates + LuckPerms rank `infame`.
-- **Prénoms RP** : Disponibles dans le Tab (complétion automatique).
-- **Report** : Prénom RP OU pseudo MC.
-
----
-
-## 14. Lore & Arc Narratif
-
-> *Les joueurs sont des explorateurs du multivers ayant franchi un portail instable qui s'est refermé derrière eux. Bloqués sans ressources, ils doivent survivre et réparer le monolithe.*
-
-| Version | Mot-clé | Description | Clôture |
-|---|---|---|---|
-| V1 | Construction | Arrivée, nations, réparation du monolithe | Event GM : monolithe réparé → portail Capitale actif |
-| V2 | Rébellion | Exploration multivers, mondes instables, métiers basiques | Destruction scénarisée de la Capitale |
-| V3 | Suprématie | Nouvelle Capitale autoritaire. Réputation. Métiers incomplets. | — |
-| V4 | Conquête | Zones d'affluence corrompues. Portails miniers surchargés. | — |
-| V5 | Corruption & Faille | Monde minier stable. Portails temporaires craftables. | Joueurs craftent leur premier portail → donjon |
-| V6 | Spécialité & Exploitation | Quarries, plantations, branches métier complètes | — |
-| V7 | Génération & Génétique | Finalisation métiers. Races possibles. Génétique machines. | — |
-
----
-
-## 15. Plugins — État complet
-
-### Confirmés
-
-| Plugin | Rôle | Priorité |
-|---|---|---|
-| Vulcan 2.9.7.23 | AntiCheat secondaire | 🔴 Critique |
-| CustomNameplates 3.0.39 | Nameplates RP. Tête de mort Infâme. | 🔴 Critique |
-| OxyTowns 1.1.0 | Claims — 1 seul type | 🔴 Critique |
-| ProAntiTab 2.3.4 | Masque joueurs dans le Tab | 🟠 Haute |
-| LibsDisguises 11.0.18 | Déguisements GM | 🟠 Haute |
-| AdvancedBanX 3.1.0 | Warns, mutes, bans | 🔴 Critique |
-| AntiXray 3.0 | Masquage blocs côté client | 🔴 Critique |
-| Axiom 5.4.2 | Éditeur monde Architectes | 🟠 Haute |
-| AxMines 1.7.0 | Zones farm régénérables monde minier | 🟠 Haute |
-| BetonQuest | Scripts événements, dialogues PNJ | 🟠 Haute |
-| Citizens 2.0.42 | PNJ interactifs | 🟠 Haute |
-| CoreProtect-CE 23.2 | Anti-grief, logs, rollback | 🔴 Critique |
-| EssentialsX 2.22.1 + Chat/Discord/Link | Commandes staff + chat + Discord | 🔴 Critique |
-| FastAsyncWorldEdit 2.15.3 | Terraforming admin | 🟠 Haute |
-| Grimac 2.3.74 | AntiCheat principal | 🔴 Critique |
-| ItemsAdder 4.0.17 | Items custom | 🟠 Haute |
-| LuckPerms 5.5.55 | Rangs et permissions — central à tout | 🔴 Critique |
-| Multiverse-Core 5.7.0 | Mondes + portails Nether | 🔴 Critique |
-| PlaceholderAPI 2.12.2 | Variables dynamiques | 🔴 Critique |
-| PlasmoVoice | Proximity voice | 🔴 Critique |
-| ProtocolLib | Packets réseau / GUI | 🔴 Critique |
-| SkinsRestorer | Skins custom | 🟠 Haute |
-| TAB 6.0.3 | Nametags, tablist, prénoms RP | 🟠 Haute |
-| Tebex 2.4.2 | Boutique en ligne | 🟠 Haute |
-| Vault | API économique | 🔴 Critique |
-| WorldGuard 7.0.17 | Zones protégées | 🔴 Critique |
-
-### À valider pour V1
-
-| Plugin | Besoin | Statut |
-|---|---|---|
-| ReviveMe | Down state, revive collègue, hôpital, effet visuel | ⏳ À confirmer |
-| SaberFactions ou ImprovedFactions | Base groupes/factions, hiérarchie, diplomatie | ⏳ À confirmer |
-| ReputationPlugin | Réputation 0-100, seuils, PlaceholderAPI | ⏳ À confirmer |
-| AuctionHouse | HDV avec liste blanche items | ⏳ À confirmer |
-| ChestProtect | Protection coffres individuelle (max 2/joueur) | ⏳ À confirmer |
-
-### En suspend (versions futures)
-
-| Plugin | Besoin | Version |
-|---|---|---|
-| EcoCrates | Boutique cosmétique / lootbox | V2 |
-| AdvancedJobs | Arbre de métiers | V2 |
-| AdvancedSkills | Skills et talents | V2 |
-| CustomFishing | Pêche custom | V3 |
-| DungeonMMO | Générateur de donjons | V5 |
-| Quarry plugin | Machines quarry | V6 |
-| Talismans | Items passifs | V6 |
-
----
-
-## 16. Ce qui a été abandonné
-
-| Mécanique | Remplacée par | Raison |
-|---|---|---|
-| Pierre de voyage consommable | Portails physiques Multiverse-Core | Trop complexe, portails plus immersifs |
-| Agonie 3 minutes | Effet visuel < 3 cœurs + Down ReviveMe | ReviveMe couvre le besoin |
-| Coma spectateur ancré 9 chunks | Down state mobile ReviveMe | Comportement natif ReviveMe |
-| Matrice droits 4 profils | 2 états membre/non-membre + guerre GM | OxyTowns gère nativement |
-| KOTH accord des chefs multi-semaines | GM lance chaque manche | Aucune automatisation nécessaire |
-| HDV Steam Market custom | AuctionHouse configuré | Reporté en V2 |
-| Pot de taxe physique | Commande /f pay simple | Reporté en V2 RP |
-| Système politique (Monarchie, République...) | Joueurs font comme ils veulent | Pas de valeur ajoutée |
-| Tête de mort sur joueurs tueurs | Tête de mort sur joueurs Infâmes | Plus cohérent avec la réputation |
-| Quarries en V3 | Quarries en V6 | Plugin dédié nécessaire |
-| Monde farm cyclique jour/nuit | Monde minier 20h-23h | Plus simple et plus narratif |
-
----
-
-## 17. Points ouverts
-
-| # | Point | Priorité |
-|---|---|---|
-| 1 | Excel fonctionnement global / saisons / économie | 🔴 Haute |
-| 2 | Factions plugin — choix définitif | 🔴 Haute |
-| 3 | ReviveMe — test de compatibilité | 🔴 Haute |
-| 4 | Heure limite manches KOTH | 🟠 Moyenne |
-| 5 | Valeurs X réputation | 🟠 Moyenne |
-| 6 | Mondes instables V2 — contenu | 🟠 Moyenne |
-| 7 | Bas-Fonds — fonctionnement complet | 🟠 Moyenne |
-| 8 | Portails de poche — durée | 🟡 Faible |
-| 9 | V7 Génétique / Races | 🟡 Faible |
-| 10 | Salaires internes | 🟡 Faible |
-
----
-
-## 18. Équipe WayRift
-
-| Rôle | Pseudo | Notes |
-|---|---|---|
-| Chef de projet | **Ox (Ox60)** | Gestion demandes équipes, structuration, décisions stratégiques |
-| Lore & Cohérence | **Hikari** | Supervision lore, cohérence narrative |
-| Référent dev + dev | **ExiLie** (+ Tom_ptrs) | Vision large du projet |
-| Développeur (IT + dev) | **FrozenSquid** | Site WayRift, IT projet Event |
-| Développeur | Ostore | — |
-| Développeur | Flobanai | — |
-| Développeur | Lethariar | — |
-| Développeur | DayStay | — |
-| Développeur | MiroTenshi | — |
-| Référent build | **Adarish** | Schémas, thèmes et jalons déjà avancés |
-| Builder | MoonGlacemm | — |
-| Builder + Trame RP | MisterML | Trames RP après ouverture |
-| Builder | Kylow | — |
-| Builder + Trame RP | Wapanda | Trames RP après ouverture |
-| Responsable staff | LoupGris | Recrutement et bonne entente |
-| Site web (externe) | BouhBouw | Réalisation du site web WayRift |
-
-> En négociation avec un fournisseur/développeur : 4 VPS + aide au développement.
->
-> Staffs potentiels à intégrer : Racine, Furial Primus, Wagz, Anvil0.
-
----
-
-*WayRift — V3 — Confidentiel — Usage interne uniquement*
+*WayRift — Any-Way Studio — synthèse cohérente et documentée, 21 septembre 2026.*
