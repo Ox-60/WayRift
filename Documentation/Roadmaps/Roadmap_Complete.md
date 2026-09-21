@@ -1,47 +1,47 @@
-# Roadmap Complète — V1 à V7
+# Roadmap WayRift — V1 à V7
+
+> Vue d'ensemble de conception au 21 septembre 2026. **Une version cible n'est pas la preuve qu'un module est livré.** Les plugins envisagés ne sont pas automatiquement installés ou définitivement choisis. Les CDC fournissent les détails ; le [registre des points ouverts](../Drafts/Points_Ouverts.md) indique ce qui manque encore.
 
 ## Vue d'ensemble
 
-| Phase | Mot-clé | Contenu principal |
+| Phase | Nom | Périmètre prévu et statut |
 |---|---|---|
-| **V1** | Construction | Portails Multiverse-Core, Factions+OxyTowns, ReviveMe, AuctionHouse HDV, ReputationPlugin |
-| **V2** | Rébellion | Métiers AdvancedJobs+Skills, KOTH GM, boutique EcoCrates, mondes instables, destruction Capitale |
-| **V3** | Suprématie | Nouvelle Capitale, réputation faction, métiers incomplets, EcoItems, CustomFishing |
-| **V4** | Conquête | Zones d'affluence corrompues, portails miniers surchargés, commerce B2B actif |
-| **V5** | Corruption & Faille | Monde minier stable, portails temporaires craftables, DungeonMMO donjons |
-| **V6** | Spécialité & Exploitation | Plantations, branches métier complètes, parcelles immobilières |
-| **V7** | Génération & Génétique | Races possibles, génétique machines/plantations, finalisation métiers |
-| **VLT** | Vision | Catastrophes GM, tribunal RP, héritage, saisons politiques avancées |
+| **V1** | Construction | Capitale, mondes Nation sans minerai, monde minier temporel 20 h–23 h, portails physiques, Groupes/Organisations/Nations, claims, blessure/Down, économie et réputation individuelle |
+| **V2** | Rébellion | Métiers de base (AdvancedJobs/AdvancedSkills), mondes instables, boutique cosmétique et événements GM ; destruction scénarisée de la Capitale en clôture |
+| **V3** | Suprématie | Nouvelle Capitale, **Housing achat/location**, Bas-Fonds, **QuarryModule custom + scan/pureté et durabilité + biogaz**, métiers encore incomplets |
+| **V4** | Conquête | Zones d'affluence corrompues, portails miniers instables/failles temporelles, extension économique à spécifier |
+| **V5** | Corruption & Faille | Monde minier stable et défendable, portails temporaires craftables vers donjons ; recherche/boutique/artefacts des Nations **V5 ou après, cadrage différé, non prêts au développement** |
+| **V6** | Spécialité & Exploitation | Plantations et spécialités métier complètes ; ne pas réintroduire les Quarries ou l'acquisition initiale des logements comme nouveautés de V6 |
+| **V7** | Génération & Génétique | Génétique des machines et plantations, éventuelles races et finalisation selon arbitrages ultérieurs |
+| **Long terme** | Vision | Catastrophes et événements GM plus larges, héritage et institutions selon décisions ; ne pas déplacer automatiquement Tribunal RP ou Propagande, concepts déjà validés |
 
----
+## V1 — fondations
 
-## V1 — Construction (Juillet 2025)
+- **Mondes :** Capitale ouverte 24 h/24, mondes de Nations sans minerai naturel, monde minier temporel 20 h–23 h, éventuels mondes propres aux entités selon acquisition validée.
+- **Portails :** physiques et interconnectés ; Instable, Stable, Temporel, Faille, avec activation différée selon version. Monolithe inactif au départ puis réparé lors de l'événement de clôture.
+- **Entités :** Groupe jusqu'à 15 membres (gratuit saison 1, 35 000¢ à partir de saison 2) ; Organisation simple 30, avancée 50 ; Nation 75 gratuits, extensions payantes jusqu'à 100. Les Nations ont une couche de gameplay distincte.
+- **Claims :** un type OxyTowns, achats et paliers ; **les deux plafonds contradictoires doivent encore être arbitrés**. Ils ne sont pas liés à un retrait automatique par Puissance.
+- **PlayerModule :** blessure, Down/coma, secours, hôpital, wipe et procédures staff suivant le CDC. Les variantes historiques de seuil d'alerte à deux/trois cœurs nécessitent vérification, pas une nouvelle règle ici.
+- **HDV :** statut de la personnalisation Steam-like versus AuctionHouse **en discussion / non tranché** ; seuil de réputation 200, taxes et catalogue suivant EcoModule.
+- **Réputation :** joueur 0–1 200, neutre 500, Infâme <100, Suspect 100–199, Légendaire ≥1 000 ; [spécification canonique](../Specifications/ReputationModule.md).
+- **KOTH : réservés aux Nations dès qu'elles sont éligibles**, sans attendre mécaniquement la version V2 ; les Organisations disposent d'autres événements organisés avec les GM.
 
-- **Mondes** : Capitale (24h/24), Nations (pas de minerai), Monde Minier (20h-23h), Mondes Factions
-- **Portails** : Multiverse-Core Nether Portals. 1 minier actif + 1-2 instables lore + 1 monolithe inactif
-- **Groupes** : Créés en jeu. Organisations via ticket staff. Nations via ressources + ticket
-- **Claims** : OxyTowns. 1 seul type de claim.
-- **Mort** : ReviveMe — effet visuel < 3 cœurs, Down, revive collègue, hôpital, wipe
-- **HDV** : AuctionHouse liste blanche. Taxes 15%+10%
-- **Réputation** : ReputationPlugin + LuckPerms. 0-1200 (neutre 500). Infâme <100, Suspect <200 — voir CDC V1.md (section ReputationModule) pour le détail
+## V2 — rébellion
 
-## V2 — Rébellion
+AdvancedJobs et AdvancedSkills ont des rôles complémentaires : métiers et progression par la pratique, compétences en arrière-plan. Le nombre simultané de métiers/expertises est encore **en discussion**. Mondes instables avec contenu et fréquence à définir. Boutique cosmétique via Tebex ; Rubies achetées en argent réel uniquement. La destruction de la Capitale est un événement RP orchestré par les GM, sans développement spécifique validé pour cet événement.
 
-- Métiers basiques (AdvancedJobs + AdvancedSkills) — progression naturelle par la pratique (voir V1.CDC_Entreprises pour le principe)
-- Boutique cosmétique EcoCrates + Tebex. Rubies (achat internet uniquement).
-- Mondes instables — contenu aléatoire liste GM
-- **Clôture V2** : Destruction de la Capitale par les joueurs
+## V3 — suprématie
 
-> ⚠️ Les Guerres KOTH sont exclusives aux Nations (voir V1.CDC_NationModule) — pas liées à une version précise, disponibles dès qu'une faction atteint le statut Nation, même en V1.
+- Housing : achat 30k/45k/55k/60k¢ selon quatre catégories ; location hebdomadaire à 15 % du prix, règles d'inactivité et d'objets perdus. [CDC V3](../CDC/V3.md#housing--parcelles).
+- Quarries : AxMines seulement temporaire S1–S2, quarries custom dès S3/V3 selon la roadmap. Le scan/pureté avant pose **et** la durabilité après pose coexistent ; aspects d'équilibrage en suspens. [CDC V3](../CDC/V3.md#quarrymodule).
+- Bas-Fonds : double condition Infâme individuel + faction d'alignement Infâme ; **casino Ville Haute distinct et ouvert sans le filtre Bas-Fonds**. [CDC V3](../CDC/V3.md#bas-fonds--marché-noir).
 
-## V3+ — Phases suivantes
+## V4 à V7 — développements différés
 
-- **V3** : Nouvelle Capitale autoritaire. Réputation faction. Métiers incomplets.
-- **V4** : Zones d'affluence corrompues. Commerce B2B actif.
-- **V5** : Monde minier stable. Portails temporaires → donjons DungeonMMO.
-- **V6** : Plantations. Branches métier complètes. (Quarries déplacées en V3 — voir V3.CDC_QuarryModule.md)
-- **V7** : Races (peut-être). Génétique. Finalisation métiers.
+Ces versions possèdent des pages CDC comme périmètres et placeholders, **pas des cahiers exhaustifs prêts à coder**. V5 Recherche/Boutique/Artefacts est réservé aux Nations et comporte de nombreuses propositions historiques non encore validées, dont plusieurs incompatibilités avec les claims achetés, les portails physiques et la séparation des scores de Nation. La version finale, les coûts et les bonus restent à décider. V6 porte les spécialités/plantations ; V7 la génétique et les éventuelles races.
 
----
+## Lecture et gouvernance
 
-*WayRift — V3 — Confidentiel*
+[CDC V1](../CDC/V1.md) · [V2](../CDC/V2.md) · [V3](../CDC/V3.md) · [V4](../CDC/V4.md) · [V5](../CDC/V5.md) · [V6](../CDC/V6.md) · [V7](../CDC/V7.md) · [modèle économique](../Specifications/Economie/Modele_Economique.md) · [journal](../Archives/Devlog_2026-09-21.md). L'historique de conception demeure dans le Git et les snapshots ; les anciennes dates de feuille de route ne sont pas des dates de lancement garanties.
+
+*WayRift — roadmap générale harmonisée le 21 septembre 2026.*
