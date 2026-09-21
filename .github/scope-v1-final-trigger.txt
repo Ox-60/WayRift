@@ -1,0 +1,1 @@
+Déclencheur ponctuel de la seconde vérification fonctionnelle V1 ; supprimé automatiquement après le commit.
