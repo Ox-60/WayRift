@@ -1,0 +1,1 @@
+Finalize scope cleanup with whitespace-normalized drafts and remove temporary files.
