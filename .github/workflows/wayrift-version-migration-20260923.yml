@@ -1,0 +1,49 @@
+name: WayRift version migration 2026-09-23
+on:
+  push:
+    paths:
+      - '.github/wayrift-version-migration-trigger.txt'
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply recorded version decisions and preserve full sources
+        shell: bash
+        run: |
+          python3 -m py_compile .github/wayrift-version-migration-20260923.py
+          python3 .github/wayrift-version-migration-20260923.py
+          git diff --check
+          git diff --stat
+      - name: Verify invariants and commit everything without temp scripts
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          a=Path('Documentation/CDC')
+          v1=(a/'V1.md').read_text();v3=(a/'V3.md').read_text();v4=(a/'V4.md').read_text();v5=(a/'V5.md').read_text();v6=(a/'V6.md').read_text();v7=(a/'V7.md').read_text()
+          assert '## CDC — NationModule' not in v1
+          assert '## CDC — ReputationModule' not in v1
+          assert '### Rang de Prestige — Arbre de compétences' not in v1
+          assert '## CDC — Housing & Parcelles (V3)' not in v3
+          assert '## CDC — Housing & Parcelles (V4)' in v4
+          assert '### Failles — Détail (V5+)' in v5
+          assert 'première version pouvant créer' in v6
+          assert 'objectifs collectifs' in v7
+          assert 'Banque / coffre de faction — UN SEUL système V1' in v1
+          assert Path('Documentation/Drafts/NationModule_historique_a_ventiler.md').exists()
+          assert Path('Documentation/Drafts/ReputationModule_historique_a_ventiler.md').exists()
+          assert Path('Documentation/Drafts/Recherche_Boutique_Nation_historique_a_ventiler.md').exists()
+          print('ALL_VERSION_INVARIANTS_PASSED')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          rm -f .github/wayrift-version-migration-20260923.py .github/wayrift-version-migration-trigger.txt .github/workflows/wayrift-version-migration-20260923.yml
+          git add -A
+          git diff --cached --check
+          git commit -m 'docs: repartition CDC V1–V7 according to Ox decisions, with source snapshots'
+          git push origin HEAD:main
