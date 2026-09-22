@@ -1,0 +1,41 @@
+name: WayRift second scope pass 2026-09-23
+on:
+  push:
+    paths:
+      - '.github/wayrift-scope-second-pass-trigger.txt'
+permissions:
+  contents: write
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Repair residual premature V1 mechanics and preserve sources
+        shell: bash
+        run: |
+          python3 .github/wayrift-scope-hotpatch-20260923.py
+          python3 -m py_compile .github/wayrift-scope-fix-20260923.py
+          python3 .github/wayrift-scope-fix-20260923.py
+          git diff --check
+          git diff --stat
+      - name: Re-check scope and push clean commit
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          s=Path('Documentation/CDC/V1.md').read_text()
+          for marker in ('## CDC — NationModule','## CDC — ReputationModule','#### Conditions de malus réputation','#### Alignement — Calcul (Étoiles)','Malus de réputation :','market.hdv-min-reputation','eco.revenue-farmer-ratio'):
+              assert marker not in s,marker
+          assert '### Banque / coffre de faction — UN SEUL système V1' in s
+          assert Path('Documentation/Drafts/Alignement_Groupe_historique_a_ventiler.md').exists()
+          print('SECOND_PASS_VERIFIED')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          rm -f .github/wayrift-scope-hotpatch-20260923.py .github/wayrift-scope-fix-20260923.py .github/wayrift-scope-second-pass-trigger.txt .github/workflows/wayrift-scope-second-pass-20260923.yml
+          git add -A
+          git diff --cached --check
+          git commit -m 'docs: defer score-based V1 effects, keep legacy formulas in drafts'
+          git push origin HEAD:main
