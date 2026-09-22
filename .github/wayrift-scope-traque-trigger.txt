@@ -1,1 +1,0 @@
-Final review found reputation-only GM event and score sanctions prematurely listed in V1. Move with snapshots.
