@@ -1,1 +1,0 @@
-Execute migration of WayRift CDC versions from documented decisions. Backup source first and verify scope.

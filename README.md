@@ -14,13 +14,13 @@
 
 | Version | Document et statut |
 |---|---|
-| **V1 — Construction** | [CDC V1, périmètre d'ouverture uniquement](Documentation/CDC/V1.md). Architecture, monde et portails initiaux, joueur, groupes/organisations, Nations, économie et réputation nécessaires à V1, permissions, events et rangs présents au lancement. Les Failles/donjons, Housing, contenu d'entreprises différé et recherche/artefacts ont été sortis. La pondération de Puissance Nation dépendait de systèmes futurs : sa formule V1 doit être revalidée avant codage. |
-| **V2 — Rébellion** | [CDC V2](Documentation/CDC/V2.md) : métiers de base et fonctionnalités propres à cette étape ; choix non finalisés qualifiés. |
-| **V3 — Suprématie** | [CDC V3](Documentation/CDC/V3.md) : Housing, Bas-Fonds, Quarries scan/pureté ET durabilité ; éléments anciennement rangés dans V1 reclassés et sourcés. |
-| **V4 — Conquête** | [CDC V4](Documentation/CDC/V4.md) : périmètre provisoire. |
-| **V5 — Corruption & Faille** | [CDC V5](Documentation/CDC/V5.md) : Failles/donjons reclassés, Recherche/Boutique/Artefacts des Nations toujours à arbitrer avant développement. [Archive de la proposition V5](Documentation/Archives/Snapshots/V5_avant_requalification.md). |
-| **V6 — Spécialité & Exploitation** | [CDC V6](Documentation/CDC/V6.md) : périmètre provisoire. |
-| **V7 — Génération & Génétique** | [CDC V7](Documentation/CDC/V7.md) : périmètre provisoire. |
+| **V1 — Construction** | [CDC V1](Documentation/CDC/V1.md) — Groupes/Organisations V1, banque = coffre de faction unique, taxes/impôts et données, sans Nation officielle ni réputation active. |
+| **V2 — Rébellion** | [CDC V2](Documentation/CDC/V2.md) — métiers, noyau Réputation et consultation ordinaire/admin ; consultation modération en V1. |
+| **V3 — Suprématie** | [CDC V3](Documentation/CDC/V3.md) — Quarries, Bas-Fonds, extension Réputation/son classement, votes Groupes, mariage, prestige, VIP provisoire et facilités commerciales non arbitrées. |
+| **V4 — Conquête** | [CDC V4](Documentation/CDC/V4.md) — Housing intégral ; outils commerciaux V3/V4 restant à ventiler un par un. |
+| **V5 — Corruption & Faille** | [CDC V5](Documentation/CDC/V5.md) — failles, donjons et artefacts personnels, sans Nations. |
+| **V6 — Spécialité & Exploitation** | [CDC V6](Documentation/CDC/V6.md) — Nations officielles et commerce Nation–Organisation ; plantations/spécialités historiques. |
+| **V7 — Génération & Génétique** | [CDC V7](Documentation/CDC/V7.md) — Puissance Nation, propagande, émissaires, objectifs collectifs artefacts ; génétique historique. |
 
 ### Règles transversales et décisions communes
 

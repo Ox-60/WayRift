@@ -1,6 +1,6 @@
 # Roadmap V1 — Juillet 2025
 
-> Feuille de route historique de la V1, maintenue cohérente avec les décisions encore actives. Le [CDC V1 consolidé](../CDC/V1.md) reste la source fonctionnelle détaillée.
+> Feuille de route historique de la V1 : les anciens intitulés ou choix de plugins non corrigés ne prévalent pas sur les arbitrages du 23 septembre. Voir [Décisions explicites](../Specifications/Decisions_Versions_2026-09-23.md). Le [CDC V1 consolidé](../CDC/V1.md) reste la source fonctionnelle détaillée.
 
 ## Plugins confirmés
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | ReviveMe | Down state, revive collègue, hôpital, effet visuel | ⏳ À confirmer |
 | SaberFactions ou ImprovedFactions | Base groupes/factions, hiérarchie, diplomatie | ⏳ À confirmer |
-| ReputationPlugin | Réputation 0–1200, seuils et PlaceholderAPI ; voir [spécification Réputation](../Specifications/ReputationModule.md) | ⏳ À confirmer |
+| ReputationPlugin | **Différé : noyau V2 / extensions V3**, non requis pour V1 ; consultation des logs de modération V1 à assurer séparément | ↗ V2/V3 |
 | AuctionHouse | HDV avec liste blanche items ; choix final versus Steam-like custom toujours ouvert | ⏳ À confirmer |
 | ChestProtect | Protection coffres individuelle (max 2/joueur) | ⏳ À confirmer |
 
@@ -55,16 +55,20 @@
 | Identité RP (nom unique) | Levenshtein, serment, combinaison prénom+nom unique | Moyenne |
 | Wipe joueur | Suppression sélective connexions plugins sauf compte et achats | Légère |
 | Regen monde joueur hors claim | FAWE + API OxyTowns pour chunks libres vs claimés | Légère |
-| Hooks FactionModule | Validation GM, dissolution calendrier, KOTH score | Légère |
-| Vote réputation via impôts | Hook FactionModule → système de réputation | Légère |
+| Hooks FactionModule | Groupes/Organisations, banque/coffre unique, fiscalité et journaux ; aucun KOTH Nation avant V6 | Légère |
+| Données fiscales pour réputation ultérieure | Impôts/taxes V1 avec journaux exploitables par noyau V2 ; votes Groupe V3 | À préciser |
 
 ## Décisions V1 réconciliées
 
 - Groupe : gratuit en S1, **35 000¢ à partir de S2**.
 - Claims : **24 / 36 / 48** maximum pour Groupe / Organisation simple / Organisation avancée ; ancien ratio « 1 claim pour 2 membres » obsolète.
-- Réputation : **0–1 200**, neutre 500 ; tête de mort uniquement Infâme.
-- KOTH : **Nations uniquement** dès qu'elles sont éligibles.
+- Réputation : aucune activation du score en V1 ; valeurs historiques **0–1 200**, neutre 500, réutilisables à partir du noyau V2 si validées. Consultation des logs de modération V1.
+- KOTH : **Nations uniquement**, donc aucune prise en charge officielle avant V6 ; attribution fonctionnelle précise dans V6 à confirmer.
 
 ---
 
 *WayRift — V1 — document historique réconcilié le 21 septembre 2026.*
+
+## Socle V1 ajouté par décision directe
+
+Banque et coffre de faction = **un système unique**, accessible aux seuls autorisés par un coffre physique et une interface collective limitée ; extensions de capacité ultérieures sans version ni prix décidés. Rôles, permissions, commerce général et journaux Groupe/Organisation V1. Taxes/impôts V1 et données pour réputation V2. Succession et prisonnier V1. Aucune Nation officielle par plugin avant V6 et aucun Housing avant V4.
