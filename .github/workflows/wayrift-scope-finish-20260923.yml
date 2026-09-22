@@ -1,0 +1,43 @@
+name: WayRift finish version scope 2026-09-23
+on:
+  push:
+    paths:
+      - '.github/wayrift-scope-finish-trigger.txt'
+permissions:
+  contents: write
+jobs:
+  finalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply corrected scope and normalize generated draft formatting
+        shell: bash
+        run: |
+          python3 .github/wayrift-scope-hotpatch-20260923.py
+          python3 .github/wayrift-scope-fix-20260923.py
+          python3 - <<'PY'
+          from pathlib import Path
+          for f in ('Alignement_Groupe_historique_a_ventiler.md','Metiers_Lien_Recherche_Nation_historique.md'):
+              p=Path('Documentation/Drafts')/f
+              p.write_text(p.read_text().rstrip()+'\n')
+          s=Path('Documentation/CDC/V1.md').read_text()
+          for x in ('## CDC — NationModule','## CDC — ReputationModule','#### Conditions de malus réputation','#### Alignement — Calcul (Étoiles)','Malus de réputation :','market.hdv-min-reputation','eco.revenue-farmer-ratio'):
+              assert x not in s,x
+          assert '### Banque / coffre de faction — UN SEUL système V1' in s
+          assert Path('Documentation/Drafts/Alignement_Groupe_historique_a_ventiler.md').exists()
+          print('SCOPE_FINAL_ASSERTIONS_PASSED')
+          PY
+      - name: Remove temporary files and push only clean validated docs
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          rm -rf .github/__pycache__
+          rm -f .github/wayrift-scope-hotpatch-20260923.py .github/wayrift-scope-fix-20260923.py .github/wayrift-scope-second-pass-trigger.txt .github/wayrift-scope-finish-trigger.txt .github/workflows/wayrift-scope-second-pass-20260923.yml .github/workflows/wayrift-scope-finish-20260923.yml
+          git add -A
+          git diff --cached --check
+          git diff --cached --stat
+          git commit -m 'docs: align V1 prerequisites with deferred reputation and Nations, preserve history'
+          git push origin HEAD:main
