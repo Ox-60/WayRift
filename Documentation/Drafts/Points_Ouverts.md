@@ -56,3 +56,6 @@
 - **SCOPE-OPEN-05 — VIP :** avantages hors Housing laissés à leur répartition provisoire ; **Housing intégral V4**.
 
 > Référence : [décisions directement exprimées](../Specifications/Decisions_Versions_2026-09-23.md). Les anciennes sections ci-dessus restent utiles uniquement pour les autres points non résolus et doivent être lues à cette lumière.
+
+- **SCOPE-OPEN-06 — Alignement :** le calcul Groupe/Organisation utilise la réputation individuelle, absente en V1. Version exacte d’activation V2 ou V3 et conditions d’affichage à préciser ; [calcul source](Alignement_Groupe_historique_a_ventiler.md).
+- **SCOPE-OPEN-07 — HDV :** seuil de réputation 200 historique et restrictions associés ne peuvent devenir actifs qu’avec le module Réputation V2/V3 ; décider de la version d’activation et de la politique V1.
