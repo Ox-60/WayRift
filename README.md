@@ -2,38 +2,44 @@
 
 > Serveur Minecraft RP multivers · Any-Way Studio
 
-**WayRift et Waystone sont deux projets distincts.** Les CDC documentent les décisions vérifiées d'Ox pour la version concernée. Les idées, variantes historiques et arbitrages non validés ne deviennent pas des exigences par simple présence dans une conversation ou une ancienne synthèse.
+**WayRift et Waystone sont deux projets distincts.** Les CDC décrivent les fonctions à réaliser pour leur version uniquement ; les variantes historiques et les éléments non tranchés restent dans les brouillons, points ouverts et snapshots.
 
 ## Commencer ici
 
-[Récapitulatif](Documentation/Recap_Projet.md) · [Présentation](Documentation/Presentation.md) · [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Journal historique](Documentation/Archives/Devlog.md) · [Points ouverts](Documentation/Drafts/Points_Ouverts.md) · [Audit de synchronisation](Documentation/Archives/Audit_Synchronisation_2026-09-21.md).
+[Récapitulatif](Documentation/Recap_Projet.md) · [Décisions de répartition du 23 septembre](Documentation/Specifications/Decisions_Versions_2026-09-23.md) · [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Présentation](Documentation/Presentation.md) · [Journal historique](Documentation/Archives/Devlog.md) · [Points ouverts](Documentation/Drafts/Points_Ouverts.md).
 
-## Un cahier des charges par version — périmètre strict
+## Un CDC par version — périmètre actuel
 
-**Un CDC ne contient que les fonctionnalités requises pour sa propre version.** Les dépendances futures et fonctionnalités sans version confirmée vont dans la planification, sans être glissées dans V1. La saison économique et la version logicielle ne sont pas présumées équivalentes.
-
-| Version | Document et statut |
+| Version | Document et périmètre |
 |---|---|
-| **V1 — Construction** | [CDC V1](Documentation/CDC/V1.md) — Groupes/Organisations V1, banque = coffre de faction unique, taxes/impôts et données, sans Nation officielle ni réputation active. |
-| **V2 — Rébellion** | [CDC V2](Documentation/CDC/V2.md) — métiers, noyau Réputation et consultation ordinaire/admin ; consultation modération en V1. |
-| **V3 — Suprématie** | [CDC V3](Documentation/CDC/V3.md) — Quarries, Bas-Fonds, extension Réputation/son classement, votes Groupes, mariage, prestige, VIP provisoire et facilités commerciales non arbitrées. |
-| **V4 — Conquête** | [CDC V4](Documentation/CDC/V4.md) — Housing intégral ; outils commerciaux V3/V4 restant à ventiler un par un. |
-| **V5 — Corruption & Faille** | [CDC V5](Documentation/CDC/V5.md) — failles, donjons et artefacts personnels, sans Nations. |
-| **V6 — Spécialité & Exploitation** | [CDC V6](Documentation/CDC/V6.md) — Nations officielles et commerce Nation–Organisation ; plantations/spécialités historiques. |
-| **V7 — Génération & Génétique** | [CDC V7](Documentation/CDC/V7.md) — Puissance Nation, propagande, émissaires, objectifs collectifs artefacts ; génétique historique. |
+| **V1 — Construction** | [CDC V1](Documentation/CDC/V1.md) : fondations des Groupes/Organisations, leurs rôles, permissions, commerce, journaux, **banque = coffre de faction unique**, taxes/impôts avec données, succession et prisonnier. Consultation de modération V1 ; **pas de score de réputation actif, pas de Nation officielle**. |
+| **V2 — Rébellion** | [CDC V2](Documentation/CDC/V2.md) : métiers, progression naturelle, noyau Réputation à spécifier, consultation ordinaire et commandes administratives. |
+| **V3 — Suprématie** | [CDC V3](Documentation/CDC/V3.md) : Quarries, Bas-Fonds, extension et classement de Réputation, votes des Groupes, mariage, prestige, Rubies/casino et avantages VIP provisoires. Outillage d'activités RP à classer individuellement entre V3/V4. |
+| **V4 — Conquête** | [CDC V4](Documentation/CDC/V4.md) : **Housing intégral**, y compris les droits VIP associés. Outils supplémentaires de commerce/production : répartition V3/V4 non finalisée, fonction par fonction. |
+| **V5 — Corruption & Faille** | [CDC V5](Documentation/CDC/V5.md) : portails de donjons, failles et donjons ; artefacts obtenus et détenus personnellement par tous les joueurs. |
+| **V6 — Spécialité & Exploitation** | [CDC V6](Documentation/CDC/V6.md) : première création **officielle** des Nations et commerce Nation ↔ Organisation ; plantations et spécialités selon leur statut historique. Socle Nation détaillé à définir. |
+| **V7 — Génération & Génétique** | [CDC V7](Documentation/CDC/V7.md) : Puissance Nation, propagande, émissaires, objectifs collectifs d'artefacts ; génétique et autres fonctions historiques selon leur statut. |
 
-### Règles transversales et décisions communes
+**Les saisons économiques ne sont pas automatiquement les versions logicielles.** Groupe gratuit en saison 1, 35 000¢ dès la saison 2 ; claims 24/36/48, décisions indépendantes du calendrier de code.
 
-[Économie et tarifs, y compris Groupe 35 000¢ à partir de S2](Documentation/Specifications/Economie/Modele_Economique.md) · [Réputation et seuils 0–1 200](Documentation/Specifications/ReputationModule.md) · [Paramètres partagés](Documentation/Specifications/Parametres.md) · [Compléments historiques et degré de validation](Documentation/Specifications/V1_Complements_Validés.md) · [Idées GM](Documentation/Idees_Events_GM.md).
+## Précisions de périmètre
 
-Les [mécaniques sans version confirmée ou à requalifier](Documentation/Drafts/Fonctionnalites_hors_V1_a_planifier.md) sont préservées hors du CDC V1. Cela concerne notamment certains systèmes de production des Entreprises, les notions futures du score de Puissance Nation et les concepts validés dans leur principe mais non affectés formellement à V1. Aucun contenu n'a été détruit : [V1 intégral avant séparation](Documentation/Archives/Snapshots/V1_avant_decoupage_versions.md) et [étape intermédiaire de séparation](Documentation/Archives/Snapshots/V1_apres_premier_tri.md) sont conservés. Les autres snapshots historiques restent disponibles dans [Archives/Snapshots](Documentation/Archives/Snapshots/).
+La **banque de Groupe/Organisation et le coffre de faction désignent exactement le même système** : coffre physique, interface collective protégée, capacité de base limitée en V1 ; agrandissements en ressources après V1, version/coûts/paliers non fixés. Ne pas confondre avec le stockage privé et les bénéfices VIP.
 
-**Ordre de lecture :** README → CDC de la version visée → spécifications transversales nécessaires à cette version → points ouverts. Une fonctionnalité citée dans la roadmap n'est pas nécessairement livrée, codée ou approuvée dans tous ses détails.
+Les « **entreprises** » ne forment ni un type d'entité ni une catégorie imposée : elles sont des activités RP conduites par les Organisations. Les systèmes fondamentaux des Organisations sont V1. Les facilités et automatisations additionnelles sont à répartir entre V3 et V4 **fonction par fonction**, sans leur attribuer arbitrairement une date.
 
-## État de la séparation documentaire du 21 septembre 2026
+La **réputation** commence par un noyau V2 et s'étend en V3. Consultation des logs de modération V1 ; consultation ordinaire et administration V2 ; classement de réputation V3 ; votes rattachés aux Groupes V3. L'ancien terme « toxicité » renvoie aux sanctions et à la lecture des logs de modération par Réputation : il ne confirme **aucun nouveau score caché**.
 
-Le fichier `Documentation/CDC/V1.md` actuel a été ramené à **95 962 octets**, SHA Git `29c811dbe726221a804af752a00818c6547455a8`. `V2.md` est à `2ee0b03b5da300fbcdbe5ceb49295b8620a54a16`, `V3.md` à `825a2a6757054c3d76a4431f0ce83bce84663b54` et `V5.md` à `04ea3e46a636fa013b98bcbd8484eec6ccbe4c9f`. Les sauvegardes exactes permettent de retrouver toute exigence déplacée. Ces hashes attestent l'état des fichiers après séparation, pas la validation des mécaniques restant en discussion ni l'identité de l'historique Git local.
+Les **Nations** n'existent officiellement dans les plugins qu'à partir de V6, avec le commerce Nation–Organisation. Leur Puissance, propagande, émissaires et objectifs collectifs utilisant les artefacts personnels obtenus en V5 relèvent de V7. Les exceptions RP antérieures ne créent pas de modules Nations à développer.
 
-Le préfixe **CDC** est réservé aux éléments à développer. Les exports bruts de conversations, secrets et données privées ne sont pas publiés. Le classeur historique `Documentation/V3.Metiers_Reputation_VIP.xlsx` est conservé sans modification. Les informations sur l'équipe sont des archives à reconfirmer.
+## Sources, intégrité et décisions ouvertes
 
-*WayRift — index mis à jour après séparation des périmètres le 21 septembre 2026.*
+- [Registre exact des décisions de versions](Documentation/Specifications/Decisions_Versions_2026-09-23.md) et [points encore ouverts](Documentation/Drafts/Points_Ouverts.md).
+- [Réputation : spécifications et seuils historiques](Documentation/Specifications/ReputationModule.md) ; [économie](Documentation/Specifications/Economie/Modele_Economique.md) ; [paramètres partagés](Documentation/Specifications/Parametres.md).
+- [Spécifications commerciales extraites de V1, à répartir](Documentation/Drafts/Fonctionnalites_hors_V1_a_planifier.md) ; [NationModule historique](Documentation/Drafts/NationModule_historique_a_ventiler.md) ; [Réputation historique](Documentation/Drafts/ReputationModule_historique_a_ventiler.md) ; [Recherche/Boutique Nation historique](Documentation/Drafts/Recherche_Boutique_Nation_historique_a_ventiler.md).
+- [Snapshots intégraux avant répartition du 23 septembre](Documentation/Archives/Snapshots/) et [audit des titres avant migration](Documentation/Archives/Audit_Perimetre_2026-09-23.md). Les hachages Git mentionnés dans d'anciens audits décrivent **leur version historique**, pas les fichiers courants.
+- [Lore](Documentation/Lore/Lore.md) et [classeur historique des métiers](Documentation/V3.Metiers_Reputation_VIP.xlsx) conservés ; ne pas publier d'exports de conversations, secrets ou données personnelles.
+
+**Règle éditoriale :** une fonction livrée dans une version figure comme exigence uniquement dans son CDC ; une référence historique, un concept ou une fonction non classée n'est pas une autorisation de développer. Toute fonctionnalité réattribuée doit conserver sa source et son niveau de validation.
+
+*WayRift — index et répartition revus le 23 septembre 2026.*
