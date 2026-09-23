@@ -6,7 +6,7 @@
 
 - **REP-OPEN-01 — Compteurs :** préciser instants de réinitialisation jour/semaine, fuseau horaire et ordre de cumul des plafonds et votes. Ne pas changer les seuils déjà validés.
 - **REP-OPEN-02 — Score collectif de défaite :** la faction perdante reçoit −10 sur l'indicateur collectif pertinent et ses joueurs sont déplacés de 10 vers 500 ; préciser le champ technique exact dans le système de Puissance Nation et ses événements. **Ne pas confondre** réputation individuelle, alignement Groupe/Organisation et Puissance Nation ; KOTH seulement Nations.
-- **REP-OPEN-03 — Toxicité cachée :** concept retrouvé dans un récapitulatif historique, mais aucune approbation directe d'Ox retrouvée. Existence, calcul, visibilité et conséquences restent à décider avant tout développement.
+- **REP-OPEN-03 — Sanctions et Réputation :** « toxicité » désigne ici le traitement des sanctions via la lecture des logs de modération par Réputation ; schéma, effets, seuils et version exacte du raccordement V2/V3 restent à décider. Aucun second score de toxicité n'est validé ; l'ancien concept de « toxicité cachée » ne devient pas une exigence.
 
 ## Territoire et Quarries
 
@@ -51,7 +51,7 @@
 
 - **SCOPE-OPEN-01 — Commercial V3/V4 :** définir chacune des facilités pour les activités RP d’Organisations, puis les automatisations de contrats, production, items, prix, commandes et journaux spécifiques. Ne pas confondre « entreprise » et entité/organisation.
 - **SCOPE-OPEN-02 — Banque V1 :** coffre = banque collective unique, espace de base limité ; version post-V1 des agrandissements, capacités, paliers, ressources, tarifs et permissions détaillées à décider.
-- **SCOPE-OPEN-03 — Réputation :** détail du noyau V2, extension V3 et tri des commandes : consultation de modération V1, consultation ordinaire/admin V2, classement Réputation V3, votes Groupes V3 ; spécifier lecture des logs de modération et effets de sanctions sans créer de score de toxicité.
+- **SCOPE-OPEN-03 — Réputation :** détail du noyau V2, extension V3 et tri des commandes : consultation de modération V1, consultation ordinaire/admin V2, classement Réputation V3, votes Groupes V3 ; spécifier lecture des logs de modération, effets de sanctions et activation des indicateurs visuels Infâme/Légendaire sans créer de score de toxicité.
 - **SCOPE-OPEN-04 — Nations :** création officielle et commerce Nation ↔ Organisation V6, mais socle (droits, permissions, mondes, capacité, relique, guerres) non attribué par défaut ; Puissance, propagande, émissaires et objectifs collectifs d’artefacts V7.
 - **SCOPE-OPEN-05 — VIP :** avantages hors Housing laissés à leur répartition provisoire ; **Housing intégral V4**.
 
