@@ -1,6 +1,6 @@
 # Roadmap WayRift — versions V1 à V7, arbitrages du 23 septembre 2026
 
-> Source de vérité pour la répartition : [Décisions explicites de versions](../Specifications/Decisions_Versions_2026-09-23.md). La [roadmap du 21 septembre, intégrale](../Archives/Snapshots/Roadmap_Complete_avant_repartition_2026-09-23.md) reste disponible pour les détails historiques. Une affectation de version n'est pas la preuve d’une fonctionnalité déjà réalisée.
+> Source de vérité pour la répartition : [Décisions explicites de versions](../Specifications/Decisions_Versions_2026-09-23.md). La [roadmap du 21 septembre, intégrale](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Snapshots/Roadmap_Complete_avant_repartition_2026-09-23.md) reste disponible pour les détails historiques. Une affectation de version n'est pas la preuve d’une fonctionnalité déjà réalisée.
 
 | Version | Périmètre décidé et frontières |
 |---|---|

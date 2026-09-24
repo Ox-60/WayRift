@@ -2,11 +2,21 @@
 
 > Serveur Minecraft RP multivers · Any-Way Studio
 
-**WayRift et Waystone sont deux projets distincts.** Les CDC décrivent les fonctions à réaliser pour leur version uniquement ; les variantes historiques et les éléments non tranchés restent dans les brouillons, points ouverts et snapshots.
+**WayRift et Waystone sont deux projets distincts.** Les CDC décrivent les fonctions à réaliser pour leur version. Les arbitrages en attente sont dans Drafts ; les anciennes révisions se consultent dans Git.
 
 ## Commencer ici
 
-[Récapitulatif](Documentation/Recap_Projet.md) · [Décisions de répartition du 23 septembre](Documentation/Specifications/Decisions_Versions_2026-09-23.md) · [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Présentation](Documentation/Presentation.md) · [Journal historique](Documentation/Archives/Devlog.md) · [Points ouverts](Documentation/Drafts/Points_Ouverts.md).
+[Idée globale V1–V7](Documentation/CDC/V1.Gameplay_Layers.md) · [Derniers changements](Documentation/Archives/Devlog.md) · [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Points ouverts](Documentation/Drafts/Points_Ouverts.md).
+
+## Où trouver l'information
+
+| Dossier | Usage pour le développeur |
+|---|---|
+| `CDC` | Exigences détaillées de chaque version. Gameplay Layers donne l'intention globale. |
+| [Archives](Documentation/Archives/Devlog.md) | Un Devlog court : ancien comportement, changement et CDC concerné. |
+| [Drafts](Documentation/Drafts/README.md) | Conception et arbitrages en attente ; aucune activation implicite. |
+| [Specifications](Documentation/Specifications/README.md) | Calculs partagés et index des références ; les CDC fixent la version de livraison. |
+| [Scripts](Scripts/README.md) | Anciens générateurs Word, sans rôle dans le plugin ; exports périmés. |
 
 ## Un CDC par version — périmètre actuel
 
@@ -37,9 +47,9 @@ Les **Nations** n'existent officiellement dans les plugins qu'à partir de V6, a
 - [Registre exact des décisions de versions](Documentation/Specifications/Decisions_Versions_2026-09-23.md) et [points encore ouverts](Documentation/Drafts/Points_Ouverts.md).
 - [Réputation : spécifications et seuils historiques](Documentation/Specifications/ReputationModule.md) ; [économie](Documentation/Specifications/Economie/Modele_Economique.md) ; [paramètres partagés](Documentation/Specifications/Parametres.md).
 - [Spécifications commerciales extraites de V1, à répartir](Documentation/Drafts/Fonctionnalites_hors_V1_a_planifier.md) ; [NationModule historique](Documentation/Drafts/NationModule_historique_a_ventiler.md) ; [Réputation historique](Documentation/Drafts/ReputationModule_historique_a_ventiler.md) ; [Recherche/Boutique Nation historique](Documentation/Drafts/Recherche_Boutique_Nation_historique_a_ventiler.md).
-- [Snapshots intégraux avant répartition du 23 septembre](Documentation/Archives/Snapshots/) et [audit des titres avant migration](Documentation/Archives/Audit_Perimetre_2026-09-23.md). Les hachages Git mentionnés dans d'anciens audits décrivent **leur version historique**, pas les fichiers courants.
+- [Devlog des changements](Documentation/Archives/Devlog.md) et [historique Git](https://github.com/Ox-60/WayRift/commits/main/) pour comparer les anciennes révisions.
 - [Lore](Documentation/Lore/Lore.md) et [classeur historique des métiers](Documentation/V3.Metiers_Reputation_VIP.xlsx) conservés ; ne pas publier d'exports de conversations, secrets ou données personnelles.
 
 **Règle éditoriale :** une fonction livrée dans une version figure comme exigence uniquement dans son CDC ; une référence historique, un concept ou une fonction non classée n'est pas une autorisation de développer. Toute fonctionnalité réattribuée doit conserver sa source et son niveau de validation.
 
-*WayRift — index et répartition revus le 23 septembre 2026.*
+*WayRift — guide de lecture mis à jour le 25 septembre 2026.*

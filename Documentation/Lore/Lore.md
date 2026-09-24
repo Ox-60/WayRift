@@ -48,7 +48,7 @@
 | Portail de poche (V5) | Joueur, item au sol perdu | XX minutes, **à définir** | Aléatoire dans la liste GM, monde régénéré à chaque ouverture | Non |
 | Portail stable d'entité | Achat via la voie validée, en jeu ou boutique suivant module | Permanent | Monde dédié à l'entité | Selon règle PortalModule |
 
-Les quatre catégories globales restent **Instable, Stable, Temporel, Faille** ; la relation précise entre un item « pierre de voyage », le portail physique, l'exil et les autres catégories demeure un point de cohérence à traiter. Les modalités d'acquisition et d'activation des portails sont décidées dans [PortalModule](../CDC/V1.CDC_PortalModule.md), pas dans ce récit.
+Les quatre catégories globales restent **Instable, Stable, Temporel, Faille** ; la relation précise entre un item « pierre de voyage », le portail physique, l'exil et les autres catégories demeure un point de cohérence à traiter. Les modalités d'acquisition et d'activation des portails sont décidées dans [PortalModule](../CDC/V1.md), pas dans ce récit.
 
 ---
 

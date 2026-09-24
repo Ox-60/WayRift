@@ -1,6 +1,6 @@
 # WayRift — Présentation
 
-> Serveur Minecraft RP Multivers, développé sous Any-Way Studio. **WayRift est distinct de Waystone**, le hub d'animations du studio. [Présentation précédente conservée](Archives/Snapshots/Presentation_avant_audit.md).
+> Serveur Minecraft RP Multivers, développé sous Any-Way Studio. **WayRift est distinct de Waystone**, le hub d'animations du studio. [Présentation précédente conservée](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Snapshots/Presentation_avant_audit.md).
 
 ## Le concept
 

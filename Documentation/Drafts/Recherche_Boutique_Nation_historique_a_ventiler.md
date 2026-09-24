@@ -4,7 +4,7 @@
 
 # CDC — V5 — Corruption & Faille
 
-> **Statut : cadrage Nations uniquement, développement différé (V5 ou ultérieur).** Le principe d'un arbre de recherche, d'une boutique de faction et d'artefacts collectifs est retenu comme piste de progression des Nations. **Les listes et bonus décrits dans le brouillon ne sont pas un équilibrage approuvé ni des fonctionnalités actives.** Le [CDC exploratoire original complet](../Archives/Snapshots/V5_avant_requalification.md) est conservé **à l'identique** : toutes ses catégories, tableaux, bonus proposés, formules, exemples et dépendances restent accessibles, sans être promus en règles définitives.
+> **Statut : pistes de conception pour les systèmes collectifs des Nations.** Les artefacts personnels arrivent en V5, les Nations officielles en V6 et les objectifs collectifs en V7. Le détail et l'activation de Recherche/Boutique restent à préciser. **Les listes et bonus décrits dans le brouillon ne sont pas un équilibrage approuvé ni des fonctionnalités actives.** Le [CDC exploratoire original](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Snapshots/V5_avant_requalification.md) reste consultable dans Git pour les exemples historiques.
 
 ## Sommaire
 
@@ -17,10 +17,10 @@
 
 ## Périmètre et dépendances
 
-- **Nations seulement :** les Groupes et Organisations n'accèdent pas automatiquement à ces systèmes ; les Nations ont une progression séparée et une **Puissance Nation** propre. Voir [Gameplay Layers](V1.Gameplay_Layers.md) et [NationModule](V1.CDC_NationModule.md).
+- **Nations seulement :** les Groupes et Organisations n'accèdent pas automatiquement à ces systèmes ; les Nations ont une progression séparée et une **Puissance Nation** propre. Voir [Gameplay Layers](../CDC/V1.Gameplay_Layers.md) et [NationModule](../CDC/V6.md).
 - **Version : V5 ou plus tard**, à préciser ; existence conceptuelle n'est pas activation ni livraison en V5.
 - **Dépendances :** économie et trésorerie collective, système de contribution et journalisation, permissions de Nation, PvP/KOTH, portails/failles, économie d'items, événements GM, interface utilisateur ; tester la faisabilité avant codage.
-- Les paramètres détaillés, barèmes et effets exacts ne sont pas encore validés : ils figurent en tant que **propositions historiques** dans le [brouillon conservé](../Archives/Snapshots/V5_avant_requalification.md).
+- Les paramètres détaillés, barèmes et effets exacts ne sont pas encore validés : ils figurent en tant que **propositions historiques** dans le [brouillon conservé](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Snapshots/V5_avant_requalification.md).
 
 ## Boutique de Nation
 
@@ -41,7 +41,7 @@
 
 **Principe exploré :** financement collectif par trésorerie et ressources, coûts croissants avec les paliers et catégories de recherche. Formule historique : `coût palier N = coût de base de la catégorie × croissance^(N−1)` ; ni coûts de base ni coefficient de croissance ne sont fixés. Un éventuel Centre de Recherche sur un claim est une proposition d'habillage, pas une nouvelle règle territoriale validée.
 
-Les options historiques se répartissent en une branche commune Économie, puis Religion/Bienveillant, Mafia/Infâme et Guerre/Neutre. La [source conservée](../Archives/Snapshots/V5_avant_requalification.md) énumère pour chaque branche l'ensemble de ses cinq/six paliers et exemples, notamment vitesse de minage, taxes, recettes, stockage, accès aux événements GM, réputation, racket, KOTH, bonus d'attaque et récompenses. **Aucun de ces bonus chiffrés ne doit être considéré comme autorisé à coder par ce résumé.** Les termes « faction », « alignement » et « puissance » ont été utilisés de manière trop large dans le brouillon et nécessitent la réconciliation ci-dessous.
+Les options historiques se répartissent en une branche commune Économie, puis Religion/Bienveillant, Mafia/Infâme et Guerre/Neutre. La [source conservée](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Snapshots/V5_avant_requalification.md) énumère pour chaque branche l'ensemble de ses cinq/six paliers et exemples, notamment vitesse de minage, taxes, recettes, stockage, accès aux événements GM, réputation, racket, KOTH, bonus d'attaque et récompenses. **Aucun de ces bonus chiffrés ne doit être considéré comme autorisé à coder par ce résumé.** Les termes « faction », « alignement » et « puissance » ont été utilisés de manière trop large dans le brouillon et nécessitent la réconciliation ci-dessous.
 
 ## Artefacts collectifs
 
@@ -62,7 +62,7 @@ Les options historiques se répartissent en une branche commune Économie, puis 
 
 Un cahier d'implémentation ne peut être déclaré prêt que lorsque Ox a validé : la version d'activation, les catégories d'achats, les coûts de recherche, les effets de chaque palier, la grille d'accès, les loots/artefacts, les permissions, les formules avec limites et les contradictions ci-dessus. Les tests doivent couvrir les limites de progression, l'équilibre économique et l'étanchéité entre systèmes Groupe/Organisation et Nation. Le [registre des décisions ouvertes](../Drafts/Points_Ouverts.md) reste la référence des arbitrages.
 
-**Traçabilité :** le [document de recherche original complet](../Archives/Snapshots/V5_avant_requalification.md) contient le détail brut de toutes les propositions et exemples, reproduit via son objet Git d'origine sans aucun changement de contenu. Ne pas le supprimer en cas d'évolution du CDC.
+**Historique :** les anciennes propositions détaillées se consultent dans le [document original dans Git](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Snapshots/V5_avant_requalification.md). Ce brouillon doit évoluer avec les arbitrages et ne conserver que la conception encore en attente.
 
 *WayRift — V5 — cadrage différé, requalification documentaire le 21 septembre 2026.*
 

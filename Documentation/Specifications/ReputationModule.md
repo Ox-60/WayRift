@@ -1,6 +1,6 @@
 # Spécification canonique REP — Réputation individuelle et effets de guerre
 
-> **Statut : décisions d'Ox vérifiées et paramètres historiques qualifiés, audit du 21 septembre 2026.** Les corrections explicites les plus récentes prévalent sur les anciennes variantes de documents et de messages développeur ; les champs restant réellement inconnus sont indiqués séparément. Les modules historiques ont été consolidés dans [CDC V1](../CDC/V1.md). À ne pas confondre avec le score de toxicité, concept non confirmé explicitement.
+> Complément de calcul pour le [noyau V2](../CDC/V2.md) et les [extensions V3](../CDC/V3.md). Les barèmes historiques ci-dessous ne livrent pas automatiquement toutes les actions en V2 : affectation des fonctions, intégration des sanctions et paramètres ouverts restent à préciser. En V1, seuls les logs et leur consultation de modération existent ; aucun score actif. « Toxicité » renvoie aux sanctions via les logs, sans second score validé.
 
 ## REP-001 — Identité, échelle, seuils
 
@@ -60,7 +60,7 @@ Le système documente un plafond général de **±150 points par semaine**, hors
 2. **Puissance Groupe/Organisation** : performance collective de cette couche RP ; **Alignement** calculé depuis la réputation des membres, mais indicateur différent de la Puissance ; les claims achetés ne sont plus retirés par baisse de Puissance.
 3. **Puissance Nation** : classement et progression des Nations, indépendants du dispositif de Puissance/Alignement des Groupes et Organisations.
 
-Les termes « réputation de faction », « puissance » ou « influence » utilisés de façon interchangeable dans les anciens textes sont trop ambigus ; ne pas fusionner ces données dans la base ni leur appliquer automatiquement les mêmes calculs. Le score de **toxicité cachée**, présent dans une proposition récapitulative mais **sans approbation directe d'Ox retrouvée**, est un concept distinct **à confirmer**, sans effet sur cette échelle tant qu'aucune règle n'est validée.
+Les termes « réputation de faction », « puissance » ou « influence » utilisés de façon interchangeable dans les anciens textes sont trop ambigus ; ne pas fusionner ces données dans la base ni leur appliquer automatiquement les mêmes calculs. L'ancien terme « toxicité » a été précisé comme un rattachement aux sanctions et aux logs de modération ; il ne valide aucun score caché distinct.
 
 ## REP-007 — Critères de vérification avant développement
 
@@ -70,4 +70,4 @@ Les termes « réputation de faction », « puissance » ou « influence » util
 - Guerre perdante : collectif −10 seulement perdant, cas joueurs au-dessous, égaux et au-dessus de 500 ; pas de confusion avec Puissance Nation.
 - Limites journalières, hebdomadaires et cumuls appliqués selon une convention explicitée avant codage, sans supposer les règles manquantes.
 
-**Sources croisées :** [CDC V1 consolidé](../CDC/V1.md), [compléments V1](V1_Complements_Validés.md), [paramètres centraux](Parametres.md), [journal du 21 septembre](../Archives/Devlog_2026-09-21.md) et [points réellement ouverts](../Drafts/Points_Ouverts.md). Les variantes anciennes restent traçables dans l'historique Git et les archives sans être maintenues comme sources canoniques concurrentes.
+**Sources croisées :** [CDC V1 consolidé](../CDC/V1.md), [compléments V1](V1_Complements_Validés.md), [paramètres centraux](Parametres.md), [journal du 21 septembre](https://github.com/Ox-60/WayRift/blob/e11faaf81ac8a1655aa775194f5f33cf497cdb52/Documentation/Archives/Devlog_2026-09-21.md) et [points réellement ouverts](../Drafts/Points_Ouverts.md). Les variantes anciennes restent traçables dans l'historique Git et les archives sans être maintenues comme sources canoniques concurrentes.

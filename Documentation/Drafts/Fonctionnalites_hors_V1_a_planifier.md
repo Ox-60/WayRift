@@ -1,6 +1,6 @@
 # Contenu sorti de V1 — version à arbitrer
 
-Extraits historiques complets conservés dans `../Archives/Snapshots/V1_avant_decoupage_versions.md`. Aucun rattachement arbitraire d’une saison à une version. Ne pas traiter les hypothèses comme décisions.
+Les extraits historiques complets sont consultables dans Git via le [Devlog](../Archives/Devlog.md). Aucun rattachement arbitraire d’une saison à une version. Ne pas traiter les hypothèses comme décisions.
 
 ## ### Item unique — Vente B2B
 

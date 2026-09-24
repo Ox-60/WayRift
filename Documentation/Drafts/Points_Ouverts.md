@@ -1,4 +1,4 @@
-# Registre des points ouverts — 21 septembre 2026
+# Registre des points ouverts — mis à jour le 25 septembre 2026
 
 > Les décisions déjà validées ne sont pas des questions ouvertes. Chaque élément ci-dessous attend encore un arbitrage d'Ox ou une vérification technique. **Aucune hypothèse de simulation, proposition d'IA ou absence de correction ne constitue à elle seule une validation.**
 
@@ -24,8 +24,8 @@
 
 ## Versions futures et Recherche Nation
 
-- **V3+-OPEN-01 :** déterminer le calendrier d'activité des Entreprises et de leur production selon saisons/versions.
-- **V5+-OPEN-01 :** Recherche/Boutique/Artefacts de Nation : version d'activation, crédits, catégories, coûts, effets, probabilités d'artefacts et droits restent à finaliser. Le [CDC V5](../CDC/V5.md) les conserve comme conception différée et le [brouillon exploratoire](../Archives/Snapshots/V5_avant_requalification.md) reste archivé.
+- **V3+-OPEN-01 :** répartir les outils des activités RP d'Organisations fonction par fonction entre V3/V4 ; voir SCOPE-OPEN-01. Leur existence RP dès V1 est acquise.
+- **V5+-OPEN-01 :** artefacts personnels V5 et objectifs collectifs Nation V7 sont décidés. Restent à concevoir crédits, catégories, coûts, effets, probabilités et droits ; préciser le périmètre Recherche/Boutique associé à ces systèmes dans le [brouillon Nation](Recherche_Boutique_Nation_historique_a_ventiler.md).
 - **V5+-OPEN-02 — Conflits historiques :** ancien bonus « +5 % claims au-delà de la Puissance » incompatible avec les claims achetés ; branches d'identité basées sur l'Alignement alors que les Nations en sortent ; contournement du Bas-Fonds et téléportation instantanée incompatibles sans nouvel arbitrage ; artefact anciennement destiné à Organisation dans une fonctionnalité Nations-only. Aucune réécriture implicite.
 
 ## Événements RP — concepts confirmés, paramètres ouverts
@@ -36,16 +36,6 @@
 ## Organisation documentaire encore améliorable
 
 - **DOC-OPEN-01 — Architecture/GameDesign :** une séparation physique supplémentaire des sections Architecture et GameDesign peut encore être réalisée si elle apporte une vraie valeur, mais elle ne doit casser aucun lien ni dupliquer les règles. Le préfixe CDC reste réservé aux travaux nécessitant du développement.
-
-## Résolu pendant la synchronisation du 21 septembre 2026
-
-- **Claims :** Ox a tranché **24 / 36 / 48** pour Groupe / Organisation simple / Organisation avancée. L'ancien ratio « 1 claim pour 2 membres » est obsolète.
-- **Coût Groupe :** S1 gratuit, **35 000¢ à partir de S2** ; les reliquats `10 000` ont été corrigés dans le CDC V1.
-- **Migration CDC :** `V1.md` à `V7.md` constituent désormais les CDC canoniques ; les anciens CDC éclatés ont été intégrés et retirés du dossier canonique.
-- **Intégrité V1/V3/Devlog :** les versions complètes ont été transférées et vérifiées par blob Git contre le référentiel local : V1 `85cb904c…`, V3 `997b2418…`, Devlog `10c09d3e…`.
-- **Historique Git :** le contenu a été synchronisé par nouveaux commits sans `push --force`. L'historique du bundle et l'historique GitHub ne sont pas identiques, mais cela n'est plus un écart documentaire à résoudre.
-- **Confidentialité :** les exports bruts Claude, informations d'identité/connexion et secrets n'ont pas été publiés.
-
 
 ## Arbitrages de périmètre du 23 septembre — encore ouverts
 
