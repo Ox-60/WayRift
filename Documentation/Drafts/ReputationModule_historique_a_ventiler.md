@@ -1,6 +1,6 @@
 # ReputationModule historique — à ventiler V2/V3
 
-> Extrait exact du CDC V1 avant correction. Toute mention de vote, classement, sanctions, guerre ou seuil historique doit être rapprochée des décisions du 23 septembre, sans être automatiquement livrable en V2. Voir Specifications/ReputationModule.md pour les valeurs techniques historiques.
+> Extrait exact du CDC V1 avant correction. Toute mention de vote, classement, sanctions, guerre ou seuil historique doit être rapprochée des décisions du 23 septembre, sans être automatiquement livrable en V2. Voir CDC/V2.md et CDC/V3.md pour les valeurs techniques historiques.
 
 ## CDC — ReputationModule
 
@@ -66,8 +66,8 @@
 | Down infligé hors guerre | -2 pts | Max -50 pts/semaine via cette source |
 | Attaquer hors guerre/nation ennemie sans Down | -1 pt | Max 3 fois/jour |
 | Voler dans un claim | -3 pts | Uniquement si la victime a réputation > 300. Détecté via CoreProtect. |
-| Racket sur joueur Down (1 slot) | -3 pts | Uniquement si victime > 300 ; réputation du racketteur indifférente |
-| Racket via inspection (1 slot) | -3 pts | Uniquement si victime > 300 ; réputation du racketteur indifférente |
+| Racket sur joueur Down (3 slots) | -3 pts | Uniquement si victime > 300 ; réputation du racketteur indifférente |
+| Racket via inspection (4 slots) | -3 pts | Uniquement si victime > 300 ; réputation du racketteur indifférente |
 | Défaite de guerre (Nations) | 10 pts vers 500 | >500 : -10 ; <500 : +10 ; à 500 : inchangé ; faction perdante : -10 sur son score collectif (voir spécification) |
 | Event malveillant GM | -2 à -6 pts directs | Infâmes et mafias uniquement |
 | Warn de modération | -50 pts | Tend vers 500 — hors limite hebdo |
@@ -96,38 +96,41 @@ Un joueur inactif voit sa réputation revenir **progressivement vers 500** :
 
 ---
 
-### Comportement modération — Tend vers 500
+### Sanctions de modération vers 500
 
-> Sanction à déplacement fixe plafonné par la distance à 500 : `nouveau = ancien + signe(500 - ancien) × min(montant, abs(500 - ancien))`. Le ban temporaire vaut 200 points. Voir `Documentation/Specifications/ReputationModule.md`.
+Les sanctions de modération déplacent la réputation de la personne **vers 500 sans jamais franchir 500** ; une valeur supérieure baisse, une valeur inférieure monte vers le point neutre. Montants historiques répertoriés : **warn 50, mute 100, ban temporaire 200 points fixes**. Ox a directement corrigé la règle et l'exemple du ban : **1 000→800**, et non 1 000→500.
 
-Les sanctions tendent **toujours vers 500**, quel que soit le camp :
-
-```
-Joueur à 200 pts (Neutre bas) reçoit un ban (-200 pts vers 500)
-  -> Il gagne +200 pts et arrive à 400 pts (Neutre bas)
-
-Joueur à 1000 pts (Légendaire) reçoit un ban (-200 pts vers 500)
-  -> Il perd 200 pts et arrive à 800 pts (Honorable)
+```text
+distance = 500 - score_actuel
+variation = signe(distance) × min(montant_sanction, abs(distance))
+nouveau_score = score_actuel + variation
 ```
 
-> La modération neutralise les extrêmes dans les deux sens.
+Exemples de test pour **ban 200** : 1 000→800 ; 600→500 ; 500→500 ; 450→500 ; 200→400 ; 0→200. Ne pas interpréter « 200 points » comme « ramener directement à 500 ». Ces sanctions sont hors plafond hebdomadaire normal. Les anciens documents qui placent le ban de 1 000 directement à 500 sont périmés.
+
+> Raccordement des sanctions aux logs et activation précise V2/V3 encore ouverts ; aucun effet de score en V1.
 
 ---
 
-### Comportement guerre — victoire vers l’extrémité, défaite vers 500
+### Guerre : faction perdante et membres concernés
 
-```
-Héros (1000 pts) gagne une guerre : +15 permanent +15 temporaire -> monte vers 1200
-Infâme (50 pts) gagne une guerre : -15 permanent -15 temporaire -> descend vers 0
+Décision explicitement corrigée : **seule la faction perdante** reçoit **−10 sur son indicateur collectif de guerre pertinent**. Les joueurs de cette faction se déplacent personnellement de **10 points vers 500**, sans dépasser 500 :
+
+```text
+si rep > 500 : max(500, rep - 10)
+si rep < 500 : min(500, rep + 10)
+si rep = 500 : 500
 ```
 
-> La victoire renforce l’identité du camp. En cas de défaite, seuls les joueurs de la nation perdante se rapprochent de 500 de 10 points (900 → 890 ; 200 → 210) ; le score collectif de la faction perdante perd 10 points. Les scores individuels et collectifs sont distincts. Voir `Documentation/Specifications/ReputationModule.md`.
+Tests : 900→890 ; 505→500 ; 500→500 ; 495→500 ; 200→210. Ne pas appliquer le malus collectif à la faction gagnante. Les bonus documentés de victoire (notamment +15 permanents et +15 temporaires dirigés vers l'extrémité) relèvent de leurs règles de victoire existantes, qui ne sont **pas supprimées** par la correction du perdant. Les guerres **KOTH sont réservées aux Nations** : la correspondance exacte du champ −10 avec l'indicateur spécifique de Puissance Nation est à confirmer techniquement ; ne pas le détourner vers l'Alignement des Groupes.
+
+> Les Nations commencent en V6 et leur Puissance en V7 ; cette règle historique de guerre ne fixe pas la version d'activation des KOTH.
 
 ---
 
 ### Vol & Racket — Mécaniques criminelles
 
-> Source de vérité pour les seuils et tests : `Documentation/Specifications/ReputationModule.md`. Décision Ox du 21 septembre 2026 : seule la réputation de la victime détermine le malus.
+> Source de vérité pour les seuils et tests : `Documentation/CDC/V2.md et Documentation/CDC/V3.md`. Décision Ox du 21 septembre 2026 : seule la réputation de la victime détermine le malus.
 
 Le malus s'applique **uniquement si la victime a une réputation > 300**. À 300 ou moins pour la victime : aucun malus de réputation pour l'auteur. La réputation de l'auteur n'entre pas dans cette condition.
 
@@ -142,9 +145,9 @@ Victime <= 300 pts -> aucun malus de réputation pour l’auteur
 
 #### Racket — 2 mécaniques
 
-**1. Racket sur joueur Down** — le racketteur prend 1 slot. -3 pts si la victime > 300, indépendamment de la réputation du racketteur.
+**1. Racket sur joueur Down** — le racketteur prend 3 slots. -3 pts si la victime > 300, indépendamment de la réputation du racketteur. La modification du nombre de slots ne redéfinit pas le malus historique.
 
-**2. Racket via inspection (joueur debout)** — Conditions physiques : SPYGLASS en main, cible dos à l'inspecteur, 2 blocs max, mains vides. 75% de l'inventaire révélé aléatoirement (quantités non affichées). La cible peut accepter (1 slot pris) ou refuser (risque de se faire mettre en Down).
+**2. Racket via inspection (joueur debout)** — Conditions physiques : SPYGLASS en main, cible dos à l'inspecteur, 2 blocs max, mains vides et en sneak pendant 2 secondes. 75% de l'inventaire révélé aléatoirement (quantités non affichées). La cible peut accepter (4 slots pris) ou refuser (risque de se faire mettre en Down). Référence : PlayerModule V1, correction du 25 septembre 2026.
 
 ---
 
@@ -231,8 +234,8 @@ Les factions Infâmes choisissent délibérément de rester en dessous de 100. C
 
 | `/player setreputation <uuid> <val>` | Définit la réputation directement | admin | `wayrift.player.admin.setreputation` |
 
-| `player.reputation-weekly-gain-limit` | 150 | Int | Limite générale de variation hebdomadaire ; source canonique : Specifications/ReputationModule.md |
+| `player.reputation-weekly-gain-limit` | 150 | Int | Limite générale de variation hebdomadaire ; source canonique : CDC/V2.md et CDC/V3.md |
 
-| `player.reputation-infame-threshold` | 100 | Int | Seuil Infâme (< 100) ; source canonique : Specifications/ReputationModule.md |
+| `player.reputation-infame-threshold` | 100 | Int | Seuil Infâme (< 100) ; source canonique : CDC/V2.md et CDC/V3.md |
 
-| `player.reputation-hdv-threshold` | 200 | Int | Seuil interdiction HDV (< 200) ; source canonique : Specifications/ReputationModule.md |
+| `player.reputation-hdv-threshold` | 200 | Int | Seuil interdiction HDV (< 200) ; source canonique : CDC/V2.md et CDC/V3.md |

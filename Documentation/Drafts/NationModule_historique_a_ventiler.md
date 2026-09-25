@@ -2,6 +2,23 @@
 
 > Extrait exact du CDC V1 avant correction, conservé pour spécifier V6/V7. Les décisions de version priment : création officielle + commerce Nation/Organisation V6 ; puissance et émissaires V7 ; les autres fonctionnalités historiques exigent validation individuelle.
 
+## Calibration des mondes — hypothèses historiques
+
+Ces calculs ne fixent aucune fonctionnalité supplémentaire du socle V6. Ils restent à examiner lors de la définition des achats et capacités Nation.
+
+| Acquisition | Prix fixe | Référence de calibration |
+|---|---:|---|
+| Monde plat | 1 590 000 ¢ | 35 actifs sur 50 membres, 10 h de farm/sem chacun, 50 % des revenus, ~6 semaines |
+| Monde généré | 1 990 000 ¢ | Même référence, ~7,5 semaines |
+| Monde importé | 2 650 000 ¢ | Même référence, ~10 semaines |
+| Monde custom | 3 710 000 ¢ | Même référence, ~14 semaines |
+
+
+
+**Vérification mondes :** 35 × 10 × 1 513 × 50 % = 264 775 ¢/semaine. Six semaines donnent 1 588 650 ¢ ≈ 1 590 000 ¢. Les autres montants sont des arrondis des durées cibles. La mention « 50 membres actifs » dans certains renvois V1 doit se lire **50 membres dont 35 actifs**.
+
+L'ancienne formule du prix d'une place supplémentaire correspond à 10 % du revenu hebdomadaire ; sa reprise reste à décider. Les rendements et formules générales se trouvent dans [EcoModule V1](../CDC/V1.md).
+
 ## CDC — NationModule
 
 > Système **séparé** du FactionModule (Groupe/Organisation). Les Nations ont leurs propres mécaniques, leur propre classement (Tier), et sortent du système Puissance/Alignement classique. Voir CDC_Gameplay_Layers.md pour la justification structurelle complète (pourquoi les Nations ont un gameplay différent).

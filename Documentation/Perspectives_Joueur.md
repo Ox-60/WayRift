@@ -24,7 +24,7 @@ WayRift combine la progression individuelle d'un personnage et la progression co
 | Organisation avancée | 50 membres | Capacité étendue, même famille de gameplay que l'Organisation simple |
 | Nation | 75 membres gratuits, extension achetable jusqu'à 100 | Monde dédié, économie et système de Puissance Nation distincts ; ticket et conditions propres |
 
-Les détails des seuils d'activité, coûts et claims ne sont **pas recopiés** ici : voir [FactionModule et NationModule](CDC/V1.md), [Compléments validés](Specifications/V1_Complements_Validés.md) et [modèle économique](Specifications/Economie/Modele_Economique.md). L'ancien tableau « 25 membres pour Organisation simple », « guerres d'Organisation avancée » et « Nation 100 membres de base » est obsolète.
+Les détails des seuils d'activité, coûts et claims ne sont **pas recopiés** ici : voir [FactionModule et NationModule](CDC/V1.md), [Compléments validés](CDC/V1.Gameplay_Layers.md) et [modèle économique](CDC/V1.md). L'ancien tableau « 25 membres pour Organisation simple », « guerres d'Organisation avancée » et « Nation 100 membres de base » est obsolète.
 
 ## Activités accessibles sans groupe
 
@@ -47,7 +47,7 @@ L'ancienne mention « quatre claims personnels gratuits, douze maximum dans sa N
 | Suspect | 100–199 | Interdiction de l'HDV officiel |
 | **Infâme** | 0–99 | Interdiction HDV ; tête de mort ; Bas-Fonds uniquement si **la faction** possède aussi l'alignement Infâme |
 
-La réputation Infâme est une orientation de gameplay, pas un simple mécanisme punitif. **Ne pas confondre** cette échelle avec l'Alignement et la Puissance collective de Groupe/Organisation ni avec la Puissance Nation. Source de vérité : [Spécification Réputation](Specifications/ReputationModule.md).
+La réputation Infâme est une orientation de gameplay, pas un simple mécanisme punitif. **Ne pas confondre** cette échelle avec l'Alignement et la Puissance collective de Groupe/Organisation ni avec la Puissance Nation. Source de vérité : [Spécification Réputation](CDC/V2.md).
 
 ## Sources de revenus
 
@@ -59,6 +59,6 @@ La réputation Infâme est une orientation de gameplay, pas un simple mécanisme
 | Étalages | Selon la disponibilité du système en Capitale | Taxe propre aux stands, détaillée dans EcoModule |
 | Casino / Rubies | Selon casino et monnaie concernée | Casinos Bas-Fonds et Ville Haute **distincts** |
 
-Prix exacts et hypothèses de revenus : [Modèle économique](Specifications/Economie/Modele_Economique.md). Ce document est une présentation des parcours, pas un CDC technique ni une source indépendante de tarifs.
+Prix exacts et hypothèses de revenus : [Modèle économique](CDC/V1.md). Ce document est une présentation des parcours, pas un CDC technique ni une source indépendante de tarifs.
 
 *WayRift — parcours joueur mis en cohérence le 21 septembre 2026.*

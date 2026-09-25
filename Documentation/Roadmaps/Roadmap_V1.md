@@ -1,6 +1,6 @@
 # Roadmap V1 — Juillet 2025
 
-> Feuille de route historique de la V1 : les anciens intitulés ou choix de plugins non corrigés ne prévalent pas sur les arbitrages du 23 septembre. Voir [Décisions explicites](../Specifications/Decisions_Versions_2026-09-23.md). Le [CDC V1 consolidé](../CDC/V1.md) reste la source fonctionnelle détaillée.
+> Feuille de route historique de la V1 : les anciens intitulés ou choix de plugins non corrigés ne prévalent pas sur les arbitrages du 23 septembre. Voir [Décisions explicites](Roadmap_Complete.md). Le [CDC V1 consolidé](../CDC/V1.md) reste la source fonctionnelle détaillée.
 
 ## Plugins confirmés
 

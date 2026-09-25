@@ -2,7 +2,7 @@
 
 > Serveur Minecraft RP multivers · Any-Way Studio
 
-**WayRift et Waystone sont deux projets distincts.** Les CDC décrivent les fonctions à réaliser pour leur version. Les arbitrages en attente sont dans Drafts ; les anciennes révisions se consultent dans Git.
+**Ce dépôt est dédié au projet WayRift.** Les CDC décrivent les fonctions à réaliser pour leur version. Les arbitrages en attente sont dans Drafts ; les anciennes révisions se consultent dans Git.
 
 ## Commencer ici
 
@@ -13,10 +13,9 @@
 | Dossier | Usage pour le développeur |
 |---|---|
 | `CDC` | Exigences détaillées de chaque version. Gameplay Layers donne l'intention globale. |
-| [Archives](Documentation/Archives/Devlog.md) | Un Devlog court : ancien comportement, changement et CDC concerné. |
+| Archives | [Devlog par sessions](Documentation/Archives/Devlog.md) et [mécaniques remplacées/abandonnées](Documentation/Archives/Archives_Techniques.md), avec leur raison. |
 | [Drafts](Documentation/Drafts/README.md) | Conception et arbitrages en attente ; aucune activation implicite. |
-| [Specifications](Documentation/Specifications/README.md) | Calculs partagés et index des références ; les CDC fixent la version de livraison. |
-| [Scripts](Scripts/README.md) | Anciens générateurs Word, sans rôle dans le plugin ; exports périmés. |
+| [Roadmaps](Documentation/Roadmaps/Roadmap_Complete.md) | Répartition V1–V7 et frontières de développement. Les calculs sont intégrés aux modules des CDC. |
 
 ## Un CDC par version — périmètre actuel
 
@@ -44,8 +43,8 @@ Les **Nations** n'existent officiellement dans les plugins qu'à partir de V6, a
 
 ## Sources, intégrité et décisions ouvertes
 
-- [Registre exact des décisions de versions](Documentation/Specifications/Decisions_Versions_2026-09-23.md) et [points encore ouverts](Documentation/Drafts/Points_Ouverts.md).
-- [Réputation : spécifications et seuils historiques](Documentation/Specifications/ReputationModule.md) ; [économie](Documentation/Specifications/Economie/Modele_Economique.md) ; [paramètres partagés](Documentation/Specifications/Parametres.md).
+- [Registre exact des décisions de versions](Documentation/Roadmaps/Roadmap_Complete.md) et [points encore ouverts](Documentation/Drafts/Points_Ouverts.md).
+- [Économie et calibration V1](Documentation/CDC/V1.md) ; [noyau Réputation V2](Documentation/CDC/V2.md) ; [actions et extensions V3](Documentation/CDC/V3.md) ; [Housing V4](Documentation/CDC/V4.md).
 - [Spécifications commerciales extraites de V1, à répartir](Documentation/Drafts/Fonctionnalites_hors_V1_a_planifier.md) ; [NationModule historique](Documentation/Drafts/NationModule_historique_a_ventiler.md) ; [Réputation historique](Documentation/Drafts/ReputationModule_historique_a_ventiler.md) ; [Recherche/Boutique Nation historique](Documentation/Drafts/Recherche_Boutique_Nation_historique_a_ventiler.md).
 - [Devlog des changements](Documentation/Archives/Devlog.md) et [historique Git](https://github.com/Ox-60/WayRift/commits/main/) pour comparer les anciennes révisions.
 - [Lore](Documentation/Lore/Lore.md) et [classeur historique des métiers](Documentation/V3.Metiers_Reputation_VIP.xlsx) conservés ; ne pas publier d'exports de conversations, secrets ou données personnelles.

@@ -95,7 +95,7 @@ Sur chaque vente par l'organisation :
 
 ### Toxicité — Score caché — À confirmer
 
-> ⚠️ **Concept conservé, non validé pour développement.** La revue de l'export WayRift n'a pas retrouvé d'approbation explicite d'Ox. L'ancienne formule « validé par absence de correction » était une inférence insuffisante. Voir `Documentation/Specifications/V1_Complements_Validés.md` et `Documentation/Drafts/Points_Ouverts.md`.
+> ⚠️ **Concept conservé, non validé pour développement.** La revue de l'export WayRift n'a pas retrouvé d'approbation explicite d'Ox. L'ancienne formule « validé par absence de correction » était une inférence insuffisante. Voir `Documentation/CDC/V1.Gameplay_Layers.md` et `Documentation/Drafts/Points_Ouverts.md`.
 
 Un score **caché**, séparé de la réputation visible (0-1200), a été décrit dans un ancien récapitulatif. Son existence définitive, son calcul, ses malus, restrictions et seuils doivent être confirmés avant développement.
 
