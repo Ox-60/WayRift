@@ -7,7 +7,8 @@
 - Suppression des copies historiques, brouillons redondants et archives de mécaniques abandonnées ; aucun dossier de snapshots documentaires.
 - Un seul registre pour les questions et idées non décidées ; références aux anciens snapshots retirées des CDC.
 - Calculs de sanctions réunis dans V2, conséquences de guerre Nation dans V7, mariage dans V3 ; aucune activation de version supplémentaire.
-- Arbitrages intégrés : Quarry dans la zone GM sans claim ; Prospérité comme avantage volontaire ; sauvegarde supplémentaire avant événement majeur. La priorité d'héritage reste ouverte.
+- Arbitrages intégrés : Quarry dans la zone GM sans claim ; Prospérité comme avantage volontaire ; sauvegarde supplémentaire avant événement majeur.
+- **Héritages distincts :** rôle de chef au membre du groupe désigné (V1), argent personnel uniquement au conjoint (mariage V3). Trésorerie conservée par le groupe ; aucune priorité entre les deux héritages. Question correspondante retirée des points ouverts.
 
 ## 25 septembre 2026 — Corrections joueur et faction
 

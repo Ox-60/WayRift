@@ -17,7 +17,7 @@
 ## Joueur et économie
 
 - **PLAYER-OPEN-01 — Vol de coffre :** 75 % du contenu révélé, puis au plus 25 % de cette part prélevable, et malus par pile sont des valeurs documentées à calibrer. Le seuil réputation est en revanche confirmé : malus seulement si la **victime >300**, indépendamment de l'auteur.
-- **PLAYER-OPEN-02 — Mariage / Prisonnier / Succession :** commandes, consentement et quantité de vie transférable restent à spécifier. Sans héritier, la succession du chef est décidée : plus haut rang puis plus ancien à égalité. Restent le devenir de la trésorerie sans héritier et le critère technique d'ancienneté. Pour les bottes/cagoule : rayon garde de 15 blocs décidé ; durée X, reprise ou remise à zéro du délai après retour du garde, déconnexion et changement de monde à préciser.
+- **PLAYER-OPEN-02 — Mariage / Prisonnier / Succession :** commandes, consentement et quantité de vie transférable restent à spécifier, ainsi que le critère technique d'ancienneté pour la succession du chef. Pour les bottes/cagoule : durée X, reprise ou remise à zéro du délai après retour du garde, déconnexion et changement de monde à préciser. Les règles décidées d'héritage et de succession figurent dans les CDC V1/V3.
 - **PLAYER-OPEN-04 — Wipe et prestige :** 50 % de l'expérience métier conservée lors du wipe ordinaire, avec avancement réinitialisé ; préciser arrondi et réapplication. Définir les sélections du wipe staff et leur effet sur l'expérience. Le bouton informatif apparaît à 1 h, l'action à 4 h ; réunir toutes les conditions dans son descriptif. Préciser la levée du blocage de réanimation GM.
 - **WORLD-OPEN-01 — Préserver le monde joueur :** comment éviter la destruction excessive de la map et conserver un aspect naturel, sans grief ? Définir les limites de minage, déboisement et terrassement, la distinction construction/dégradation, les zones concernées et les modalités éventuelles de restauration. Aucune restriction ni régénération automatique décidée à ce stade.
 - **WORLD-IDEA-01 — Bannis recherchés morts :** idée mise de côté : autoriser l'entrée d'un joueur banni d'un monde en le plaçant « recherché mort », afin que les joueurs puissent le chasser sans désavantage ni sanction liés à cette chasse. Version, déclenchement, durée, identification et limites à concevoir. **Non validé pour développement ; ne remplace pas l'interdiction d'accès actuelle.**
@@ -47,10 +47,6 @@
 
 - **SCOPE-OPEN-06 — Alignement :** le calcul Groupe/Organisation utilise la réputation individuelle, absente en V1. Version exacte d’activation V2 ou V3, calcul collectif et conditions d’affichage à préciser.
 - **SCOPE-OPEN-07 — HDV :** seuil de réputation 200 historique et restrictions associés ne peuvent devenir actifs qu’avec le module Réputation V2/V3 ; décider de la version d’activation et de la politique V1.
-
-## Contradictions entre CDC — réponses attendues
-
-- **PLAYER-OPEN-05 — Héritage :** mariage V3 avec héritage automatique versus héritier désigné V1 ; définir la priorité si les bénéficiaires diffèrent.
 
 ## Détails encore à concevoir — sans recopier les CDC
 
