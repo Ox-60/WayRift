@@ -13,8 +13,8 @@
 | Dossier | Usage pour le développeur |
 |---|---|
 | `CDC` | Exigences détaillées de chaque version. Gameplay Layers donne l'intention globale. |
-| Archives | [Devlog par sessions](Documentation/Archives/Devlog.md) et [mécaniques remplacées/abandonnées](Documentation/Archives/Archives_Techniques.md), avec leur raison. |
-| [Drafts](Documentation/Drafts/README.md) | Conception et arbitrages en attente ; aucune activation implicite. |
+| Archives | [Devlog court](Documentation/Archives/Devlog.md) : changements récents et liens vers les CDC, sans copies anciennes. |
+| [Points ouverts](Documentation/Drafts/Points_Ouverts.md) | Document unique des arbitrages et idées non décidés ; aucune règle alternative aux CDC. |
 | [Roadmaps](Documentation/Roadmaps/Roadmap_Complete.md) | Répartition V1–V7 et frontières de développement. Les calculs sont intégrés aux modules des CDC. |
 
 ## Un CDC par version — périmètre actuel
@@ -45,10 +45,10 @@ Les **Nations** n'existent officiellement dans les plugins qu'à partir de V6, a
 
 - [Registre exact des décisions de versions](Documentation/Roadmaps/Roadmap_Complete.md) et [points encore ouverts](Documentation/Drafts/Points_Ouverts.md).
 - [Économie et calibration V1](Documentation/CDC/V1.md) ; [noyau Réputation V2](Documentation/CDC/V2.md) ; [actions et extensions V3](Documentation/CDC/V3.md) ; [Housing V4](Documentation/CDC/V4.md).
-- [Spécifications commerciales extraites de V1, à répartir](Documentation/Drafts/Fonctionnalites_hors_V1_a_planifier.md) ; [NationModule historique](Documentation/Drafts/NationModule_historique_a_ventiler.md) ; [Réputation historique](Documentation/Drafts/ReputationModule_historique_a_ventiler.md) ; [Recherche/Boutique Nation historique](Documentation/Drafts/Recherche_Boutique_Nation_historique_a_ventiler.md).
+- Les questions non tranchées sont centralisées dans [Points ouverts](Documentation/Drafts/Points_Ouverts.md), sans snapshots ni catalogues historiques parallèles.
 - [Devlog des changements](Documentation/Archives/Devlog.md) et [historique Git](https://github.com/Ox-60/WayRift/commits/main/) pour comparer les anciennes révisions.
 - [Lore](Documentation/Lore/Lore.md) et [classeur historique des métiers](Documentation/V3.Metiers_Reputation_VIP.xlsx) conservés ; ne pas publier d'exports de conversations, secrets ou données personnelles.
 
-**Règle éditoriale :** une fonction livrée dans une version figure comme exigence uniquement dans son CDC ; une référence historique, un concept ou une fonction non classée n'est pas une autorisation de développer. Toute fonctionnalité réattribuée doit conserver sa source et son niveau de validation.
+**Règle éditoriale :** les CDC sont la référence finale. Une règle décidée figure dans son CDC ; une question non décidée dans Points ouverts ; le Devlog signale seulement ce qui change. Supprimer les doublons et règles périmées plutôt que les recopier. L'historique Git conserve les anciennes versions.
 
 *WayRift — guide de lecture mis à jour le 25 septembre 2026.*
