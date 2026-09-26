@@ -2,6 +2,14 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 26 septembre 2026 — Personnage, racket et coffre
+
+- Un personnage actif par compte, remplacé au wipe ; corps Down présent et rackétable hors ligne.
+- Réanimation : 10 points de vie de base et faiblesse 15 minutes ; précisions restantes dans Points ouverts.
+- Racket : première prise déclenche les délais distincts auteur/victime ; inversion des rôles possible. Limites exprimées en prélèvements, pas en cases ni en objets unitaires.
+- Un seul coffre physique par groupe ; casse autorisée par permission de rôle, avec tous les droits pour le chef.
+- Prestige : liste de 8 branches harmonisée ; plafond de Prospérité toujours à arbitrer, aucun bonus modifié.
+
 ## 25 septembre 2026 — Documentation centralisée
 
 - Suppression des copies historiques, brouillons redondants et archives de mécaniques abandonnées ; aucun dossier de snapshots documentaires.
@@ -14,14 +22,14 @@
 
 - **Coma et GM :** temps réel hors ligne/redémarrage ; blocage réanimation et wipe avec expiration configurable, levée staff ou fin d'intervention GM.
 - **Racket :** délai de 15 minutes pour la victime et pour le racketteur, commun aux deux mécaniques.
-- **Banque collective :** 36 cases au lancement ; casse réservée au haut placé avec items au sol ; dissolution transformant le bloc en coffre normal, surplus au sol.
+- **Banque collective :** 36 cases au lancement ; casse avec items au sol ; dissolution transformant le bloc en coffre normal, surplus au sol. Permission de casse précisée le 26 septembre.
 - **Monde joueur :** destruction du terrain interdite hors claim ; dans les claims, permissions des rôles existants. Autres mesures encore en discussion.
 - **Métiers V2 :** les 50 % d'XP conservée deviennent des jokers librement attribuables. **Héritage V3 :** part Prospérité déduite avant transmission au conjoint (100 000¢ → 30 000¢ au nouveau personnage et 70 000¢ au conjoint à 30 %).
 - **HDV :** connexion du vendeur ignorée ; annulation si l'acheteur ne finalise pas. Voir [annulation générale](../CDC/V1.Regle_Annulation_Generale.md).
 - **Coma :** réanimation automatique sur place sans hôpital ; blocage GM empêche la réanimation. Médecin prioritaire en V2.
 - **Wipe :** bouton informatif à 1 h, utilisable à 4 h ; pertes, nouvelle identité, 50 % d'XP métier conservée et wipe staff ciblé précisés dans [V1](../CDC/V1.md) et [V2](../CDC/V2.md).
 - **Prestige :** pertes du wipe et progression de branche dans [V3](../CDC/V3.md) ; remboursement Prospérité uniquement avec points investis.
-- **Racket :** 3 slots sur Down ; 4 par inspection avec cible en sneak 2 secondes.
+- **Racket :** 3 prélèvements sur Down ; 4 par inspection avec cible en sneak 2 secondes (unité précisée le 26 septembre).
 - **Succession :** sans héritier, plus haut rang puis plus ancien. **Prisonnier :** 60 secondes au-delà de 15 blocs ; retour du garde remet le délai à zéro ; garde déconnecté ou dans un autre monde considéré comme éloigné.
 - Préservation du monde joueur et idée des bannis « recherchés morts » enregistrées comme question/idée, pas comme mécanique active.
 - Dépôt réservé à WayRift : Scripts et Équipe retirés ; Specifications intégrées aux documents concernés ; [Gameplay Layers](../CDC/V1.Gameplay_Layers.md) actualisé.

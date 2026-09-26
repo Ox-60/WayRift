@@ -1,4 +1,4 @@
-# Registre des points ouverts — mis à jour le 25 septembre 2026
+# Registre des points ouverts — mis à jour le 26 septembre 2026
 
 > **Document unique des questions et idées en attente. Les CDC sont la référence finale ; ce registre ne les remplace pas. Les décisions tranchées sont retirées, pas archivées ici.**
 
@@ -38,7 +38,10 @@
 ## Arbitrages de périmètre du 23 septembre — encore ouverts
 
 - **SCOPE-OPEN-01 — Commercial V3/V4 :** définir chacune des facilités pour les activités RP d’Organisations, puis les automatisations de contrats, production, items, prix, commandes et journaux spécifiques. Ne pas confondre « entreprise » et entité/organisation.
-- **SCOPE-OPEN-02 — Banque :** version post-V1 des agrandissements, capacités étendues, paliers, ressources et tarifs à décider. Préciser le rôle ou la permission exacte du « haut placé » autorisé à casser le bloc. Capacité initiale de 36 cases et devenir des items à la casse/dissolution décidés dans V1.
+- **SCOPE-OPEN-02 — Banque :** version post-V1 des agrandissements, capacités étendues, paliers, ressources et tarifs à décider. Coffre physique unique, permission de casse par rôle, capacité initiale et devenir des items sont décidés dans V1.
+
+- **PLAYER-OPEN-06 — Réanimation et corps hors ligne :** niveau de faiblesse, vie rendue en cas de maximum augmenté, devenir du corps lors d'un redémarrage et possibilité de réanimer un joueur hors ligne restent à préciser. Le corps fouillable hors ligne, les 10 points de vie de base et les 15 minutes de faiblesse sont décidés dans V1.
+- **PRESTIGE-OPEN-01 — Prospérité :** le barème actuel de +10 % par point sans plafond dépasse 100 % à 11 points et ne permet plus un partage de la même somme avec le conjoint. Plafond ou formule alternative à arbitrer après présentation des branches ; aucune modification chiffrée décidée.
 - **SCOPE-OPEN-03 — Réputation :** détail du noyau V2, extension V3 et tri des commandes : consultation de modération V1, consultation ordinaire/admin V2, classement Réputation V3, votes Groupes V3 ; spécifier lecture des logs de modération, effets de sanctions et activation des indicateurs visuels Infâme/Légendaire sans créer de score de toxicité.
 - **SCOPE-OPEN-04 — Nations :** création officielle et commerce Nation ↔ Organisation V6, mais socle (droits, permissions, mondes, capacité, relique, guerres) non attribué par défaut ; Puissance, propagande, émissaires et objectifs collectifs d’artefacts V7.
 - **SCOPE-OPEN-05 — VIP :** avantages hors Housing laissés à leur répartition provisoire ; **Housing intégral V4**.
