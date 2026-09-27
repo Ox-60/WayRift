@@ -4,9 +4,11 @@
 
 ## 27 septembre 2026 — Surveillance et Prestige
 
-- Prisonnier surveillé : outils, casse et pose interdits ; seuls manger et boire des potions restent autorisés parmi les usages d'objets.
+- Prisonnier : restrictions liées aux entraves jusqu'à leur retrait, même sans surveillance ; seuls manger et boire des potions restent autorisés parmi les usages d'objets.
 - Richesse/Savoir/Endurance : 5 points, soit 25 % ; Robustesse : 3 points, soit +6 points de vie ; Chasse : 10 % maximum ; Prospérité : 50 % maximum.
-- Combat : 2 points maximum ; bonus de vitesse d'attaque proposé, encore à confirmer. Charisme à 10 % : sens et barème à préciser, non validés.
+- Combat : 2 points maximum ; effet et portée du bonus de vitesse d'attaque à confirmer. Charisme : +10 % par point, plafond existant de 3 points conservé.
+- Artisan retenu : réduction de l'usure de tous les outils, barème à définir. Secouriste et Apnéiste non retenus ; aucune autre branche ajoutée.
+- Houe attirant une cible et pelle la projetant derrière soi : idée métier mise de côté, sans activation ni version attribuée.
 - Jokers métier : exemple 10 000 XP → 5 000 jokers, distincts des points de Prestige ; wipes successifs encore à spécifier.
 
 ## 26 septembre 2026 — Personnage, racket et coffre
