@@ -1,4 +1,4 @@
-# Registre des points ouverts — mis à jour le 26 septembre 2026
+# Registre des points ouverts — mis à jour le 27 septembre 2026
 
 > **Document unique des questions et idées en attente. Les CDC sont la référence finale ; ce registre ne les remplace pas. Les décisions tranchées sont retirées, pas archivées ici.**
 
@@ -41,7 +41,9 @@
 - **SCOPE-OPEN-02 — Banque :** version post-V1 des agrandissements, capacités étendues, paliers, ressources et tarifs à décider. Coffre physique unique, permission de casse par rôle, capacité initiale et devenir des items sont décidés dans V1.
 
 - **PLAYER-OPEN-06 — Réanimation et corps hors ligne :** niveau de faiblesse, vie rendue en cas de maximum augmenté, devenir du corps lors d'un redémarrage et possibilité de réanimer un joueur hors ligne restent à préciser. Le corps fouillable hors ligne, les 10 points de vie de base et les 15 minutes de faiblesse sont décidés dans V1.
-- **PRESTIGE-OPEN-01 — Prospérité :** le barème actuel de +10 % par point sans plafond dépasse 100 % à 11 points et ne permet plus un partage de la même somme avec le conjoint. Plafond ou formule alternative à arbitrer après présentation des branches ; aucune modification chiffrée décidée.
+- **PRESTIGE-OPEN-02 — Combat / Charisme :** évaluer le remplacement des dégâts PvP par +0,1 vitesse d'attaque par point (plafond 2 points décidé), confirmer l'effet et sa portée PvP/PvE. Pour Charisme, préciser si les 10 % proposés sont par point ou au total. Ne pas activer ces propositions automatiquement.
+- **PLAYER-OPEN-07 — Prisonnier surveillé :** actions limitées à manger/boire des potions pendant la surveillance ; préciser le maintien de ces restrictions pendant les 60 secondes d'absence du garde avant retrait des entraves.
+- **METIER-OPEN-02 — Jokers et wipes successifs :** préciser le sort d'une réserve non dépensée et la prise en compte des jokers déjà attribués dans l'expérience servant au calcul du wipe suivant. 10 000 XP acquise donnent 5 000 jokers ; pas de maintien des anciens niveaux en supplément.
 - **SCOPE-OPEN-03 — Réputation :** détail du noyau V2, extension V3 et tri des commandes : consultation de modération V1, consultation ordinaire/admin V2, classement Réputation V3, votes Groupes V3 ; spécifier lecture des logs de modération, effets de sanctions et activation des indicateurs visuels Infâme/Légendaire sans créer de score de toxicité.
 - **SCOPE-OPEN-04 — Nations :** création officielle et commerce Nation ↔ Organisation V6, mais socle (droits, permissions, mondes, capacité, relique, guerres) non attribué par défaut ; Puissance, propagande, émissaires et objectifs collectifs d’artefacts V7.
 - **SCOPE-OPEN-05 — VIP :** avantages hors Housing laissés à leur répartition provisoire ; **Housing intégral V4**.

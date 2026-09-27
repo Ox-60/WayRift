@@ -2,13 +2,20 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 27 septembre 2026 — Surveillance et Prestige
+
+- Prisonnier surveillé : outils, casse et pose interdits ; seuls manger et boire des potions restent autorisés parmi les usages d'objets.
+- Richesse/Savoir/Endurance : 5 points, soit 25 % ; Robustesse : 3 points, soit +6 points de vie ; Chasse : 10 % maximum ; Prospérité : 50 % maximum.
+- Combat : 2 points maximum ; bonus de vitesse d'attaque proposé, encore à confirmer. Charisme à 10 % : sens et barème à préciser, non validés.
+- Jokers métier : exemple 10 000 XP → 5 000 jokers, distincts des points de Prestige ; wipes successifs encore à spécifier.
+
 ## 26 septembre 2026 — Personnage, racket et coffre
 
 - Un personnage actif par compte, remplacé au wipe ; corps Down présent et rackétable hors ligne.
 - Réanimation : 10 points de vie de base et faiblesse 15 minutes ; précisions restantes dans Points ouverts.
 - Racket : première prise déclenche les délais distincts auteur/victime ; inversion des rôles possible. Limites exprimées en prélèvements, pas en cases ni en objets unitaires.
 - Un seul coffre physique par groupe ; casse autorisée par permission de rôle, avec tous les droits pour le chef.
-- Prestige : liste de 8 branches harmonisée ; plafond de Prospérité toujours à arbitrer, aucun bonus modifié.
+- Prestige : liste de 8 branches harmonisée ; nouveaux plafonds précisés dans l'entrée du 27 septembre.
 
 ## 25 septembre 2026 — Documentation centralisée
 
