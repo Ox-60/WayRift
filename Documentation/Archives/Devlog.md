@@ -4,8 +4,12 @@
 
 ## 28 septembre 2026 — Wipe et récupération
 
-- Wipe : suppression du stockage personnel, des objets en attente, des annonces/objets HDV et des recettes non récupérées ; exceptions de compte encore à confirmer.
-- Jokers : passage de 50 % à **1/3 exact** ; XP investie (jokers utilisés inclus) + réserve non dépensée, comptées une seule fois. Exemple : 7 000 + 2 000 → 3 000 nouveaux jokers. Arrondi encore ouvert.
+- Réanimation hors ligne autorisée, résultat appliqué à la reconnexion.
+- Pas d'annulation de convenance après avertissement ; contrôle staff des transferts frauduleux, suppression des biens et sanction. Sens de l'annulation punitive encore à clarifier.
+- Wipe ordinaire distinct du passage de Prestige ; augmentation des points par paliers encore à discuter.
+
+- Wipe : stockage personnel, objets en attente et annonces/recettes HDV supprimés ; XP de compte, grades/skins Tebex, Prestige et points conservés. Héritage/Prospérité calculés sur le solde personnel disponible uniquement.
+- Jokers : **30 %**, arrondi à l'entier inférieur ; XP investie et réserve non dépensée comptées une fois. Exemple : 7 000 + 2 000 → 2 700 nouveaux jokers.
 
 ## 28 septembre 2026 — Protection du monde et groupes
 
@@ -21,7 +25,7 @@
 - Combat : 2 points maximum ; effet et portée du bonus de vitesse d'attaque à confirmer. Charisme : +10 % par point, plafond existant de 3 points conservé.
 - Artisan retenu : réduction de l'usure de tous les outils, barème à définir. Secouriste et Apnéiste non retenus ; aucune autre branche ajoutée.
 - Houe attirant une cible et pelle la projetant derrière soi : idée métier mise de côté, sans activation ni version attribuée.
-- Jokers métier : mécanique distincte des points de Prestige ; calcul remplacé par la règle du tiers du 28 septembre.
+- Jokers métier : mécanique distincte des points de Prestige ; calcul remplacé par la règle de 30 % du 28 septembre.
 
 ## 26 septembre 2026 — Personnage, racket et coffre
 
