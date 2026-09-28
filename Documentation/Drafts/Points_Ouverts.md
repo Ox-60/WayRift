@@ -8,7 +8,7 @@
 
 - **REP-OPEN-01 — Compteurs :** préciser instants de réinitialisation jour/semaine, fuseau horaire et ordre de cumul des plafonds et votes. Ne pas changer les seuils déjà validés.
 - **REP-OPEN-02 — Score collectif de défaite :** la faction perdante reçoit −10 sur l'indicateur collectif pertinent et ses joueurs sont déplacés de 10 vers 500 ; préciser le champ technique exact dans le système de Puissance Nation et ses événements. **Ne pas confondre** réputation individuelle, alignement Groupe/Organisation et Puissance Nation ; KOTH seulement Nations.
-- **REP-OPEN-03 — Sanctions et Réputation :** Ox remet en discussion l'influence des sanctions sur le score : maintenir cette influence ou séparer entièrement réputation RP et modération ? Historique des sanctions lié au compte et conservé ; score à 500 au lancement V2 et après wipe décidés. Ne pas rejouer automatiquement les anciennes sanctions sur le nouveau personnage. Aucun second score de toxicité validé.
+
 
 ## Territoire et Quarries
 
@@ -40,12 +40,12 @@
 - **SCOPE-OPEN-01 — Commercial V3/V4 :** définir chacune des facilités pour les activités RP d’Organisations, puis les automatisations de contrats, production, items, prix, commandes et journaux spécifiques. Ne pas confondre « entreprise » et entité/organisation.
 - **SCOPE-OPEN-02 — Banque :** version post-V1 des agrandissements, capacités étendues, paliers, ressources et tarifs à décider. Coffre physique unique, permission de casse par rôle, capacité initiale et devenir des items sont décidés dans V1.
 
-- **PLAYER-OPEN-06 — Réanimation et corps hors ligne :** niveau de faiblesse encore à préciser. Après redémarrage, corps non recréé et proposition de réanimation au retour décidés ; définir conditions, coût, lieu et traitement d'un refus, sans contourner le blocage GM. Corps supprimé après réanimation hors ligne, retour à 10 PV fixes et faiblesse commençant à la reconnexion décidés.
+- **PLAYER-OPEN-06 — Réanimation :** niveau de faiblesse encore à préciser. Après redémarrage, aucun corps recréé et proposition au retour sous les conditions habituelles, blocage GM inclus.
 - **PRESTIGE-OPEN-02 — Combat :** évaluer le remplacement des dégâts PvP par +0,1 vitesse d'attaque par point (plafond 2 points confirmé), confirmer l'effet et sa portée PvP/PvE. Ne pas activer la proposition automatiquement.
 - **PRESTIGE-OPEN-03 — Artisan :** réduction d'usure sur tous les outils retenue ; pourcentage par point, plafond, liste exacte des objets considérés comme outils et interaction avec les autres réductions d'usure à spécifier.
-- **PRESTIGE-OPEN-04 — Charisme :** +10 % par point décidé, plafond de 3 points inchangé ; préciser arrondis, application aux sanctions de modération et ordre avec les plafonds quotidiens/hebdomadaires, sans inventer de dépassement.
+- **PRESTIGE-OPEN-04 — Charisme :** +10 % par point décidé, plafond de 3 points inchangé ; préciser arrondis et ordre avec les plafonds quotidiens/hebdomadaires, sans inventer de dépassement.
 - **METIER-IDEA-01 — Houe et pelle :** idée mise de côté pour d'éventuels avantages de fermier/constructeur : la houe attire le joueur ciblé vers son utilisateur ; la pelle soulève la cible puis la projette derrière son utilisateur. Aucun développement ni version décidés ; portée, délai, ciblage et protections restent à concevoir si l'idée est reprise. Aucun droit de contourner les entraves ou les protections des mondes.
-- **SCOPE-OPEN-03 — Réputation :** détail du noyau V2, extension V3 et tri des commandes : consultation de modération V1, consultation ordinaire/admin V2, classement Réputation V3, votes Groupes V3 ; spécifier lecture des logs de modération, effets de sanctions et activation des indicateurs visuels Infâme/Légendaire sans créer de score de toxicité.
+- **SCOPE-OPEN-03 — Réputation :** détail du noyau V2, extension V3 et tri des commandes : consultation de modération V1, consultation ordinaire/admin V2, classement Réputation V3, votes Groupes V3 ; spécifier activation des indicateurs visuels Infâme/Légendaire sans créer de score de toxicité.
 - **SCOPE-OPEN-04 — Nations :** création officielle et commerce Nation ↔ Organisation V6, mais socle (droits, permissions, mondes, capacité, relique, guerres) non attribué par défaut ; Puissance, propagande, émissaires et objectifs collectifs d’artefacts V7.
 - **SCOPE-OPEN-05 — VIP :** avantages hors Housing laissés à leur répartition provisoire ; **Housing intégral V4**.
 
@@ -65,13 +65,14 @@
 - **NATION-OPEN-04 — Puissance V7 :** arrêter les coefficients argent/membres/réputation/guerres/artefacts, le calcul collectif de réputation et la règle de défaite. Définir le reset saisonnier et les droits sur les artefacts personnels utilisés collectivement ; ne pas confondre retrait d'un bonus collectif et suppression de la propriété individuelle.
 - **NATION-OPEN-05 — Recherche/Boutique :** définir crédits de contribution, catégories autorisées, coûts/paliers, permissions et lien éventuel avec les métiers. Les anciens bonus contredisant claims achetés, accès au Bas-Fonds ou portails physiques ne sont pas des exceptions en attente d'activation.
 - **DUNGEON-OPEN-01 — Failles V5 :** recette, fermeture avec joueurs à l'intérieur, délai éventuel de retour, équipement perdu ou conservé, butin et probabilités à définir.
-- **METIER-OPEN-01 — Métiers et Expertise :** deux métiers simultanés et conservation de la progression lors d'un abandon sans wipe décidés. Restent les conditions/délais de changement, les bénéfices des métiers inactifs, la spécialisation active et les éventuelles exceptions VIP. AdvancedJobs/AdvancedSkills ou moteur natif à choisir après vérification technique des exigences, notamment jokers, wipe et Ultimate UI.
+- **METIER-OPEN-01 — Métiers et Expertise :** deux métiers actifs, progression inactive conservée sans bonus et délai de 7 jours avant nouveau départ décidés. Préciser point de départ et portée du délai (joueur ou emplacement), spécialisation active et éventuelles exceptions VIP. Vérifier l'extensibilité aux nouveaux métiers/spécialisations avant le choix technique.
+- **METIER-OPEN-02 — Provenance :** aucun revenu ni XP à la casse d'un bloc posé par un joueur. Définir cultures après croissance, arbres plantés, blocs transformés/déplacés et récompenses des créatures/productions automatisées.
 
 ## Architecture publique — arbitrages du 28 septembre
 
-- **ARCH-OPEN-01 — Compatibilité :** préciser la version cible exacte (numéro « 23.3 » communiqué ; Java 26.3 publiée), vérifier Ultimate UI et les autres dépendances avant mise à niveau. Toutes les interfaces Ultimate UI décidées ; pack obligatoire et comportement en cas de refus/échec à préciser.
-- **ARCH-OPEN-02 — Réseau :** cible 60 joueurs sur un serveur multimonde ; prévoir le partage multiserveur. Définir données partagées, transferts et calendrier de livraison du mode réseau.
-- **ARCH-OPEN-03 — Données indisponibles :** blocage des actions sensibles accepté ; définir l'accueil d'un joueur dont les données ne peuvent pas être chargées, sans créer un profil vide de remplacement.
+- **ARCH-OPEN-01 — Compatibilité :** préciser la version cible exacte (numéro « 23.3 » communiqué ; Java 26.3 publiée), vérifier Ultimate UI et les autres dépendances avant mise à niveau. Toutes les interfaces Ultimate UI décidées ; refus de connexion avec orientation vers un ticket si le pack est refusé ou échoue à charger.
+- **ARCH-OPEN-02 — Réseau :** architecture préparée pour une extension multiserveur ultérieure, non imposée au lancement V1. Données partagées et transferts à définir avant cette extension.
+
 
 - **OPS-OPEN-02 — Mise en œuvre des sauvegardes :** horaire matinal précis, déclenchement et contrôle des sauvegardes pré-event, rétention et procédure de restauration à spécifier ; les deux obligations de sauvegarde sont décidées dans V1.
 

@@ -2,12 +2,19 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 28 septembre 2026 — Métiers et accès
+
+- Sanctions de compte séparées de la réputation ; anciennes formules retirées et renvois harmonisés.
+- Métiers : extensibilité aux nouveaux métiers/spécialisations exigée ; délai de 7 jours avant nouveau départ, progression inactive conservée sans bonus ; blocs posés sans revenu ni XP à la casse.
+- Réanimation après redémarrage sous conditions habituelles. Données non chargeables ou pack refusé/en échec : connexion refusée et invitation à ouvrir un ticket.
+- Multiserveur : architecture préparée pour une extension ultérieure.
+
 ## 28 septembre 2026 — Fondations publiques V1/V2
 
 - V1 : plugin modulaire confirmé, toutes les interfaces Ultimate UI, cible 60 joueurs multimonde et cas multiserveur à prévoir ; actions sensibles bloquées en cas d'indisponibilité MySQL.
 - V1 : aucun corps Down recréé après redémarrage ; proposition de réanimation au retour, modalités encore ouvertes.
 - V2 : deux métiers simultanés, progression conservée lors d'un changement sans wipe ; plugins de métiers candidats à évaluer, non imposés.
-- V2 : réputation initialisée à 500 et réinitialisée à 500 au wipe ; sanctions conservées au niveau du compte, influence sur le score remise en discussion.
+- V2 : réputation initialisée à 500 et réinitialisée à 500 au wipe ; sanctions conservées au niveau du compte, sans influence sur le score.
 
 ## 28 septembre 2026 — Wipe et récupération
 
@@ -46,7 +53,7 @@
 
 - Suppression des copies historiques, brouillons redondants et archives de mécaniques abandonnées ; aucun dossier de snapshots documentaires.
 - Un seul registre pour les questions et idées non décidées ; références aux anciens snapshots retirées des CDC.
-- Calculs de sanctions réunis dans V2, conséquences de guerre Nation dans V7, mariage dans V3 ; aucune activation de version supplémentaire.
+- Conséquences de guerre Nation réunies dans V7, mariage dans V3 ; aucune activation de version supplémentaire.
 - Arbitrages intégrés : Quarry dans la zone GM sans claim ; Prospérité comme avantage volontaire ; sauvegarde supplémentaire avant événement majeur.
 - **Héritages distincts :** rôle de chef au membre du groupe désigné (V1), argent personnel uniquement au conjoint (mariage V3). Trésorerie conservée par le groupe ; aucune priorité entre les deux héritages. Question correspondante retirée des points ouverts.
 

@@ -17,7 +17,7 @@
 - Répartir **fonction par fonction** les outils d’activités commerciales V3/V4. Il n'existe pas de « types » d'entreprises distincts des Organisations.
 - Attribuer une version **après V1** aux agrandissements de la banque/coffre collectif et fixer capacités, paliers et ressources.
 - Détailler le noyau Réputation V2, l’extension V3 et les commandes par finalité : consultation modération V1 ; consultation ordinaire/admin V2 ; classement Réputation V3 ; votes Groupes V3.
-- Logs de modération : lecture par le plugin Réputation pour sanctions ; « Toxicité » ne valide pas un nouveau score caché.
+- Logs de modération : sanctions conservées au niveau du compte, sans lien avec le score de réputation et sans nouveau score caché.
 - Finaliser le socle Nation V6 sans importer automatiquement ses anciennes fonctionnalités V1 ; détailler les effets collectifs V7 et la distribution VIP provisoire.
 - Les questions non liées à la version demeurent dans [Points ouverts](../Drafts/Points_Ouverts.md).
 
