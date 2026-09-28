@@ -2,11 +2,16 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 28 septembre 2026 — Wipe et récupération
+
+- Wipe : suppression du stockage personnel, des objets en attente, des annonces/objets HDV et des recettes non récupérées ; exceptions de compte encore à confirmer.
+- Jokers : passage de 50 % à **1/3 exact** ; XP investie (jokers utilisés inclus) + réserve non dépensée, comptées une seule fois. Exemple : 7 000 + 2 000 → 3 000 nouveaux jokers. Arrondi encore ouvert.
+
 ## 28 septembre 2026 — Protection du monde et groupes
 
 - Hors claim : pose interdite sauf échelles, échafaudages, lianes, torches et feux de camp, également destructibles ; protections contre les effets indirects même déclenchés depuis un claim.
-- Constructions déclaimées conservées et récupérables jusqu'au reset ; modalités de récupération encore ouvertes.
-- Succession : permission de responsabilité et ancienneté dans le rang ; transfert volontaire rétrogradant l'ancien chef à membre, succession au départ direct, dissolution au départ du dernier membre.
+- Constructions déclaimées conservées jusqu'au reset ; nouveau claim obligatoire pour les récupérer, les conserver et les protéger avant reset.
+- Succession : ancienneté dans le rang entre responsables ; sans responsable, ancienneté dans le groupe. Transmission volontaire et dissolution automatique du dernier membre inchangées.
 - Confirmation avant casse du coffre et dissolution ; pas d'ajout de droit de casse implicite.
 
 ## 27 septembre 2026 — Surveillance et Prestige
@@ -16,7 +21,7 @@
 - Combat : 2 points maximum ; effet et portée du bonus de vitesse d'attaque à confirmer. Charisme : +10 % par point, plafond existant de 3 points conservé.
 - Artisan retenu : réduction de l'usure de tous les outils, barème à définir. Secouriste et Apnéiste non retenus ; aucune autre branche ajoutée.
 - Houe attirant une cible et pelle la projetant derrière soi : idée métier mise de côté, sans activation ni version attribuée.
-- Jokers métier : exemple 10 000 XP → 5 000 jokers, distincts des points de Prestige ; wipes successifs encore à spécifier.
+- Jokers métier : mécanique distincte des points de Prestige ; calcul remplacé par la règle du tiers du 28 septembre.
 
 ## 26 septembre 2026 — Personnage, racket et coffre
 
@@ -40,10 +45,10 @@
 - **Racket :** délai de 15 minutes pour la victime et pour le racketteur, commun aux deux mécaniques.
 - **Banque collective :** 36 cases au lancement ; casse avec items au sol ; dissolution transformant le bloc en coffre normal, surplus au sol. Permission de casse précisée le 26 septembre.
 - **Monde joueur :** destruction du terrain interdite hors claim, sauf exceptions précisées le 28 septembre ; dans les claims, permissions des rôles existants.
-- **Métiers V2 :** les 50 % d'XP conservée deviennent des jokers librement attribuables. **Héritage V3 :** part Prospérité déduite avant transmission au conjoint (100 000¢ → 30 000¢ au nouveau personnage et 70 000¢ au conjoint à 30 %).
+- **Métiers V2 :** l'XP récupérée devient des jokers librement attribuables. **Héritage V3 :** part Prospérité déduite avant transmission au conjoint (100 000¢ → 30 000¢ au nouveau personnage et 70 000¢ au conjoint à 30 %).
 - **HDV :** connexion du vendeur ignorée ; annulation si l'acheteur ne finalise pas. Voir [annulation générale](../CDC/V1.Regle_Annulation_Generale.md).
 - **Coma :** réanimation automatique sur place sans hôpital ; blocage GM empêche la réanimation. Médecin prioritaire en V2.
-- **Wipe :** bouton informatif à 1 h, utilisable à 4 h ; pertes, nouvelle identité, 50 % d'XP métier conservée et wipe staff ciblé précisés dans [V1](../CDC/V1.md) et [V2](../CDC/V2.md).
+- **Wipe :** bouton informatif à 1 h, utilisable à 4 h ; pertes, nouvelle identité, récupération d'XP métier (taux actualisé le 28 septembre) et wipe staff ciblé précisés dans [V1](../CDC/V1.md) et [V2](../CDC/V2.md).
 - **Prestige :** pertes du wipe et progression de branche dans [V3](../CDC/V3.md) ; remboursement Prospérité uniquement avec points investis.
 - **Racket :** 3 prélèvements sur Down ; 4 par inspection avec cible en sneak 2 secondes (unité précisée le 26 septembre).
 - **Succession :** précisée le 28 septembre (permission de responsabilité et ancienneté dans le rang). **Prisonnier :** 60 secondes au-delà de 15 blocs ; retour du garde remet le délai à zéro ; garde déconnecté ou dans un autre monde considéré comme éloigné.
