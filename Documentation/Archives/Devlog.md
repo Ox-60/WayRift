@@ -9,7 +9,7 @@
 - Prestige : paliers uniques et points achetés à 250 tokens ; attribution et redistribution **uniquement après un wipe**. Redistribution à 25 tokens par point ; tokens conservés, aucun point gratuit du seul fait d'un wipe/mort RP.
 
 - Wipe : stockage personnel, objets en attente et annonces/recettes HDV supprimés ; XP de compte, grades/skins Tebex, tokens, Prestige et points conservés. Héritage/Prospérité calculés sur les oboles personnelles disponibles uniquement.
-- Jokers : **1/3 exact**, arrondi à l'entier inférieur ; XP investie et réserve non dépensée comptées une fois. Exemple : 7 000 + 2 000 → **3 000 nouveaux jokers**.
+- Jokers : **1/3 exact**, arrondi à la centaine inférieure ; XP investie et réserve non dépensée comptées une fois. Exemple : 7 000 + 2 000 → **3 000 nouveaux jokers**.
 
 ## 28 septembre 2026 — Protection du monde et groupes
 
