@@ -2,6 +2,13 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 28 septembre 2026 — Fondations publiques V1/V2
+
+- V1 : plugin modulaire confirmé, toutes les interfaces Ultimate UI, cible 60 joueurs multimonde et cas multiserveur à prévoir ; actions sensibles bloquées en cas d'indisponibilité MySQL.
+- V1 : aucun corps Down recréé après redémarrage ; proposition de réanimation au retour, modalités encore ouvertes.
+- V2 : deux métiers simultanés, progression conservée lors d'un changement sans wipe ; plugins de métiers candidats à évaluer, non imposés.
+- V2 : réputation initialisée à 500 et réinitialisée à 500 au wipe ; sanctions conservées au niveau du compte, influence sur le score remise en discussion.
+
 ## 28 septembre 2026 — Wipe et récupération
 
 - Réanimation hors ligne : disparition du corps une fois réanimé, retour à 10 PV fixes et 15 minutes de faiblesse démarrant à la reconnexion.
