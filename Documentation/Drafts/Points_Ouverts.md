@@ -40,7 +40,7 @@
 - **SCOPE-OPEN-01 — Commercial V3/V4 :** définir chacune des facilités pour les activités RP d’Organisations, puis les automatisations de contrats, production, items, prix, commandes et journaux spécifiques. Ne pas confondre « entreprise » et entité/organisation.
 - **SCOPE-OPEN-02 — Banque :** version post-V1 des agrandissements, capacités étendues, paliers, ressources et tarifs à décider. Coffre physique unique, permission de casse par rôle, capacité initiale et devenir des items sont décidés dans V1.
 
-- **PLAYER-OPEN-06 — Réanimation et corps hors ligne :** niveau de faiblesse, vie rendue en cas de maximum augmenté et devenir du corps lors d'un redémarrage restent à préciser. La réanimation hors ligne avec effet à la reconnexion est décidée ; préciser le début des 15 minutes de faiblesse et le retrait du corps après cette réanimation.
+- **PLAYER-OPEN-06 — Réanimation et corps hors ligne :** niveau de faiblesse et devenir d'un corps non réanimé lors d'un redémarrage restent à préciser. Corps supprimé après réanimation hors ligne, retour à 10 PV fixes et faiblesse commençant à la reconnexion sont décidés.
 - **PRESTIGE-OPEN-02 — Combat :** évaluer le remplacement des dégâts PvP par +0,1 vitesse d'attaque par point (plafond 2 points confirmé), confirmer l'effet et sa portée PvP/PvE. Ne pas activer la proposition automatiquement.
 - **PRESTIGE-OPEN-03 — Artisan :** réduction d'usure sur tous les outils retenue ; pourcentage par point, plafond, liste exacte des objets considérés comme outils et interaction avec les autres réductions d'usure à spécifier.
 - **PRESTIGE-OPEN-04 — Charisme :** +10 % par point décidé, plafond de 3 points inchangé ; préciser arrondis, application aux sanctions de modération et ordre avec les plafonds quotidiens/hebdomadaires, sans inventer de dépassement.
@@ -73,5 +73,5 @@ Les hypothèses chiffrées et versions abandonnées ne sont pas reproduites ici.
 
 
 - **PLAYER-OPEN-09 — Fraude au wipe :** personnage restant effacé, suppression des biens détournés puis sanction décidées. Seuls la nature des sanctions et le traitement des biens déjà consommés/dépensés restent à définir ; aucun retrait automatique des points de Prestige ajouté.
-- **PRESTIGE-OPEN-05 — Passage regroupé :** un point par palier atteint non réclamé, tous réclamables en un passage, décidé. Confirmer le coût d'un passage regroupant plusieurs paliers, les conditions du chemin mort RP et le comportement si aucun palier ne reste à réclamer ; aucune récompense répétée d'un même palier.
+- **PRESTIGE-OPEN-05 — Reset :** préciser si le « reset » payé en tokens signifie redistribution des points de Prestige ; confirmer ou remplacer le tarif documenté de 25 tokens par point redistribué. L'achat de nouveaux points à 250 tokens est distinct, sans wipe ; paliers gratuits et uniques, aucune récompense liée à la mort RP.
 - **METIER-OPEN-03 — Confirmation du taux :** la dernière valeur chiffrée est 30 %, donnant 2 700 jokers pour une base de 9 000 ; 3 000 correspondrait à un tiers exact. Confirmer si le taux doit changer ; conserver 30 % en attendant, sans modifier silencieusement le calcul. Arrondi inférieur déjà décidé.

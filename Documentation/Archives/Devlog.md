@@ -4,11 +4,11 @@
 
 ## 28 septembre 2026 — Wipe et récupération
 
-- Réanimation hors ligne autorisée, résultat appliqué à la reconnexion.
+- Réanimation hors ligne : disparition du corps une fois réanimé, retour à 10 PV fixes et 15 minutes de faiblesse démarrant à la reconnexion.
 - Pas d'annulation du wipe, y compris pour fraude : personnage effacé, biens détournés supprimés puis sanction ; pas de retrait automatique de Prestige ajouté.
-- Prestige : un point par palier atteint non réclamé, regroupables en un passage (niveau 30 : 3 points si aucun réclamé, 2 si le palier 10 l'a déjà été). Coût du passage regroupé encore à confirmer.
+- Prestige indépendant du wipe : un point par palier non réclamé, plus achat de points supplémentaires à 250 tokens chacun. Aucun point lié à la mort RP ou au wipe ; solde de tokens conservé. Sens du reset à préciser.
 
-- Wipe : stockage personnel, objets en attente et annonces/recettes HDV supprimés ; XP de compte, grades/skins Tebex, Prestige et points conservés. Héritage/Prospérité calculés sur le solde personnel disponible uniquement.
+- Wipe : stockage personnel, objets en attente et annonces/recettes HDV supprimés ; XP de compte, grades/skins Tebex, tokens, Prestige et points conservés. Héritage/Prospérité calculés sur les oboles personnelles disponibles uniquement.
 - Jokers : **30 %**, arrondi à l'entier inférieur ; XP investie et réserve non dépensée comptées une fois. Exemple : 7 000 + 2 000 → 2 700 nouveaux jokers.
 
 ## 28 septembre 2026 — Protection du monde et groupes
