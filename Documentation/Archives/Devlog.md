@@ -6,10 +6,10 @@
 
 - Réanimation hors ligne : disparition du corps une fois réanimé, retour à 10 PV fixes et 15 minutes de faiblesse démarrant à la reconnexion.
 - Pas d'annulation du wipe, y compris pour fraude : personnage effacé, biens détournés supprimés puis sanction ; pas de retrait automatique de Prestige ajouté.
-- Prestige indépendant du wipe : un point par palier non réclamé, plus achat de points supplémentaires à 250 tokens chacun. Aucun point lié à la mort RP ou au wipe ; solde de tokens conservé. Sens du reset à préciser.
+- Prestige : paliers uniques et points achetés à 250 tokens ; attribution et redistribution **uniquement après un wipe**. Redistribution à 25 tokens par point ; tokens conservés, aucun point gratuit du seul fait d'un wipe/mort RP.
 
 - Wipe : stockage personnel, objets en attente et annonces/recettes HDV supprimés ; XP de compte, grades/skins Tebex, tokens, Prestige et points conservés. Héritage/Prospérité calculés sur les oboles personnelles disponibles uniquement.
-- Jokers : **30 %**, arrondi à l'entier inférieur ; XP investie et réserve non dépensée comptées une fois. Exemple : 7 000 + 2 000 → 2 700 nouveaux jokers.
+- Jokers : **1/3 exact**, arrondi à l'entier inférieur ; XP investie et réserve non dépensée comptées une fois. Exemple : 7 000 + 2 000 → **3 000 nouveaux jokers**.
 
 ## 28 septembre 2026 — Protection du monde et groupes
 
@@ -25,7 +25,7 @@
 - Combat : 2 points maximum ; effet et portée du bonus de vitesse d'attaque à confirmer. Charisme : +10 % par point, plafond existant de 3 points conservé.
 - Artisan retenu : réduction de l'usure de tous les outils, barème à définir. Secouriste et Apnéiste non retenus ; aucune autre branche ajoutée.
 - Houe attirant une cible et pelle la projetant derrière soi : idée métier mise de côté, sans activation ni version attribuée.
-- Jokers métier : mécanique distincte des points de Prestige ; calcul remplacé par la règle de 30 % du 28 septembre.
+- Jokers métier : mécanique distincte des points de Prestige ; calcul remplacé par la règle du tiers exact du 28 septembre.
 
 ## 26 septembre 2026 — Personnage, racket et coffre
 
