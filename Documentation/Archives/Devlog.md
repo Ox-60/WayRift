@@ -4,9 +4,10 @@
 
 ## 29 septembre 2026 — Expertise et accès métiers
 
-- Délai de départ de 7 jours par emplacement ; une seule Expertise sur un des deux métiers actifs, choisie dans Ultimate UI et utilisant son niveau pour débloquer la suite de branche.
+- Par emplacement : engagement de 7 jours à l'entrée, puis attente de 2 jours après départ avant tout nouveau choix, même pour reprendre le métier quitté.
+- Progression XP → niveaux → points → cases ; dépenser les points ne consomme pas l'XP. Tronc commun, métiers puis branches d'Expertise ; accès à une seule Expertise au niveau 60 du métier. Verrouillage jusqu'au wipe non décidé.
 - Actions communes ouvertes à tous, revenus/bonus réservés au métier actif, capacités et recettes spécifiques réservées ; récoltes après croissance éligibles malgré la plantation par un joueur.
-- Réanimation par les joueurs réservée à la branche affiliée une fois sortie et intégrée ; accès universel maintenu en V1 avant cette transition.
+- Réanimation par les joueurs réservée à la branche affiliée une fois sortie et intégrée : déblocage automatique à un premier palier bas, sans Expertise ; accès universel maintenu en V1 avant cette transition.
 
 ## 28 septembre 2026 — Métiers et accès
 
