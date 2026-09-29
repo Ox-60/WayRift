@@ -5,7 +5,8 @@
 ## 29 septembre 2026 — Expertise et accès métiers
 
 - Par emplacement : engagement de 7 jours à l'entrée, puis attente de 2 jours après départ avant tout nouveau choix, même pour reprendre le métier quitté.
-- Progression XP → niveaux → points → cases ; dépenser les points ne consomme pas l'XP. Tronc commun, métiers puis branches d'Expertise ; accès à une seule Expertise au niveau 60 du métier. Verrouillage jusqu'au wipe non décidé.
+- Progression continue : tous les troncs communs de domaines accessibles, métier au niveau 40 théorique puis Expertise facultative au niveau 70 théorique, sans retour au niveau 1. Deux métiers actifs de domaines différents, une seule Expertise ; classement à finaliser. Verrouillage jusqu'au wipe non décidé.
+- XP → niveaux → points → cases, sans consommation de l'XP à la dépense ; ancienne mention « pas de points » retirée.
 - Actions communes ouvertes à tous, revenus/bonus réservés au métier actif, capacités et recettes spécifiques réservées ; récoltes après croissance éligibles malgré la plantation par un joueur.
 - Réanimation par les joueurs réservée à la branche affiliée une fois sortie et intégrée : déblocage automatique à un premier palier bas, sans Expertise ; accès universel maintenu en V1 avant cette transition.
 
