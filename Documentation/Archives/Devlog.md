@@ -2,6 +2,12 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 29 septembre 2026 — Expertise et accès métiers
+
+- Délai de départ de 7 jours par emplacement ; une seule Expertise sur un des deux métiers actifs, choisie dans Ultimate UI et utilisant son niveau pour débloquer la suite de branche.
+- Actions communes ouvertes à tous, revenus/bonus réservés au métier actif, capacités et recettes spécifiques réservées ; récoltes après croissance éligibles malgré la plantation par un joueur.
+- Réanimation par les joueurs réservée à la branche affiliée une fois sortie et intégrée ; accès universel maintenu en V1 avant cette transition.
+
 ## 28 septembre 2026 — Métiers et accès
 
 - Sanctions de compte séparées de la réputation ; anciennes formules retirées et renvois harmonisés.

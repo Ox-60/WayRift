@@ -1,4 +1,4 @@
-# Registre des points ouverts — mis à jour le 28 septembre 2026
+# Registre des points ouverts — mis à jour le 29 septembre 2026
 
 > **Document unique des questions et idées en attente. Les CDC sont la référence finale ; ce registre ne les remplace pas. Les décisions tranchées sont retirées, pas archivées ici.**
 
@@ -65,8 +65,9 @@
 - **NATION-OPEN-04 — Puissance V7 :** arrêter les coefficients argent/membres/réputation/guerres/artefacts, le calcul collectif de réputation et la règle de défaite. Définir le reset saisonnier et les droits sur les artefacts personnels utilisés collectivement ; ne pas confondre retrait d'un bonus collectif et suppression de la propriété individuelle.
 - **NATION-OPEN-05 — Recherche/Boutique :** définir crédits de contribution, catégories autorisées, coûts/paliers, permissions et lien éventuel avec les métiers. Les anciens bonus contredisant claims achetés, accès au Bas-Fonds ou portails physiques ne sont pas des exceptions en attente d'activation.
 - **DUNGEON-OPEN-01 — Failles V5 :** recette, fermeture avec joueurs à l'intérieur, délai éventuel de retour, équipement perdu ou conservé, butin et probabilités à définir.
-- **METIER-OPEN-01 — Métiers et Expertise :** deux métiers actifs, progression inactive conservée sans bonus et délai de 7 jours avant nouveau départ décidés. Préciser point de départ et portée du délai (joueur ou emplacement), spécialisation active et éventuelles exceptions VIP. Vérifier l'extensibilité aux nouveaux métiers/spécialisations avant le choix technique.
-- **METIER-OPEN-02 — Provenance :** aucun revenu ni XP à la casse d'un bloc posé par un joueur. Définir cultures après croissance, arbres plantés, blocs transformés/déplacés et récompenses des créatures/productions automatisées.
+- **METIER-OPEN-01 — Métiers et Expertise :** préciser le point de départ des 7 jours par emplacement, niveau d'accès à l'Expertise, délai/coût de changement et mémorisation lors d'un abandon/reprise. Deux métiers actifs, une Expertise sur l'un d'eux, choix dans le panneau et utilisation du niveau métier pour la suite de branche sont décidés. Vérifier l'extensibilité avant le choix technique ; éventuelles exceptions VIP toujours non validées.
+- **METIER-OPEN-02 — Provenance :** aucun revenu ni XP à la casse d'un bloc posé par un joueur ; récoltes après croissance (cultures et arbres plantés) éligibles aux récompenses du métier actif. Restent les blocs transformés/déplacés et les récompenses des créatures/productions automatisées.
+- **METIER-OPEN-03 — Réanimation :** réserver la réanimation par un joueur à la branche affiliée une fois celle-ci sortie et effectivement intégrée. Préciser branche, niveau, éventuelle Expertise et date d'activation ; ne pas modifier automatiquement les voies hôpital/automatique/GM.
 
 ## Architecture publique — arbitrages du 28 septembre
 
