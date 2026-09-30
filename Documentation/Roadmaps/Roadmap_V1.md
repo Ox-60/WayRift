@@ -43,7 +43,7 @@
 | ReviveMe | Down state, revive collègue, hôpital, effet visuel | ⏳ À confirmer |
 | SaberFactions ou ImprovedFactions | Base groupes/factions, hiérarchie, diplomatie | ⏳ À confirmer |
 | ReputationPlugin | **Différé : noyau V2 / extensions V3**, non requis pour V1 ; consultation des logs de modération V1 à assurer séparément | ↗ V2/V3 |
-| AuctionHouse | HDV avec liste blanche items ; choix final versus Steam-like custom toujours ouvert | ⏳ À confirmer |
+| AuctionHouse | **Hors V1 : HDV V2 au plus tôt**, version exacte et choix final versus Steam-like custom ouverts | ↗ V2 minimum |
 | ChestProtect | Protection coffres individuelle (max 2/joueur) | ⏳ À confirmer |
 
 ---

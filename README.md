@@ -33,6 +33,8 @@
 
 ## Précisions de périmètre
 
+**Aucun HDV en V1.** Il arrivera au plus tôt en V2, sans version exacte encore confirmée ; ses règles sont regroupées dans le [CDC V2](Documentation/CDC/V2.md).
+
 La **banque de Groupe/Organisation et le coffre de faction désignent exactement le même système** : coffre physique, interface collective protégée, capacité de base limitée en V1 ; agrandissements en ressources après V1, version/coûts/paliers non fixés. Ne pas confondre avec le stockage privé et les bénéfices VIP.
 
 Les « **entreprises** » ne forment ni un type d'entité ni une catégorie imposée : elles sont des activités RP conduites par les Organisations. Les systèmes fondamentaux des Organisations sont V1. Les facilités et automatisations additionnelles sont à répartir entre V3 et V4 **fonction par fonction**, sans leur attribuer arbitrairement une date.

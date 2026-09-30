@@ -2,6 +2,12 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 30 septembre 2026 — HDV, événements GM et branches
+
+- HDV retiré de V1 : V2 au plus tôt, version exacte ouverte ; règles déplacées dans V2. Inventaire plein : refus avant débit ; objets non récupérés vers le coffre des objets perdus après les délais.
+- Restrictions GM rattachées à un événement avec plusieurs GM inscrits ; levée individuelle/collective, levée des restrictions de l'événement quand aucun GM ne reste.
+- Métiers : tronc commun conservé, nouvelle branche au niveau 40 théorique, ancienne branche retrouvée à son niveau ; points liés au domaine hors jokers. Recettes métier mémorisées mais suspendues lorsque le métier est inactif.
+
 ## 30 septembre 2026 — Limite du tronc commun
 
 - Ultimate UI : sélection du domaine avant son arbre, métiers concurrents du même domaine grisés, confirmation explicitant exclusivité et délais de 7 jours puis 2 jours. Quotas mis de côté ; répartition des recettes base/tronc/métier à concevoir.

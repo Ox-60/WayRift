@@ -14,6 +14,8 @@
 
 ## Arbitrages non résolus
 
+- **HDV : aucun en V1 ; V2 au plus tôt.** Version exacte, implémentation et coffre des objets perdus à préciser ; règles regroupées dans le CDC V2.
+
 - Répartir **fonction par fonction** les outils d’activités commerciales V3/V4. Il n'existe pas de « types » d'entreprises distincts des Organisations.
 - Attribuer une version **après V1** aux agrandissements de la banque/coffre collectif et fixer capacités, paliers et ressources.
 - Détailler le noyau Réputation V2, l’extension V3 et les commandes par finalité : consultation modération V1 ; consultation ordinaire/admin V2 ; classement Réputation V3 ; votes Groupes V3.
