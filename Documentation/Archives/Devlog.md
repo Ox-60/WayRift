@@ -4,6 +4,7 @@
 
 ## 30 septembre 2026 — Limite du tronc commun
 
+- Ultimate UI : sélection du domaine avant son arbre, métiers concurrents du même domaine grisés, confirmation explicitant exclusivité et délais de 7 jours puis 2 jours. Quotas mis de côté ; répartition des recettes base/tronc/métier à concevoir.
 - Quatre domaines retenus : Guerre, Récolte et Culture, Artisanat et Techniques, Soins et Mysticisme ; Mineur côté Récolte, Horloger et Divers retirés.
 - Arbre Ultimate UI : tronc commun avec choix d'atouts, métiers, chemins d'évolution puis branches d'Expertise qui continuent. Quotas de récolte/fabrication proposés, non décidés.
 - Sans métier choisi, arrêt au seuil de choix du métier (40 théorique), sans réserve d'XP supplémentaire ni rattrapage ; les autres domaines restent progressables jusqu'à leur seuil.

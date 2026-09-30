@@ -72,7 +72,8 @@
 
 ## Architecture publique — arbitrages du 28 septembre
 
-- **METIER-IDEA-02 — Quotas de récolte/fabrication :** proposition à évaluer, non activée : limiter certaines quantités sans métier, puis augmenter la capacité via les atouts du métier. Définir ressources/recettes concernées, période ou recharge, unité comptée, effet à saturation, attribution des productions automatisées, changement de métier et articulation avec les actions ordinaires ouvertes à tous. Aucun quota chiffré ni blocage validé.
+- **METIER-IDEA-02 — Quotas de récolte/fabrication :** idée explicitement mise de côté, sans développement V1/V2 imposé. Exemples non validés : 10 équipements par semaine ou 50 blocs cassés par jour ; augmenter les capacités via les atouts. Aucun quota ni blocage actif ; périmètre, comptage et recharge à étudier seulement si l'idée est reprise.
+- **METIER-OPEN-06 — Recettes :** définir les recettes de base, celles apprises dans le tronc commun et celles réservées au métier/à l'Expertise. Intention exprimée : le tronc commun ouvre davantage que les bases, sans tout permettre. Liste, déblocage automatique ou par points et voies de fabrication à couvrir restent à préciser, indépendamment des quotas mis de côté.
 - **METIER-OPEN-05 — Chemins d'atouts :** arbre par domaine avec tronc commun, métiers et chemins internes jusqu'aux branches d'Expertise avancées. Définir coûts, prérequis, exclusions et redistribution sans autoriser plusieurs métiers du même domaine. Quatre domaines retenus ; Horloger et Divers retirés.
 
 - **ARCH-OPEN-01 — Compatibilité :** préciser la version cible exacte (numéro « 23.3 » communiqué ; Java 26.3 publiée), vérifier Ultimate UI et les autres dépendances avant mise à niveau. Toutes les interfaces Ultimate UI décidées ; refus de connexion avec orientation vers un ticket si le pack est refusé ou échoue à charger.
