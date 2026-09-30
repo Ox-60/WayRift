@@ -2,6 +2,10 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 30 septembre 2026 — Limite du tronc commun
+
+- Sans métier choisi, arrêt au seuil de choix du métier (40 théorique), sans réserve d'XP supplémentaire ni rattrapage ; les autres domaines restent progressables jusqu'à leur seuil.
+
 ## 29 septembre 2026 — Expertise et accès métiers
 
 - Par emplacement : engagement de 7 jours à l'entrée, puis attente de 2 jours après départ avant tout nouveau choix, même pour reprendre le métier quitté.
