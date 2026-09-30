@@ -4,6 +4,8 @@
 
 ## 30 septembre 2026 — Limite du tronc commun
 
+- Quatre domaines retenus : Guerre, Récolte et Culture, Artisanat et Techniques, Soins et Mysticisme ; Mineur côté Récolte, Horloger et Divers retirés.
+- Arbre Ultimate UI : tronc commun avec choix d'atouts, métiers, chemins d'évolution puis branches d'Expertise qui continuent. Quotas de récolte/fabrication proposés, non décidés.
 - Sans métier choisi, arrêt au seuil de choix du métier (40 théorique), sans réserve d'XP supplémentaire ni rattrapage ; les autres domaines restent progressables jusqu'à leur seuil.
 
 ## 29 septembre 2026 — Expertise et accès métiers
