@@ -4,6 +4,8 @@
 
 ## 30 septembre 2026 — HDV, événements GM et branches
 
+- Événements conservés après redémarrage ; déconnexion GM = retrait de la liste, vanish sans effet. Points du tronc et de chaque branche conservés séparément, sans transfert ni réattribution lors d'un changement.
+- Coffre personnel Objets Perdus rétabli depuis l'historique : `/objetsperdu`, accès partout, retrait uniquement et dépôts automatiques ; contenu supprimé au wipe selon la règle actuelle.
 - HDV retiré de V1 : V2 au plus tôt, version exacte ouverte ; règles déplacées dans V2. Inventaire plein : refus avant débit ; objets non récupérés vers le coffre des objets perdus après les délais.
 - Restrictions GM rattachées à un événement avec plusieurs GM inscrits ; levée individuelle/collective, levée des restrictions de l'événement quand aucun GM ne reste.
 - Métiers : tronc commun conservé, nouvelle branche au niveau 40 théorique, ancienne branche retrouvée à son niveau ; points liés au domaine hors jokers. Recettes métier mémorisées mais suspendues lorsque le métier est inactif.
