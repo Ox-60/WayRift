@@ -5,7 +5,7 @@
 | Version | Périmètre décidé et frontières |
 |---|---|
 | **V1 — Construction** | Capitale et monde minier, portails disponibles à l’ouverture, Groupes et Organisations avec rôles, permissions, commerce général, journaux, **banque = coffre physique de faction** de capacité limitée, succession et prisonnier ; taxes/impôts enregistrés pour réputation future. **Pas de Nation officielle ni de réputation active.** |
-| **V2 — Rébellion** | Métiers de base et progression naturelle, noyau Réputation à définir, consultation ordinaire/admin ; la consultation de modération est V1. |
+| **V2 — Rébellion** | Métiers de base et progression naturelle, coffre personnel Objets Perdus, noyau Réputation à définir, consultation ordinaire/admin ; la consultation de modération est V1. |
 | **V3 — Suprématie** | Quarries avec scan/pureté et durabilité, Bas-Fonds ; mariage ; extension Réputation et classement Réputation ; **votes liés aux Groupes** ; prestige, Rubies/casino, avantages VIP provisoires hors Housing ; certaines facilités des activités RP, à déterminer une par une. |
 | **V4 — Conquête** | **Housing intégral** (achat, location, parcelles et privilèges VIP associés). Fonctions complémentaires commerciales/production précédemment envisagées en V4 : attribution V3/V4 ouverte **fonction par fonction**, ne pas activer arbitrairement. |
 | **V5 — Corruption & Faille** | Portails de Faille, donjons, artefacts trouvés et possédés **personnellement** par tous les joueurs. Aucun système Nation officiel ni objectif collectif d’artefacts. |

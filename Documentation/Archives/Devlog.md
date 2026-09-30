@@ -2,6 +2,11 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 30 septembre 2026 — Coffre V2 et reprise événement
+
+- Coffre personnel Objets Perdus attribué à V2, doublon V1 supprimé et liens V3/V4 corrigés ; banque collective V1 inchangée.
+- Redémarrage : événement conservé et inscriptions GM maintenues 5 minutes après reprise ; retrait des GM non revenus à échéance, levée des restrictions si aucun GM ne reste.
+
 ## 30 septembre 2026 — HDV, événements GM et branches
 
 - Événements conservés après redémarrage ; déconnexion GM = retrait de la liste, vanish sans effet. Points du tronc et de chaque branche conservés séparément, sans transfert ni réattribution lors d'un changement.

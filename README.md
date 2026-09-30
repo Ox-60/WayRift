@@ -22,7 +22,7 @@
 | Version | Document et périmètre |
 |---|---|
 | **V1 — Construction** | [CDC V1](Documentation/CDC/V1.md) : fondations des Groupes/Organisations, leurs rôles, permissions, commerce, journaux, **banque = coffre de faction unique**, taxes/impôts avec données, succession et prisonnier. Consultation de modération V1 ; **pas de score de réputation actif, pas de Nation officielle**. |
-| **V2 — Rébellion** | [CDC V2](Documentation/CDC/V2.md) : métiers, progression naturelle, noyau Réputation à spécifier, consultation ordinaire et commandes administratives. |
+| **V2 — Rébellion** | [CDC V2](Documentation/CDC/V2.md) : métiers, progression naturelle, coffre personnel Objets Perdus, noyau Réputation à spécifier, consultation ordinaire et commandes administratives. |
 | **V3 — Suprématie** | [CDC V3](Documentation/CDC/V3.md) : Quarries, Bas-Fonds, extension et classement de Réputation, votes des Groupes, mariage, prestige, Rubies/casino et avantages VIP provisoires. Outillage d'activités RP à classer individuellement entre V3/V4. |
 | **V4 — Conquête** | [CDC V4](Documentation/CDC/V4.md) : **Housing intégral**, y compris les droits VIP associés. Outils supplémentaires de commerce/production : répartition V3/V4 non finalisée, fonction par fonction. |
 | **V5 — Corruption & Faille** | [CDC V5](Documentation/CDC/V5.md) : portails de donjons, failles et donjons ; artefacts obtenus et détenus personnellement par tous les joueurs. |
