@@ -12,8 +12,8 @@ WayRift combine la progression individuelle d'un personnage et la progression co
 | Groupe | Rejoindre ou créer un groupe, bâtir un territoire | Claims collectifs selon les règles d'achat et de capacité en vigueur |
 | Zones d'affluence | Explorer les zones de ressources | Ressources rares et exploitation selon la version ; Quarries **V3**, pas V6 |
 | Métier V2+ | Choisir une branche et évoluer | Compétences et spécialisations au rythme de leurs versions propres |
-| Organisation | Participer à l'économie B2B et aux événements GM | Commerce, item unique, événements adaptés à l'Organisation |
-| Nation | Rejoindre une Nation dans un monde dédié | Politique, diplomatie et KOTH entre Nations |
+| Organisation V1+ | Commerce RP et événements GM | Outils spécifiques et items commerciaux à répartir fonction par fonction V3/V4 |
+| Nation V6+ | Rejoindre une Nation officielle | Commerce en V6 ; droits et guerres à préciser, Puissance et objectifs collectifs V7 |
 
 ## Progression collective
 
@@ -22,21 +22,23 @@ WayRift combine la progression individuelle d'un personnage et la progression co
 | Groupe | 15 membres | Création en jeu et hiérarchie libre dès ce niveau |
 | Organisation simple | 30 membres | Ticket staff, activité requise et acquisition préalable des claims du palier précédent |
 | Organisation avancée | 50 membres | Capacité étendue, même famille de gameplay que l'Organisation simple |
-| Nation | 75 membres gratuits, extension achetable jusqu'à 100 | Monde dédié, économie et système de Puissance Nation distincts ; ticket et conditions propres |
+| Nation V6 | À définir | Création officielle et commerce V6 ; ne pas importer une ancienne capacité |
 
-Les détails des seuils d'activité, coûts et claims ne sont **pas recopiés** ici : voir [FactionModule et NationModule](CDC/V1.md), [Compléments validés](CDC/V1.Gameplay_Layers.md) et [modèle économique](CDC/V1.md). L'ancien tableau « 25 membres pour Organisation simple », « guerres d'Organisation avancée » et « Nation 100 membres de base » est obsolète.
+Les détails des seuils d'activité, coûts et claims ne sont **pas recopiés** ici : voir [FactionModule V1](CDC/V1.md) et [NationModule V6](CDC/V6.md), [Compléments validés](CDC/V1.Gameplay_Layers.md) et [modèle économique](CDC/V1.md). L'ancien tableau « 25 membres pour Organisation simple », « guerres d'Organisation avancée » et « Nation 100 membres de base » est obsolète.
 
 ## Activités accessibles sans groupe
 
 - Minage au monde minier ouvert entre 20 h et 23 h, sans claim minier dédié.
-- Achat et vente à l'HDV officiel **si la réputation individuelle est au moins 200**, sous réserve des autres conditions d'accès.
-- Progression en réputation personnelle sur l'échelle **0–1 200** ; état neutre à 500.
+- Aucun HDV en V1 ; arrivée au plus tôt V2, version exacte et activation du filtre réputation à confirmer.
+- À partir du noyau V2, progression en réputation personnelle sur l'échelle **0–1 200** ; état neutre à 500.
 - Skins et caisses solo selon les règles cosmétiques de Tebex.
 - Jeux et Rubies selon le système de casino et les conditions du casino concerné.
 
 L'ancienne mention « quatre claims personnels gratuits, douze maximum dans sa Nation » correspond à un système historique dont la compatibilité avec la refonte des claims n'est pas établie. Elle n'est donc pas présentée comme une règle solo active ; se référer aux règles actuelles d'entité et au registre d'arbitrage.
 
 ## Réputation individuelle et parcours
+
+Les statuts ne livrent pas automatiquement leurs accès : noyau V2, extensions V3 ; activation des indicateurs et filtre HDV dans les points ouverts.
 
 | Statut | Score | Effet principal |
 |---|---:|---|

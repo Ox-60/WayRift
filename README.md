@@ -39,7 +39,7 @@ La **banque de Groupe/Organisation et le coffre de faction désignent exactement
 
 Les « **entreprises** » ne forment ni un type d'entité ni une catégorie imposée : elles sont des activités RP conduites par les Organisations. Les systèmes fondamentaux des Organisations sont V1. Les facilités et automatisations additionnelles sont à répartir entre V3 et V4 **fonction par fonction**, sans leur attribuer arbitrairement une date.
 
-La **réputation** commence par un noyau V2 et s'étend en V3. Consultation des logs de modération V1 ; consultation ordinaire et administration V2 ; classement de réputation V3 ; votes rattachés aux Groupes V3. L'ancien terme « toxicité » renvoie aux sanctions et à la lecture des logs de modération par Réputation : il ne confirme **aucun nouveau score caché**.
+La **réputation** commence par un noyau V2 et s'étend en V3. Consultation des logs de modération V1 ; consultation ordinaire et administration V2 ; classement de réputation V3 ; votes rattachés aux Groupes V3. Les sanctions et leurs logs restent liés au compte, **sans lien avec la réputation** et sans score caché de « toxicité ».
 
 Les **Nations** n'existent officiellement dans les plugins qu'à partir de V6, avec le commerce Nation–Organisation. Leur Puissance, propagande, émissaires et objectifs collectifs utilisant les artefacts personnels obtenus en V5 relèvent de V7. Les exceptions RP antérieures ne créent pas de modules Nations à développer.
 

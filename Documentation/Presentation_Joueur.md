@@ -19,10 +19,10 @@ Sur la carte, une structure ancienne attend : le monolithe. Sa réparation const
 
 ### Votre progression — à votre rythme
 
-- **En solo :** minez, fabriquez, explorez et développez votre réputation personnelle.
+- **En solo :** minez, fabriquez et explorez ; la réputation personnelle commence en V2.
 - **En Groupe :** bâtissez un territoire, partagez des ressources et écrivez vos propres histoires de proximité.
-- **En Organisation :** créez une identité officielle, développez un item propre, commercez et participez à des événements élaborés avec les GM. **Pas de guerres KOTH formelles à ce niveau.**
-- **En Nation :** accédez à votre monde, menez la politique et la diplomatie, et prenez part aux guerres KOTH avec les autres Nations. La transition en Nation est un choix, pas un passage obligatoire.
+- **En Organisation :** commercez en RP et participez à des événements élaborés avec les GM ; les outils commerciaux spécialisés arrivent selon leur répartition V3/V4. **Pas de guerres KOTH formelles à ce niveau.**
+- **En Nation, à partir de V6 :** participez à une nouvelle échelle collective. Les droits précis et les guerres restent à définir ; la Puissance et les objectifs collectifs arrivent en V7. Cette transition reste facultative.
 
 ### Un monde façonné par ses joueurs
 
@@ -34,7 +34,7 @@ Alliances, rivalités, accords commerciaux, créations d'entreprises, conflits e
 
 - **La mort a du poids :** blessures, état Down, aide d'un autre joueur, hôpital et wipe ont des conséquences. Détails exacts dans les règles de PlayerModule.
 - **Voyager, c'est physique :** on traverse des portails liés entre les mondes ; pas de simple menu de téléportation universelle.
-- **La réputation se mérite :** score personnel de 0 à 1 200, état neutre 500. Accès HDV dès 200 sous réserve des autres règles ; le parcours Infâme offre un gameplay alternatif et ses propres conditions.
+- **La réputation se mérite :** score personnel de 0 à 1 200, état neutre 500. HDV absent en V1, au plus tôt V2, avec filtre à 200 selon son activation confirmée ; le parcours Infâme offre un gameplay alternatif et ses propres conditions.
 - **L'économie réunit les joueurs :** matières premières, artisans, entreprises, commerce inter-entités et marché donnent une place à différents rôles.
 
 Les Quarries custom, le Housing, les plantations, les donjons et la génétique ont chacun une version cible : l'ensemble n'est **pas promis comme disponible dès l'ouverture**.
@@ -44,7 +44,7 @@ Les Quarries custom, le Housing, les plantations, les donjons et la génétique 
 ## Version courte — Discord et réseaux
 
 **⚑ WAYRIFT ⚑**  
-Serveur Minecraft RP Multivers · Java 1.21 · Any-Way Studio
+Serveur Minecraft Java RP Multivers · version cible annoncée après validation des dépendances · Any-Way Studio
 
 Vous arrivez dans un monde sans minerai naturel. Chaque soir, de 20 h à 23 h, un portail temporel s'ouvre sur son passé : c'est là que vous partez miner.
 

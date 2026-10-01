@@ -6,7 +6,7 @@
 
 ## Events avec mécaniques codées
 
-### La Traque — voir [CDC V1](CDC/V1.md) pour le détail complet
+### La Traque — V3, voir [CDC V3](CDC/V3.md) pour le détail complet
 
 Le GM déclare une traque contre les joueurs Infâmes (réputation < 100). Chasseurs = joueurs Légendaires (≥1000). Traqués peuvent remonter au-dessus de 100 pts ou se défendre. Mort en traque = mort RP (chefs de faction infâme) ou coma prolongé (autres). Commandes documentées : `/gm traque start/end/setprime/status`, `/gm coma`.
 
@@ -44,7 +44,7 @@ Après une guerre KOTH, la Nation victorieuse reçoit un item unique avec une de
 
 ## Chroniques de Nation — Confirmé
 
-Une Nation peut demander à un Journaliste, rôle déjà prévu dans la section Entreprises du [CDC V1 consolidé](CDC/V1.md), de consigner guerres, traités et événements marquants. Chronique consultable en jeu et réutilisant la mécanique existante. Aucun nouveau module imposé par cette idée seule.
+Une Nation, à partir de son arrivée en V6, peut faire consigner guerres, traités et événements par un joueur jouant le rôle RP de Journaliste. Cela ne crée ni métier technique validé ni module Entreprise V1 ; les éventuels outils de publication restent à attribuer fonction par fonction.
 
 ---
 
@@ -62,7 +62,7 @@ Une Nation peut porter plainte contre une autre devant un tribunal de la Capital
 
 ## Marché noir — Bas-Fonds, contenu à définir
 
-La liste et les prix exacts des objets restent ouverts. Voir le [CDC V3 — Bas-Fonds](CDC/V3.md#bas-fonds--marché-noir) pour le cadre : Receleur, deux casinos distincts et double condition de réputation/alignement réservée au Bas-Fonds, non au casino Ville Haute.
+La liste et les prix exacts des objets restent ouverts. Voir le [CDC V3 — Bas-Fonds](CDC/V3.md#cdc--bas-fonds--marché-noir-v3) pour le cadre : Receleur, deux casinos distincts et double condition de réputation/alignement réservée au Bas-Fonds, non au casino Ville Haute.
 
 ---
 

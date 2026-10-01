@@ -14,7 +14,7 @@
 
 ## Arbitrages non résolus
 
-- **HDV : aucun en V1 ; V2 au plus tôt.** Version exacte, implémentation et coffre des objets perdus à préciser ; règles regroupées dans le CDC V2.
+- **HDV : aucun en V1 ; V2 au plus tôt.** Version exacte et implémentation à préciser ; coffre personnel Objets Perdus confirmé V2, modalités restantes dans le registre.
 
 - Répartir **fonction par fonction** les outils d’activités commerciales V3/V4. Il n'existe pas de « types » d'entreprises distincts des Organisations.
 - Attribuer une version **après V1** aux agrandissements de la banque/coffre collectif et fixer capacités, paliers et ressources.

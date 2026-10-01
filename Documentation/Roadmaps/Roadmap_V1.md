@@ -1,13 +1,13 @@
 # Roadmap V1 — Juillet 2025
 
-> Feuille de route historique de la V1 : les anciens intitulés ou choix de plugins non corrigés ne prévalent pas sur les arbitrages du 23 septembre. Voir [Décisions explicites](Roadmap_Complete.md). Le [CDC V1 consolidé](../CDC/V1.md) reste la source fonctionnelle détaillée.
+> Inventaire historique de préparation, non liste d'installation validée. Les noms et versions ci-dessous nécessitent un contrôle de compatibilité ; les décisions actuelles (un plugin modulaire, toutes les interfaces Ultimate UI) priment. Voir [répartition actuelle](Roadmap_Complete.md) et [CDC V1](../CDC/V1.md).
 
-## Plugins confirmés
+## Dépendances historiques — compatibilité à revalider
 
 | Plugin | Rôle | Priorité |
 |---|---|---|
 | Vulcan 2.9.7.23 | AntiCheat secondaire | 🔴 Critique |
-| CustomNameplates 3.0.39 | Nameplates RP. Tête de mort Infâme. | 🔴 Critique |
+| CustomNameplates 3.0.39 | Nameplates RP ; indicateur Infâme différé avec Réputation. | 🔴 Critique |
 | OxyTowns 1.1.0 | Claims — 1 seul type | 🔴 Critique |
 | ProAntiTab 2.3.4 | Masque joueurs dans le Tab | 🟠 Haute |
 | LibsDisguises 11.0.18 | Déguisements GM | 🟠 Haute |
@@ -53,7 +53,7 @@
 | Élément | Pourquoi | Complexité |
 |---|---|---|
 | Identité RP (nom unique) | Levenshtein, serment, combinaison prénom+nom unique | Moyenne |
-| Wipe joueur | Suppression sélective connexions plugins sauf compte et achats | Légère |
+| Wipe joueur | Orchestration des pertes, exceptions de compte, journaux et connecteurs selon PlayerModule | À chiffrer avec tests de reprise |
 | Regen monde joueur hors claim | FAWE + API OxyTowns pour chunks libres vs claimés | Légère |
 | Hooks FactionModule | Groupes/Organisations, banque/coffre unique, fiscalité et journaux ; aucun KOTH Nation avant V6 | Légère |
 | Données fiscales pour réputation ultérieure | Impôts/taxes V1 avec journaux exploitables par noyau V2 ; votes Groupe V3 | À préciser |

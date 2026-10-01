@@ -2,6 +2,14 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 1er octobre 2026 — Fiabilisation V1/V2 et audit transversal
+
+- [PlayerModule V1](../CDC/V1.md) : réanimation automatique limitée au solde, entièrement versée à la Capitale ; Faiblesse I conservée hors ligne ; restrictions de plusieurs événements cumulées.
+- [V2](../CDC/V2.md) : jokers calculés avec chaque tronc une fois et toutes les branches ; choix explicite du wipe staff ; retraits partiels du coffre personnel, jamais de dépôt manuel.
+- Audit des 21 Markdown, du classeur historique et des révisions de consolidation : karts 24 utilisations réconciliés avec `9a7d225`, détail Rubies rétabli en V3 selon la correction ultérieure `b97a9ef`, sans restaurer les anciennes snapshots.
+- Frontières V1–V7 corrigées jusque dans les présentations/lore ; anciens extraits et bonus Intelligence retirés, sommaires et renvois harmonisés. Configuration capture fixée à 600 secondes, tableau des claims cumulés corrigé.
+- Conflits non tranchés isolés dans [Points ouverts](../Drafts/Points_Ouverts.md) : prix des claims, inactivité, sanctions RP, salaires/stockage VIP et cas de fermeture/reset. Aucun barème nouveau imposé.
+
 ## 30 septembre 2026 — Coffre V2 et reprise événement
 
 - Coffre personnel Objets Perdus attribué à V2, doublon V1 supprimé et liens V3/V4 corrigés ; banque collective V1 inchangée.

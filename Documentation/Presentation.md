@@ -18,8 +18,8 @@ Direction artistique inspirée d'Arcane : fantasy sombre, architectures médiév
 |---|---|
 | Solo | Explorer, miner, gagner sa vie, construire son identité et sa réputation individuelle. |
 | Groupe | RP de proximité, territoire, hiérarchie libre et communauté. |
-| Organisation | Item propre, commerce B2B et événements conçus avec les GM ; pas de KOTH formel. |
-| Nation | Monde dédié, diplomatie, politique, Puissance Nation distincte, guerres KOTH. |
+| Organisation V1 | Rôles, permissions, coffre collectif et événements GM ; outils commerciaux spécialisés à répartir V3/V4, pas de KOTH formel. |
+| Nation V6+ | Entité officielle et commerce avec les Organisations en V6 ; socle détaillé ouvert, Puissance et objectifs collectifs en V7. |
 
 La transition en Nation est **facultative** et change la nature du gameplay. Les seuils et prix exacts, notamment les 35 000¢ d'un Groupe à partir de la saison 2, sont conservés dans les [règles d'entités](Groupes_Organisations_Nations.md), sans surcharger cette présentation.
 
@@ -29,11 +29,11 @@ La transition en Nation est **facultative** et change la nature du gameplay. Les
 
 **Portails physiques :** types Instable, Stable, Temporel et Faille ; l'interconnexion lie les mondes tout en conservant le déplacement physique. Le fonctionnement précis de chaque portail est documenté séparément.
 
-**Mort et conséquences :** blessures, état Down/coma, aide, hôpital et wipe selon PlayerModule. Les anciens visuels « deux/trois cœurs » et séquences de coma varient selon les versions documentaires ; cette présentation ne leur substitue pas une valeur non vérifiée.
+**Mort et conséquences :** état Down/coma, aide, réanimation sur place tant qu'il n'y a pas d'hôpital et wipe irréversible selon [PlayerModule V1](CDC/V1.md). Les paramètres restent dans ce CDC.
 
-**Réputation personnelle :** de **0 à 1 200**, neutre à 500, jusqu'à Légendaire ou Infâme ; Infâme signifie un parcours de jeu alternatif, avec accès au Bas-Fonds seulement si les deux conditions joueur et faction sont remplies. Accès HDV à partir de 200.
+**Réputation personnelle :** de **0 à 1 200**, neutre à 500, jusqu'à Légendaire ou Infâme ; Infâme signifie un parcours de jeu alternatif, avec accès au Bas-Fonds seulement si les deux conditions joueur et faction sont remplies. Noyau V2, extensions V3 ; HDV absent en V1, activation exacte et filtre d'accès encore à arrêter.
 
-**Économie et création :** minage, marché, entreprises, commerce entre entités et immobilier V3 achat ou location. Les résultats des simulations de revenus ne sont pas des promesses de gains réels.
+**Économie et création :** minage, marché, entreprises, commerce entre entités et immobilier V4 achat ou location. Les résultats des simulations de revenus ne sont pas des promesses de gains réels.
 
 **Événements GM :** sommets et chroniques de Nations, trophées, événements d'Organisation, Tribunal RP inter-nations validé ; modalités commerciales ou judiciaires non définies non automatisées arbitrairement.
 
@@ -43,11 +43,11 @@ La transition en Nation est **facultative** et change la nature du gameplay. Les
 |---|---|---|
 | V1 | Construction | Arrivée, premières entités, découverte, réparation du monolithe |
 | V2 | Rébellion | Métiers de base, explorations instables, destruction de la Capitale |
-| V3 | Suprématie | Nouvelle Capitale, Housing, Bas-Fonds, **Quarries et biogaz** |
-| V4 | Conquête | Zones corrompues, failles temporelles et ressources ; détails à concevoir |
-| V5 | Corruption & Faille | Monde minier stable et accès aux donjons ; recherche des Nations cadrée pour V5+ sans activation acquise |
-| V6 | Spécialité & Exploitation | Plantations et compléments de métiers, sans déplacer les Quarries à V6 |
-| V7 | Génération & Génétique | Génétique, éventuelles races et approfondissements, sujets encore exploratoires |
+| V3 | Suprématie | Nouvelle Capitale, Bas-Fonds, Quarries/biogaz, extensions de réputation, mariage et Prestige |
+| V4 | Conquête | Housing intégral ; autres évolutions et outils commerciaux selon leur arbitrage |
+| V5 | Corruption & Faille | Failles, donjons et artefacts personnels, sans objectifs collectifs Nation |
+| V6 | Spécialité & Exploitation | Nations officielles, commerce Nation ↔ Organisation, plantations et compléments de métiers |
+| V7 | Génération & Génétique | Puissance Nation, propagande, émissaires, objectifs collectifs d'artefacts ; génétique à concevoir, races non confirmées |
 
 La roadmap est une **progression prévue**, pas une annonce que toutes les versions ou mécaniques sont déjà développées. [Roadmap détaillée](Roadmaps/Roadmap_Complete.md) et [CDC V1–V7](CDC/V1.md).
 
