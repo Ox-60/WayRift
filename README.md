@@ -8,6 +8,8 @@
 
 [Idée globale V1–V7](Documentation/CDC/V1.Gameplay_Layers.md) · [Derniers changements](Documentation/Archives/Devlog.md) · [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Points ouverts](Documentation/Drafts/Points_Ouverts.md).
 
+[Sélection des plugins existants](Documentation/Choix_Plugins.md) : candidats par besoin, licences, adaptations et compatibilité restant à tester ; aucune liste d'installation imposée.
+
 ## Où trouver l'information
 
 | Dossier | Usage pour le développeur |

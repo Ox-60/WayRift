@@ -2,13 +2,20 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 1er octobre 2026 — Territoires, soins et sélection technique
+
+- [V1](../CDC/V1.md) : prix des claims recalculés en exponentielles par palier, arrondi à l'obole ; retour minier vers positions Admin aléatoires ; activité moyenne de 3 h/semaine/membre sur deux semaines. Pillage destructible sauf coffre de faction jeudi 20 h, déclaim dimanche 8 h, reset mardi 10 h et exceptions GM.
+- [V1](../CDC/V1.md) : sanctions Modérateur RP confirmées, salaires fixes hors groupe et bonus VIP sur salaire de faction uniquement ; `/msg` en coma, seconde réanimation refusée, pas de restart planifié pendant un événement.
+- [V2](../CDC/V2.md) : médecins du même monde et alertes de groupe ; transport du corps à concevoir. Récupération intégrale par faction conservée comme proposition, pas comme droit acquis.
+- [Choix des plugins](../Choix_Plugins.md) : comparaison sourcée, licences et limites d'intégration ; ancien inventaire remplacé par une roadmap courte, sans installer ni déclarer compatible une combinaison non testée.
+
 ## 1er octobre 2026 — Fiabilisation V1/V2 et audit transversal
 
 - [PlayerModule V1](../CDC/V1.md) : réanimation automatique limitée au solde, entièrement versée à la Capitale ; Faiblesse I conservée hors ligne ; restrictions de plusieurs événements cumulées.
 - [V2](../CDC/V2.md) : jokers calculés avec chaque tronc une fois et toutes les branches ; choix explicite du wipe staff ; retraits partiels du coffre personnel, jamais de dépôt manuel.
 - Audit des 21 Markdown, du classeur historique et des révisions de consolidation : karts 24 utilisations réconciliés avec `9a7d225`, détail Rubies rétabli en V3 selon la correction ultérieure `b97a9ef`, sans restaurer les anciennes snapshots.
 - Frontières V1–V7 corrigées jusque dans les présentations/lore ; anciens extraits et bonus Intelligence retirés, sommaires et renvois harmonisés. Configuration capture fixée à 600 secondes, tableau des claims cumulés corrigé.
-- Conflits non tranchés isolés dans [Points ouverts](../Drafts/Points_Ouverts.md) : prix des claims, inactivité, sanctions RP, salaires/stockage VIP et cas de fermeture/reset. Aucun barème nouveau imposé.
+- Conflits repérés pendant l'audit traités dans les arbitrages suivants ; seuls les paramètres encore manquants restent dans [Points ouverts](../Drafts/Points_Ouverts.md).
 
 ## 30 septembre 2026 — Coffre V2 et reprise événement
 
