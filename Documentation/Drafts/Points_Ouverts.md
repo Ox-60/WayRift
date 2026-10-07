@@ -1,4 +1,4 @@
-# Registre des points ouverts — mis à jour le 1er octobre 2026
+# Registre des points ouverts — mis à jour le 7 octobre 2026
 
 > **Document unique des questions et idées en attente. Les CDC sont la référence finale ; ce registre ne les remplace pas. Les décisions tranchées sont retirées, pas archivées ici.**
 
@@ -11,6 +11,9 @@
 
 
 ## Territoire et Quarries
+
+- **WORLD-OPEN-04 — Mines régénérables :** AxMines exclu. Choisir le mécanisme transitoire et tester la régénération sans changer les règles du monde minier ni déplacer les Quarries hors V3.
+- **DISPLAY-OPEN-01 — Affichage RP :** le plugin TAB est exclu. Choisir un rendu pour les noms RP, le masquage staff et la liste des joueurs ; conserver la navigation Ultimate UI et les fonctions de la touche Tab. Aucun remplacement automatiquement validé.
 
 - **QUARRY-OPEN-01 — Paramètres techniques :** niveau Mécanicien, prix/type d'item de scan, capture des machines staff, articulation pureté/coût entrant et combustible/sortant, limites de modules ×3. **Scan/pureté ET durabilité/dégradation coexistent**, confirmé par Ox.
 
@@ -77,7 +80,7 @@
 - **METIER-OPEN-06 — Recettes :** définir les recettes de base, celles apprises dans le tronc commun et celles réservées au métier/à l'Expertise. Intention exprimée : le tronc commun ouvre davantage que les bases, sans tout permettre. Liste, déblocage automatique ou par points et voies de fabrication à couvrir restent à préciser, indépendamment des quotas mis de côté. Recettes du métier quitté mémorisées mais inutilisables jusqu'à reprise ; recettes du tronc conservées sous leurs prérequis.
 - **METIER-OPEN-05 — Chemins d'atouts :** arbre par domaine avec tronc commun, métiers et chemins internes jusqu'aux branches d'Expertise avancées. Définir coûts, prérequis, exclusions et redistribution sans autoriser plusieurs métiers du même domaine. Quatre domaines retenus ; Horloger et Divers retirés.
 
-- **ARCH-OPEN-01 — Compatibilité :** arrêter une version serveur et des versions de dépendances testées ensemble selon la [sélection technique](../Choix_Plugins.md). Le numéro « 23.3 » ne suffit pas à figer la cible. Valider en priorité les arbres dynamiques et manipulations d'inventaire Ultimate UI ; sa licence n'est pas open source. Refus de connexion avec orientation vers un ticket si le pack est refusé ou échoue à charger, décision inchangée. Préciser si les réglages du mod vocal côté client sont une exception à l'exigence « toutes les interfaces Ultimate UI ».
+- **ARCH-OPEN-01 — Compatibilité :** le [prototype Groupes](../../Plugin/README.md) cible Paper 26.2 build 129 stable, Java 25 minimum, avec 64 tests automatisés réussis. Cela ne valide ni la pile de production complète ni la charge à 60 joueurs. Figer les dépendances retenues selon la [sélection technique](../Choix_Plugins.md), obtenir le JAR/version Ultimate UI et tester arbres dynamiques et manipulations d'inventaire ; sa documentation API est disponible mais sa licence n'est pas open source. Refus de connexion avec orientation vers un ticket si le pack est refusé ou échoue à charger, décision inchangée. Préciser si les réglages du mod vocal côté client sont une exception à l'exigence « toutes les interfaces Ultimate UI ».
 - **ARCH-OPEN-02 — Réseau :** architecture préparée pour une extension multiserveur ultérieure, non imposée au lancement V1. Données partagées et transferts à définir avant cette extension.
 
 

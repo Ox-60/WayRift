@@ -4,6 +4,8 @@ Les règles sont dans le [CDC V1](../CDC/V1.md), les candidats et licences dans 
 
 ## Ordre de réalisation recommandé
 
+**État au 7 octobre :** [prototype Groupes 0.1.3](../../Plugin/README.md) disponible avec 64 tests automatisés réussis. Il couvre une partie des rôles, permissions, succession et commandes ; banque, claims, économie, cycle du personnage et connecteur Ultimate UI restent à développer. Ce résultat ne valide ni le V1 complet ni la charge à 60 joueurs.
+
 1. Figer une combinaison serveur/dépendances et prototyper Ultimate UI : sélection, confirmation et retrait partiel d'objets.
 2. Fondations du plugin modulaire : identité compte/personnage, stockage, permissions, connecteurs et journaux.
 3. Groupes, rôles, succession, banque physique et économie ; transferts cohérents et confirmations staff.

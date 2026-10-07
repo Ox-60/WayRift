@@ -2,6 +2,13 @@
 
 > Les CDC font foi. Ce journal indique les changements récents et leur emplacement, sans conserver d'anciennes règles concurrentes. Les questions non résolues sont réunies dans [Points ouverts](../Drafts/Points_Ouverts.md). Les versions antérieures restent dans [l'historique Git](https://github.com/Ox-60/WayRift/commits/main/).
 
+## 7 octobre 2026 — Sélection et prototype Groupes
+
+- [Choix des plugins](../Choix_Plugins.md) : AxMines et TAB exclus ; outils retenus distingués des candidats. MythicDungeons retenu, AdvancedRegionMarket encore à évaluer ; aucun remplacement imposé.
+- [Sources Groupes 0.1.3](../../Plugin/README.md) publiées avec configuration et tests : rôles, permissions, succession, groupe Test dirigé par Ox60 et consultations détaillées. 64 tests automatisés réussis, sans validation de charge ni de la pile complète.
+- [V1](../CDC/V1.md) : commandes informatives ajoutées au CDC ; mentions obligatoires d'AxMines/OxyTowns/ReviveMe corrigées sans changer les règles de jeu. Banque, claims et UI du prototype restent non implémentés.
+- Documentation Ultimate UI fournie : intégration toujours à tester avec le JAR et sa version ; [points ouverts](../Drafts/Points_Ouverts.md) maintenus, sans snapshots ni copies des CDC.
+
 ## 1er octobre 2026 — Territoires, soins et sélection technique
 
 - [V1](../CDC/V1.md) : prix des claims recalculés en exponentielles par palier, arrondi à l'obole ; retour minier vers positions Admin aléatoires ; activité moyenne de 3 h/semaine/membre sur deux semaines. Pillage destructible sauf coffre de faction jeudi 20 h, déclaim dimanche 8 h, reset mardi 10 h et exceptions GM.

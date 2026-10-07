@@ -1,0 +1,24 @@
+name: WayRift
+version: '${project.version}'
+main: fr.wayrift.paper.WayRiftPlugin
+api-version: '26.2'
+description: Gestion modulaire des groupes WayRift
+authors: [Ox-60]
+softdepend: [LuckPerms, UltimateUI]
+commands:
+  faction:
+    aliases: [f, groupe]
+    description: Aide et gestion de vos groupes WayRift
+    usage: /<command> help
+    permission: wayrift.groups.use
+  creategroupe:
+    description: Créer un groupe WayRift
+    usage: /<command> <nom>
+    permission: wayrift.groups.use
+permissions:
+  wayrift.groups.use:
+    description: Utiliser les commandes des groupes
+    default: true
+  wayrift.groups.admin:
+    description: Consulter le diagnostic des groupes
+    default: op

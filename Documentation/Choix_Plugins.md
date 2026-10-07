@@ -1,6 +1,14 @@
 # Plugins existants — sélection technique WayRift
 
-Recherche du **1er octobre 2026**, sur les dépôts, documentations et fiches des auteurs. **Recommandations, pas décisions d'installation.** Aucun serveur d'essai ni ensemble de plugins n'a été exécuté pour cette étude. Les CDC restent la seule source des règles ; ce document compare les moyens de les réaliser, sans recopier les spécifications.
+Recherche du **1er octobre 2026**, sur les dépôts, documentations et fiches des auteurs ; décisions de sélection mises à jour le **7 octobre 2026**. Aucun ensemble complet de plugins n'a été exécuté pour cette étude. Les CDC restent la seule source des règles ; ce document compare les moyens de les réaliser, sans recopier les spécifications.
+
+## Décisions de sélection
+
+- **Retenus par Ox :** LuckPerms, WorldGuard, FAWE, Multiverse-Core, CoreProtect, Grim, Citizens et MythicDungeons. Leur sélection ne certifie ni une version précise ni leur fonctionnement ensemble.
+- **Ultimate UI obligatoire** pour les interfaces WayRift. Connecteur et panneaux encore à réaliser ; aucune interface concurrente de remplacement n'est validée.
+- **AdvancedRegionMarket reste un candidat**, pas un choix définitif. Les autres recommandations ci-dessous restent également des candidats tant qu'elles ne sont pas explicitement retenues.
+- **AxMines et TAB exclus : ils ne seront pas utilisés.** Aucun remplacement n'est choisi automatiquement. Les besoins de mines régénérables et d'affichage RP restent à couvrir.
+- [Prototype Groupes 0.1.3](../Plugin/README.md) : sources disponibles, 64 tests automatisés réussis ; banque, claims, autres modules et interface Ultimate UI non livrés.
 
 ## Conclusion
 
@@ -10,7 +18,7 @@ Réutiliser les outils génériques éprouvés : permissions, protection, éditi
 
 ## Version serveur et niveau de preuve
 
-- La page officielle [Paper](https://papermc.io/downloads/paper) présente actuellement **26.2** comme téléchargement principal et **26.3** comme expérimental. Proposition : tester une base Paper stable, pas forcer une mise à jour avant que les dépendances suivent. Le numéro ancien « 23.3 » ne constitue pas une cible exploitable.
+- Lors de l'étude du 1er octobre, la page officielle [Paper](https://papermc.io/downloads/paper) présentait **26.2** comme téléchargement principal et **26.3** comme expérimental. Le prototype Groupes cible **Paper 26.2 build 129 stable**, Java 25 minimum, compilé avec JDK 26. La pile de production complète et sa charge à 60 joueurs restent à valider ; ne pas forcer une mise à jour avant que les dépendances suivent. Le numéro ancien « 23.3 » ne constitue pas une cible exploitable.
 - [Ultimate UI](https://builtbybit.com/resources/ultimate-ui.105345/) annonce notamment Paper/Folia/Purpur et 26.1–26.3. C'est une déclaration de l'éditeur, **pas la preuve** que les écrans WayRift ou tous les autres plugins fonctionnent ensemble.
 - [CoreProtect](https://github.com/PlayPro/CoreProtect) mentionne des téléchargements jusqu'à 26.2 ; [AdvancedRegionMarket](https://www.spigotmc.org/resources/advancedregionmarket.58732/) liste 26.2 parmi ses versions testées. Vérifier le fichier réellement distribué et ses dépendances au moment de figer la pile.
 - Les pages consultées de [ReviveMe](https://builtbybit.com/resources/reviveme.38558/) et [NexusRevive](https://modrinth.com/plugin/nexusrevive) ne prouvent pas une prise en charge 26.2 : respectivement liste jusqu'à 1.21 et 26.1.x. **Ne pas les promettre compatibles avec la base proposée.**
@@ -18,7 +26,7 @@ Réutiliser les outils génériques éprouvés : permissions, protection, éditi
 
 ## Socle V1 et exploitation
 
-Chaque lien renvoie à une source primaire. « Retenir » signifie candidat recommandé pour la recette, pas ajout déjà autorisé ou réalisé.
+Chaque lien renvoie à une source primaire. La liste « Retenus par Ox » ci-dessus fait foi pour les choix ; les recommandations restantes ne valent pas décision d'installation. Aucun libellé ne signifie qu'un connecteur WayRift est déjà réalisé.
 
 | Besoin | Candidat et licence constatée | Avis pour WayRift / travail restant |
 |---|---|---|
@@ -29,7 +37,7 @@ Chaque lien renvoie à une source primaire. « Retenir » signifie candidat reco
 | Zones staff, protections et Housing futur | [WorldGuard](https://github.com/EngineHub/WorldGuard), LGPL-3.0 | **Retenir.** Définir la priorité entre ses régions et les claims WayRift ; il ne fournit pas notre calendrier de pillage. |
 | Construction et restauration ciblée | [FastAsyncWorldEdit](https://github.com/IntellectualSites/FastAsyncWorldEdit), GPL-3.0, ou WorldEdit requis par WorldGuard | **Retenir une pile cohérente**, pas deux moteurs d'édition redondants. Filtrer les zones à restaurer et revalider les claims avant modification ; la régénération hebdomadaire reste orchestrée par WayRift. |
 | Pré-génération | [Chunky](https://github.com/pop4959/Chunky), GPL-3.0 | **Retenir pour préparer les mondes.** Pré-générer ne remplace ni sauvegarde ni restauration hors claim. Mesurer la charge avant lancement. |
-| Mines transitoires V1/V2 | [AxMines](https://github.com/Artillex-Studios/AxMines), source publiée, licence non identifiée dans la racine consultée | **Candidat déjà prévu par le CDC.** Revalider version/API et obtenir les droits avant de redistribuer un fork ; source publique seule insuffisante. Ne pas l'assimiler aux Quarries V3. |
+| Mines transitoires V1/V2 | Mécanisme à sélectionner, sans AxMines | **Choix technique ouvert.** Conserver le besoin de zones régénérables ; ne pas l'assimiler aux Quarries V3. |
 | Historique du terrain et enquêtes | [CoreProtect](https://github.com/PlayPro/CoreProtect), Artistic-2.0 | **Retenir.** Compléter par les journaux métier WayRift pour argent, banque virtuelle, corps et wipe. Ce n'est pas une sauvegarde cohérente de toute la base et des mondes. |
 | Sanctions | [LibertyBans](https://github.com/A248/LibertyBans), principalement AGPL-3.0, parties LGPL-3.0 | **Premier candidat.** Brancher les permissions Modérateur/Modérateur RP ; conserver sanctions au compte, sans alimenter la réputation. Vérifier la licence du composant API utilisé. |
 | Anti-triche | [Grim](https://github.com/GrimAnticheat/Grim), GPL-3.0 | **Un seul anti-triche de départ.** Tester transport, entraves, téléportations et attributs de combat ; pas de double Grim+Vulcan automatique ni sanction aveugle sur des mécaniques custom. |
@@ -38,7 +46,7 @@ Chaque lien renvoie à une source primaire. « Retenir » signifie candidat reco
 | Pont économique | [VaultAPI](https://github.com/MilkBowl/VaultAPI), LGPL-3.0 | **Connecteur**, pas banque ni monnaie autonome. Choisir un unique fournisseur de solde et vérifier les garanties de ses débits/crédits ; l'API générique ne remplace pas le journal transactionnel WayRift. |
 | PNJ | [Citizens](https://github.com/CitizensDev/Citizens2), OSL-3.0 | **Retenir pour les PNJ.** Edition commerciale et code sous licence sont deux sujets distincts. Noms, dialogues et conditions passent par connecteurs ; attention aux versions liées aux entités. |
 | Quêtes et scènes GM | [BetonQuest](https://github.com/BetonQuest/BetonQuest), GPL-3.0 | **Très adapté au contenu narratif.** Exposer des actions WayRift ; ne pas stocker le wipe ou les restrictions médicales uniquement dans un script de quête. Dialogues à raccorder à Ultimate UI. |
-| Affichage RP et liste des joueurs | [TAB](https://github.com/NEZNAMY/TAB), Apache-2.0 | **Candidat.** Délimiter nameplates/tablist et panneaux Ultimate UI pour éviter deux moteurs de scoreboard. Masquage staff et noms RP à tester. |
+| Affichage RP et liste des joueurs | Mécanisme à sélectionner, sans le plugin TAB | **Choix technique ouvert.** Conserver noms RP, masquage staff et liste des joueurs ; la touche Tab et la complétion ne sont pas supprimées. |
 | Skins | [SkinsRestorer](https://github.com/SkinsRestorer/SkinsRestorer), GPL-3.0 | **Candidat.** Séparer skin possédé au compte et identité du personnage ; préserver les achats lors du wipe. |
 | Voix de proximité | [Plasmo Voice](https://github.com/plasmoapp/plasmo-voice), LGPL-3.0 | **Candidat cohérent avec l'inventaire antérieur.** Le vocal nécessite son mod client ; sans celui-ci on peut normalement jouer sans voix. Un resource pack ne le remplace pas. Réglages du mod hors Ultimate UI : exception à confirmer. |
 | Discord | [DiscordSRV](https://github.com/DiscordSRV/DiscordSRV), GPL-3.0 et fichier de licence additionnel | **Optionnel.** Un seul pont Discord ; isoler chat RP, staff et journaux, sans publier positions ou données privées par défaut. |
@@ -103,7 +111,7 @@ Le coffre Objets Perdus V2 reste un stockage personnel WayRift à dépôt automa
 ### Housing V4, donjons V5 et versions suivantes
 
 - **Housing V4 : [AdvancedRegionMarket](https://github.com/alex9849/advanced-region-market), Apache-2.0**, premier candidat pour vente/location de régions WorldGuard. Tester accès Ultimate UI, calendrier de paiement, réputation, perte d'habitation et transfert des objets ; ne pas activer ses resets avant accord avec WorldModule. Un générateur de plots en grille n'est pas nécessaire pour des parcelles déjà dessinées dans une ville.
-- **Donjons V5 : [MythicDungeons](https://wiki.mythiccraft.io/mythicdungeons/Methods)**, candidat pour instances, cycles de donjon et raccordement des groupes. API publiée ; licence libre de l'ensemble du moteur non établie ici. Vérifier l'édition, les signatures réellement disponibles et les dépendances avant achat.
+- **Donjons V5 : [MythicDungeons](https://wiki.mythiccraft.io/mythicdungeons/Methods)**, retenu par Ox pour les donjons. Connecteur WayRift non implémenté. API publiée ; licence libre de l'ensemble du moteur non établie ici. Vérifier l'édition, les signatures réellement disponibles et les dépendances du build retenu.
 - **Monstres/boss : [MythicMobs](https://wiki.mythiccraft.io/mythicmobs/API)**, candidat pour contenu et compétences via API. Ne pas confondre API accessible et droit de redistribuer le moteur ; pas de promesse de prise en charge 26.2 sans essai du build.
 - **Quarries, Bas-Fonds, réputation, prestige et mariage V2/V3 :** logique WayRift, avec les outils de PNJ/contenu comme supports. Ne pas empiler un plugin de réputation, de mariage et de prestige si leurs sauvegardes rendent le wipe incohérent.
 - **Nations et commerce Nation–Organisation V6 ; Puissance, propagande, émissaires, objectifs collectifs et génétique V7 :** modules propres à concevoir. Citizens/BetonQuest et moteur d'objets peuvent servir au rendu/contenu, mais aucun candidat examiné ne couvre ces règles comme produit fini.
@@ -119,7 +127,7 @@ Préférer des connecteurs séparés et documenter les dépendances que l'admini
 
 ## Recette avant de figer la pile
 
-1. **Ultimate UI :** sélecteur de domaines, arbres avec prérequis, métier concurrent grisé, confirmation, contenu dynamique ; puis coffre avec retraits partiels/empilement sans dépôt et achat confirmé une fois. Contrôles côté serveur, pas uniquement visuels. La documentation du créateur n'était pas exploitable intégralement par l'outil de lecture : couverture API à prouver sur un exemple réel.
+1. **Ultimate UI :** sélecteur de domaines, arbres avec prérequis, métier concurrent grisé, confirmation, contenu dynamique ; puis coffre avec retraits partiels/empilement sans dépôt et achat confirmé une fois. Contrôles côté serveur, pas uniquement visuels. La [documentation API fournie](https://xqedii.dev/docs/plugins/ultimate-ui/api/building-uis) décrit la construction des interfaces ; obtenir le JAR et sa version exacte, puis tester les interactions réelles avant de livrer un connecteur.
 2. **Cycle du personnage :** coma, corps hors ligne, reprise sans duplication, transport, restrictions cumulées, refus de réanimation concurrente et wipe qui n'efface pas le compte.
 3. **Territoires :** dégâts indirects depuis un claim, pillage destructible sauf banque, exceptions GM et nouveau claim pendant la préparation du reset. Rattrapage après crash à définir avant activation.
 4. **Progression :** chaque tronc compté une seule fois, branches inactives conservées, effets retirés au départ, plafonnement XP et jokers restitués exactement ; aucune double paie entre moteurs de métiers.

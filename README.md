@@ -1,4 +1,4 @@
-# ⚑ WayRift — Documentation
+# ⚑ WayRift — Projet et documentation
 
 > Serveur Minecraft RP multivers · Any-Way Studio
 
@@ -8,12 +8,17 @@
 
 [Idée globale V1–V7](Documentation/CDC/V1.Gameplay_Layers.md) · [Derniers changements](Documentation/Archives/Devlog.md) · [Roadmap V1–V7](Documentation/Roadmaps/Roadmap_Complete.md) · [Points ouverts](Documentation/Drafts/Points_Ouverts.md).
 
-[Sélection des plugins existants](Documentation/Choix_Plugins.md) : candidats par besoin, licences, adaptations et compatibilité restant à tester ; aucune liste d'installation imposée.
+[Sélection des plugins existants](Documentation/Choix_Plugins.md) : choix retenus, candidats et exclusions explicites. **AxMines et TAB ne seront pas utilisés.** La compatibilité de l'ensemble reste à tester.
+
+## Prototype disponible
+
+[Sources, installation et commandes du plugin Groupes](Plugin/README.md), version **0.1.3** : rôles multiples, permissions, succession, groupe de test et consultations détaillées (`/f list`, `/f factions`, `/f joueur`, `/f info`). **64 tests automatisés réussis** ; ce n'est pas une validation en charge ni le V1 complet. Banque, claims et panneaux Ultimate UI ne sont pas encore implémentés. Le dépôt contient les sources et les tests, pas les JAR ni les données d'un serveur local.
 
 ## Où trouver l'information
 
 | Dossier | Usage pour le développeur |
 |---|---|
+| [Plugin](Plugin/README.md) | Sources du prototype modulaire, configuration, commandes, compilation, tests et limites réelles. |
 | `CDC` | Exigences détaillées de chaque version. Gameplay Layers donne l'intention globale. |
 | Archives | [Devlog court](Documentation/Archives/Devlog.md) : changements récents et liens vers les CDC, sans copies anciennes. |
 | [Points ouverts](Documentation/Drafts/Points_Ouverts.md) | Document unique des arbitrages et idées non décidés ; aucune règle alternative aux CDC. |
@@ -55,4 +60,4 @@ Les **Nations** n'existent officiellement dans les plugins qu'à partir de V6, a
 
 **Règle éditoriale :** les CDC sont la référence finale. Une règle décidée figure dans son CDC ; une question non décidée dans Points ouverts ; le Devlog signale seulement ce qui change. Supprimer les doublons et règles périmées plutôt que les recopier. L'historique Git conserve les anciennes versions.
 
-*WayRift — guide de lecture mis à jour le 25 septembre 2026.*
+*WayRift — guide de lecture mis à jour le 7 octobre 2026.*

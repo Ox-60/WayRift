@@ -36,7 +36,7 @@
 | **V6** | Spécialité & Exploitation | Nations officielles et commerce Nation ↔ Organisation ; plantations et compléments métiers, Quarries déjà V3 | À définir |
 | **V7** | Génération & Génétique | Puissance Nation, propagande, émissaires et objectifs collectifs d'artefacts ; génétique et métiers, races non confirmées | À définir |
 
-**Note de datation :** le tableau narratif historique attribuait Quarries à V6, affectation corrigée depuis la validation de leur mise en place en V3. Le système AxMines assure l'intérim des saisons 1–2 ; les deux mécanismes de scan/pureté et durabilité/dégradation des Quarries coexistent, voir [CDC V3](../CDC/V3.md#cdc--quarrymodule-v3). L'intrigue n'impose pas que toutes ces fonctions soient actives en permanence.
+**Note de datation :** le tableau narratif historique attribuait Quarries à V6, affectation corrigée depuis la validation de leur mise en place en V3. Le mécanisme minier transitoire des saisons 1–2 reste à définir, sans AxMines ; les deux mécanismes de scan/pureté et durabilité/dégradation des Quarries coexistent, voir [CDC V3](../CDC/V3.md#cdc--quarrymodule-v3). L'intrigue n'impose pas que toutes ces fonctions soient actives en permanence.
 
 ---
 

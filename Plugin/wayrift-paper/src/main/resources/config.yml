@@ -1,0 +1,31 @@
+groups:
+  max-memberships: 2
+  member-capacities:
+    GROUP: 15
+    ORGANIZATION_SIMPLE: 30
+    ORGANIZATION_ADVANCED: 50
+  invitation-minutes: 10
+  confirmation-seconds: 60
+  name-min-length: 3
+  name-max-length: 32
+  season: 1
+  creation-cost:
+    season-1: 0
+    later-seasons: 35000
+storage:
+  mode: mysql
+  mysql:
+    url: 'jdbc:mysql://127.0.0.1:3306/wayrift?useUnicode=true&characterEncoding=UTF-8'
+    username: wayrift
+    password-environment: WAYRIFT_DB_PASSWORD
+  pool-size: 3
+  connection-timeout-ms: 5000
+  queue-capacity: 256
+ui:
+  open-command: ''
+messages:
+  prefix: '[WayRift] '
+  success: 'Modification enregistrée.'
+  storage-error: 'La modification n’a pas pu être enregistrée. Réessayez ou ouvrez un ticket d’assistance.'
+  errors:
+    ui-unavailable: 'Le panneau Ultimate UI doit encore être raccordé. Utilisez /f help pour la navigation.'
