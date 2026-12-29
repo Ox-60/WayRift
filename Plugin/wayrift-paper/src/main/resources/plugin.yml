@@ -2,10 +2,40 @@ name: WayRift
 version: '${project.version}'
 main: fr.wayrift.paper.WayRiftPlugin
 api-version: '26.2'
-description: Gestion modulaire des groupes WayRift
+description: Identité et gestion modulaire des groupes WayRift
 authors: [Ox-60]
-softdepend: [LuckPerms, UltimateUI]
+softdepend: [LuckPerms, UltimateUI, SkinsRestorer]
 commands:
+  wm:
+    description: Horaires et retours du monde minier
+    usage: /<command> minage | retours <liste|ajouter|supprimer> [nom] | day0 activate
+  cle-skin:
+    description: Créditer des clés de skin depuis la console
+    usage: /<command> <source> <joueur ou UUID>
+  hubcompte:
+    description: Consulter son compte WayRift depuis le hub
+    usage: /<command>
+  oboles:
+    description: Consulter ses oboles ou la trésorerie de la Capitale
+    usage: /<command> [capitale]
+  gmevent:
+    description: Gérer les restrictions de réanimation d’un événement GM
+    usage: /<command> <rejoindre|quitter|bloquer|liberer> <événement> [joueur|UUID|tous] [minutes]
+    permission: wayrift.player.admin.gmblock
+  coma:
+    description: Consulter son état de coma
+    usage: /<command>
+  player:
+    description: Administration du module Joueur
+    usage: /<command> revive <pseudo|UUID> ou /<command> wipe <pseudo|UUID> [complet|inventaire|groupes|identite] <motif>
+  wipe:
+    description: Confirmer le wipe volontaire du personnage en coma
+    usage: /<command> me
+    permission: wayrift.player.wipe
+  personnage:
+    description: Consulter son personnage RP ou reprendre l’inscription par le chat
+    usage: /<command>
+    permission: wayrift.identity.use
   faction:
     aliases: [f, groupe]
     description: Aide et gestion de vos groupes WayRift
@@ -16,6 +46,42 @@ commands:
     usage: /<command> <nom>
     permission: wayrift.groups.use
 permissions:
+  wayrift.world.admin.returns:
+    description: Consulter et gérer les retours du monde minier
+    default: false
+  wayrift.world.admin.day0:
+    description: Activer la période d’ouverture continue du Jour 0
+    default: false
+  wayrift.economy.capital.inspect:
+    description: Consulter le solde de la Capitale et ses recettes
+    default: false
+  wayrift.economy.salary.vip:
+    description: Salaire fixe VIP hors groupe
+    default: false
+  wayrift.economy.salary.vip-plus:
+    description: Salaire fixe VIP+ hors groupe
+    default: false
+  wayrift.economy.salary.premium:
+    description: Salaire fixe VIP Premium hors groupe
+    default: false
+  wayrift.player.wipe:
+    description: Demander un wipe volontaire après quatre heures de coma
+    default: true
+  wayrift.player.admin.wipe:
+    description: Proposer et confirmer les wipes staff
+    default: false
+  wayrift.player.admin.gmblock:
+    description: Gérer les restrictions des événements GM
+    default: false
+  wayrift.player.admin.revive:
+    description: Réanimer sur place un joueur connecté en coma (recette GM)
+    default: false
+  wayrift.identity.use:
+    description: Consulter son personnage RP
+    default: true
+  wayrift.identity.create:
+    description: Créer ou recréer son identité RP après acceptation du serment
+    default: true
   wayrift.groups.use:
     description: Utiliser les commandes des groupes
     default: true

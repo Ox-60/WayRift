@@ -1,7 +1,75 @@
-# WayRift — prototype de gestion des groupes
+# WayRift — socle d’identité et prototype Groupes
 
-Version **0.1.3**, développée à partir du [FactionModule V1](../Documentation/CDC/V1.md).
-Il s'agit d'un premier socle jouable par commandes, pas du FactionModule V1 complet ni d'une version homologuée pour la production.
+Version **0.1.19**, développée à partir des sections Joueur, Groupes et Économie du [CDC V1](../Documentation/CDC/V1.md). À essayer sur un serveur dédié aux tests.
+
+Le [bilan de recette V1](../Documentation/Roadmaps/Roadmap_V1.md#bilan-de-livraison-v1) distingue les fonctionnalités disponibles et les lots en attente.
+
+## Horaires du monde minier
+
+Charger la mine et le monde joueur, puis renseigner leurs noms exacts sous `worlds.mining-world` et `worlds.player-world`. La mine ouvre de 20 h à 23 h par défaut (Europe/Paris). Avec `wayrift.world.admin.returns`, sélectionner au moins un emplacement sûr dans le monde joueur avec `/wm retours ajouter <nom>`. `/wm retours liste`, `/wm retours supprimer <nom>` et `/wm minage` aident à contrôler le réglage. `/wm day0 activate` demande `wayrift.world.admin.day0` et conserve l’échéance à travers un redémarrage.
+
+À la fermeture ou à la connexion avec une position dans la mine fermée, le serveur tire un point sûr parmi les retours configurés. Si aucun point ne convient, le joueur reçoit un message d’assistance. Le retour depuis le hub de coma tient aussi compte de la fermeture. La génération des mines et les portails font l’objet de lots distincts.
+
+## Économie et trésorerie V1
+
+- **Salaire hors groupe.** Pour chaque tranche de 15 minutes en ligne hors groupe, le personnage reçoit 50¢, ou 100/150/250¢ selon son rang VIP. Attribuer respectivement `wayrift.economy.salary.vip`, `wayrift.economy.salary.vip-plus` ou `wayrift.economy.salary.premium` via LuckPerms. Le total partiel est persisté par personnage et suivi par relevés d’au plus 30 secondes. Le temps hors ligne et le temps passé sous restriction du module Joueur sont exclus.
+- **Paiement direct.** En étant accroupi, faire un clic droit main vide sur un joueur à deux blocs maximum. Saisir le montant entier en privé et confirmer au clic. Le destinataire doit rester à portée. Le paiement débite et crédite dans une transaction unique journalisée. Les joueurs conviennent de la remise des biens ou du service entre eux.
+- **Capitale.** `/oboles` consulte le solde personnel et propose un versement volontaire. `/oboles capitale`, avec `wayrift.economy.capital.inspect`, indique le solde partagé avec les soins et les recettes des soins et versements. Les journaux de paiements sont dans `wayrift_economy_log`. Les oboles sont les mêmes que dans le module Joueur. Les revenus, paiements et versements utilisent des montants entiers.
+- **Comptoir de rachat.** Renseigner `economy.capital-counter.world`, `x`, `y` et `z` dans le fichier de configuration et activer `player.coma-enabled`. Avec une pile de minerai admissible en main, faire un clic droit sur le bloc configuré et confirmer dans le chat sous 60 secondes. Les tarifs fixes du CDC s’appliquent aux ressources ordinaires, dont le cuivre, le fer et l’or bruts. La Capitale finance le lot entier. Si son solde est insuffisant, le joueur conserve la pile. Les achats sont journalisés et leur total figure dans `/oboles capitale`.
+- Le marché dynamique, les salaires versés par les factions et le rattachement de la trésorerie au monde restent à intégrer. Le [registre des points ouverts](../Documentation/Drafts/Points_Ouverts.md) conserve les règles de calibration et de bénéficiaires à préciser.
+
+## Wipe du personnage
+
+- **Volontaire.** Le chat existant donne une information à partir d’une heure de coma. À quatre heures, une option de wipe apparaît si les restrictions GM le permettent. Le joueur clique puis confirme deux fois. Au dernier clic, le serveur revérifie le personnage, l’épisode, le délai et les restrictions GM.
+- **Staff.** Avec `wayrift.player.admin.wipe`, utiliser `/player wipe <pseudo|UUID> [complet|inventaire|groupes|identite] <motif>` sur un personnage connecté. Le mode complet est implicite si aucun périmètre n’est donné. Vérifier le récapitulatif puis cliquer sur la confirmation.
+- **Identité seule.** Le nom RP et l’acceptation du serment passent en attente de recréation, même après reconnexion. L’UUID du personnage, ses objets, ses oboles, ses groupes et les données de compte sont conservés. Le joueur utilise le parcours de création existant pour soumettre un nouveau nom et confirmer le serment. Les actions de jeu qui nécessitent un personnage sont suspendues jusqu’à cette confirmation. Un coma ou une entrave en cours reste actif.
+- **Périmètre.** Le wipe complet efface l’identité, l’inventaire porté, le coffre de l’Ender, les oboles personnelles et les données de corps, de reçus et d’entraves de la vie RP. Le retrait des appartenances passe par `GroupsApi` avec succession ou dissolution selon les règles de groupe. Le compte Minecraft, l’XP du joueur et les données liées au compte sont préservés. Les métiers, l’HDV, l’héritage personnel et les traitements de Prestige relèvent des versions correspondantes.
+- **Reprise.** Une fois confirmé, le wipe est journalisé dans `wayrift_wipe` avec son motif et son périmètre. Les opérations du personnage sont suspendues. Le serveur retire les groupes concernés, purge les données SQL visées, puis sauvegarde l’inventaire vidé avant de finaliser le wipe. Une déconnexion reporte la sauvegarde joueur à la reconnexion, où le journal est comparé au marqueur inscrit avec l’inventaire. Finir les wipes en cours avant de désactiver le module ou de restaurer un ancien JAR. Tester sur une copie de la base et des données joueur.
+
+## Prisonnier et entraves
+
+- **Poser** : clic droit à deux blocs maximum sur le joueur avec le dispositif WayRift marqué. Le service Bukkit `RestraintItems` permet à l’intégration d’objets de fournir les outils réutilisables `CUFFS`, `HOOD` et `KEY`. Les exemplaires vanilla ordinaires sont sans effet. Le CDC laisse leur acquisition à définir.
+- **Retirer** : un porteur de la clé retire les menottes par clic droit. Le poseur peut retirer sa cagoule par un second clic avec le dispositif. Le prisonnier s’accroupit et utilise sa touche d’échange des mains (F par défaut) pour retirer les entraves devenues accessibles.
+- **Surveillance** : chaque entrave suit son propre poseur. Au-delà de 15 blocs, amorcer 120 secondes pour les menottes ou 60 secondes pour la cagoule. Un garde déconnecté ou dans un autre monde compte comme éloigné. Un retour à 15 blocs ou moins remet le compteur correspondant à zéro. Les entraves sont relues en SQL à la connexion. Après une reconnexion du prisonnier ou un redémarrage, la mesure de l’absence repart de zéro.
+- **Restrictions** : outils, coffres, casse et pose de blocs sont bloqués. Manger et boire une potion sont autorisés pour un prisonnier conscient. Les menottes appliquent Lenteur I. Les anciennes entraves actives de type bottes sont converties en menottes au démarrage. La cagoule maintient la vision du porteur et masque son identité dans les messages d’inspection. Le sac et sa portée visuelle relèvent du chantier d’affichage.
+
+## Down et coma — essai du module Joueur
+
+- Activer `player.coma-enabled: true` puis redémarrer le serveur de test. Créer un personnage RP avant l’essai. Un dégât létal intercepté place le personnage en coma et conserve son inventaire Minecraft.
+- Le coma bloque les déplacements et les interactions du joueur. `/coma` indique le temps écoulé et `/msg` reste accessible. La table `wayrift_coma` est indexée par l’identifiant du personnage et conserve le début du coma à la reconnexion.
+- **Soins entre joueurs.** À deux blocs maximum, faire un clic droit en étant accroupi sur le joueur Down ou sur son corps, puis maintenir l’accroupissement pendant 15 secondes en ticks. Le patient connecté accepte par clic dans le chat dans le délai `player.revive-request-seconds` (30 secondes par défaut). Le patient hors ligne retrouve le résultat à sa reconnexion. Le prélèvement maximal est de 250¢, avec priorité à l’intervenant jusqu’à 150¢ puis le reste à la Capitale.
+- **Réanimation automatique.** Un choix cliquable apparaît dans le chat après le délai. Il pilote le même parcours que le futur bouton de l’écran de coma. La tranche horaire est calculée au début du coma dans `player.revive-timezone` (Europe/Paris par défaut). Le tarif baisse jusqu’à 50 % sur les deux heures suivant l’ouverture du soin, avec arrondi à l’obole la plus proche. Le prélèvement entier revient à la Capitale.
+- **Économie.** Les soldes partagés de `wayrift_obol_balance` utilisent l’UUID du personnage, avec `capital` comme clé de la trésorerie. Un solde absent vaut zéro. La sortie du coma, le débit, les crédits et le journal `wayrift_revive_payment` sont validés dans la même transaction, une fois par épisode.
+- **Événements GM.** Désactivés par défaut. Pour tester l’ancien parcours sur une instance isolée, activer `player.gm-events-enabled` et attribuer `wayrift.player.admin.gmblock`. Le parcours de test est `/gmevent rejoindre <événement>`, puis `/gmevent bloquer <événement> <joueur|UUID> <minutes>`. Lever avec `/gmevent liberer <événement> <joueur|UUID|tous>`. La dernière sortie ou déconnexion GM lève les blocages de cet événement. Les inscriptions sont relues à la reprise et les GM absents sont retirés après cinq minutes. `/player revive <joueur|UUID>`, sous `wayrift.player.admin.revive`, respecte aussi les blocages actifs.
+- La réanimation applique **10 points de vie** dans la limite de la vie maximale. **Faiblesse II et Lenteur I pendant 15 minutes** sont réservées au soin manuel par un autre joueur. La destination hôpital et le bouton sur l’écran de coma restent à intégrer.
+- **Fouille Down, en ligne et hors ligne.** Un clic droit simple sur le joueur Down ou sur le corps ouvre les mêmes choix cliquables dans le chat. Prendre un objet, une moitié ou une pile compte pour une prise. Un épisode autorise au plus trois prises par voleur et trois voleurs distincts, y compris si le joueur se déconnecte ou se reconnecte en cours de fouille.
+- **Inspection debout.** Clic droit avec une longue-vue à deux blocs maximum, dans le dos d’une cible aux mains vides et accroupie depuis deux secondes. La cible reçoit une demande cliquable. Après accord, l’inspecteur consulte les types d’objets dans les emplacements visibles. Un quart des emplacements est masqué, arrondi à l’entier inférieur, avec un masque stable pour le personnage. Le parcours est en lecture seule.
+- **Délais et reprise.** Les trois parcours partagent les mêmes délais par compte et par rôle. Ils démarrent à la première prise validée. Une prise sur un joueur connecté enregistre le nouvel état de la pile côté victime et le reçu côté auteur dans la même transaction. La reconnexion applique tout état de pile en attente avant de débloquer l’inventaire.
+- **Reprise.** Le corps est un repère vanilla propre à la session serveur. Il disparaît à la reconnexion ou après un soin réussi et ne réapparaît pas après un redémarrage. L’inventaire restant est restauré avant que le joueur puisse interagir. Une prise retire les objets de cet inventaire et crée un reçu SQL dans la même transaction. La livraison sauvegarde un marqueur avec le joueur avant de confirmer le reçu. Tester sur Paper réel les sauvegardes joueur, la reconnexion et les arrêts pendant chaque transition.
+
+## Identité du compte et du personnage
+
+### Hub de coma
+
+Sur le même serveur Paper, charger un monde dédié dont le point d’apparition est sûr. Activer `player.coma-enabled` et régler `player.hub-world` sur son nom exact, puis redémarrer. Une valeur vide conserve le parcours sur place.
+
+Après l’entrée en coma, le joueur rejoint le point d’apparition du hub et peut s’y déplacer. Les restrictions d’inventaire et d’interaction du coma restent actives. En RP, le corps de la session en cours reste accessible pour les soins et la fouille. Le choix de réanimation apparaît dans le chat dès l’ouverture du délai et revient à la connexion si le délai est déjà écoulé. La confirmation réutilise le paiement existant et renvoie le joueur aux coordonnées RP sauvegardées. Une réanimation par un autre joueur utilise également ce point de retour.
+
+Le lien **Ouvrir mon compte WayRift** donne accès au personnage RP et à l’héritage de groupe. Le Prestige et l’héritage personnel sont signalés comme V3. Le service `HubStatus` expose l’état du personnage.
+
+### Caisse de skins du hub
+
+Configurer `skin-draw.catalogue` avec des identifiants stables, la rareté (`COMMON`, `RARE`, `EPIC`) et le nom du skin personnalisé déjà créé dans SkinsRestorer. Définir les sources et leur quantité sous `skin-draw.key-sources`. Une automatisation de quête, d’événement ou le staff crédite un compte via la console avec `cle-skin <source> <UUID ou joueur connecté>`. Chaque appel crédite le montant configuré. Le système appelant doit éviter de rejouer une attribution.
+
+Depuis le hub, le joueur ouvre **Tirer un skin**, consulte sa réserve et les chances par skin, puis confirme. Le débit et le gain sont enregistrés dans la même transaction, sur son compte Minecraft. La garde-robe utilise SkinsRestorer pour appliquer le skin obtenu. Sur le serveur de test, vérifier la commande SkinsRestorer ciblée et réserver l’équipement des skins du catalogue au parcours WayRift dans les permissions SkinsRestorer.
+
+Phoenix Crates est retenu pour la lootbox séparée à 100 tokens. Le lot et son raccordement au solde de tokens restent à intégrer.
+
+- L’UUID Minecraft identifie le compte. Le personnage actif reçoit son propre UUID et garde son nom RP à la reconnexion. La connexion vérifie les données SQL et affiche une orientation vers l’assistance en cas d’échec.
+- Renseigner `identity.oath` dans `plugins/WayRift/config.yml` avec le texte validé du serment. Les joueurs déjà inscrits entrent normalement. À la première connexion et après un wipe complet ou d’identité, le prénom puis le nom de famille sont demandés en privé dans le chat. Le joueur vérifie le nom complet et clique sur le serment dans les deux minutes. Une chaîne vide laisse les nouveaux personnages en attente de configuration. L’accès au jeu est suspendu tant que l’identité n’est pas confirmée.
+- Les permissions Bukkit `wayrift.identity.use` et `wayrift.identity.create` sont accordées aux joueurs par défaut et configurables dans LuckPerms. `/personnage` permet de consulter son identité ou de revoir la question en cours. Les champs saisis sont enregistrés séparément. Le nom complet garde la limite de 3 à 48 caractères et accepte les homonymes. Le pseudo Minecraft est celui du compte authentifié.
+- `IdentityApi.activeCharacter(UUID)` retourne une lecture asynchrone du personnage actif. Si son identité doit être recréée, `identityRequired()` est vrai et l’ancien nom et serment sont masqués. La table `wayrift_identity_reset` conserve cet état. Sauvegarder la base avant l’essai sur une copie. Finir les recréations en attente avant de revenir à un JAR qui précède cette table.
+- Les intégrations des données de compte et les procédures de sauvegarde serveur relèvent des lots suivants. Le nom RP est enregistré et consultable par commande. Son affichage en jeu relève du chantier d’affichage.
 
 ## Fonctionnel dans cette version
 
@@ -28,7 +96,6 @@ Il s'agit d'un premier socle jouable par commandes, pas du FactionModule V1 comp
 | Ultimate UI | Point de raccordement disponible et documentation API fournie ; aucun panneau ni arbre graphique livré. Obtenir le JAR et sa version exacte pour réaliser et tester le connecteur. Aucune interface d'inventaire concurrente. |
 | Réseau multiserveur | Cœur indépendant et API disponibles, mais un seul serveur écrivain autorisé. Pas de synchronisation distribuée. |
 | Nations, votes, réputation | Aucun système activé par ce prototype. |
-| Wipe complet du personnage | Seul le retrait des appartenances est disponible via l'API ; argent, objets, métiers et identité relèvent des autres modules. |
 
 ## Installation et essai
 
@@ -37,10 +104,10 @@ Cible épinglée : **Paper 26.2 build 129 stable**, API `26.2.build.129-stable`,
 Les exigences Java et la syntaxe des versions sont documentées par [Paper](https://docs.papermc.io/paper/getting-started/) et sa [documentation de développement](https://docs.papermc.io/paper/dev/project-setup/).
 
 1. Compiler depuis ce dossier : `mvn verify` (Maven 3.9+, JDK 25+).
-2. Placer uniquement `wayrift-paper/target/WayRift-0.1.3.jar` dans `plugins/` d'un serveur de test. Pour mettre à jour, arrêter le serveur et remplacer l'ancien JAR : ne jamais garder deux versions WayRift actives. Conserver le dossier `plugins/WayRift` et ses données.
+2. Placer uniquement `wayrift-paper/target/WayRift-0.1.19.jar` dans `plugins/` d'un serveur de test. Pour mettre à jour, arrêter le serveur et remplacer l'ancien JAR : ne jamais garder deux versions WayRift actives. Conserver le dossier `plugins/WayRift` et ses données.
 3. Démarrer une première fois pour générer `plugins/WayRift/config.yml`, arrêter le serveur, puis configurer le stockage.
 4. Pour un essai local, sélectionner explicitement `storage.mode: h2`. Le fichier de données est `plugins/WayRift/groups.mv.db`.
-5. Pour MySQL, créer une base dédiée vide, régler URL/utilisateur et fournir le mot de passe dans la variable d'environnement `WAYRIFT_DB_PASSWORD` du processus serveur. L'utilisateur SQL doit pouvoir créer les trois tables et y lire/écrire.
+5. Pour MySQL, utiliser une base dédiée de test ou une copie de la base existante. Régler URL/utilisateur et fournir le mot de passe dans la variable d'environnement `WAYRIFT_DB_PASSWORD` du processus serveur. L'utilisateur SQL doit pouvoir créer les tables WayRift et y lire/écrire.
 6. Redémarrer, vérifier le message « Gestion des groupes prête », puis `/f help` et `/f admin status`.
 
 **Ne pas connecter ce prototype à une base de production.** H2 et MySQL sont deux stockages distincts : changer le mode ne migre pas les données. Aucun basculement silencieux vers H2 ne se produit après une panne MySQL.

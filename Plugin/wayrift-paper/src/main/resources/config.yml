@@ -12,6 +12,40 @@ groups:
   creation-cost:
     season-1: 0
     later-seasons: 35000
+identity:
+  oath: ""
+
+skin-draw:
+  # Example: evenement: 1. Each console call credits the configured amount.
+  key-sources: {}
+  # Example: eclaireur: { label: "Éclaireur", rarity: COMMON, texture: eclaireur }
+  # Texture is the ID of an existing named custom skin in SkinsRestorer.
+  catalogue: {}
+
+economy:
+  capital-counter:
+    world: ""
+    x: 0
+    y: 0
+    z: 0
+
+player:
+  coma-enabled: false
+  # Existing loaded Paper world reserved for players in coma. Blank keeps the on-site flow.
+  hub-world: ""
+  revive-timezone: Europe/Paris
+  revive-request-seconds: 30
+  gm-events-enabled: false
+
+worlds:
+  mining-world: ""
+  player-world: ""
+  timezone: "Europe/Paris"
+  mining-open-start: "20:00"
+  mining-open-end: "23:00"
+  mining-day0-hours: 48
+  mining-return-points: {}
+
 storage:
   mode: mysql
   mysql:
